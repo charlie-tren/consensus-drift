@@ -23129,3 +23129,1215 @@ asof,ticker,name,market,sector,mcap_bn,eps_now,eps_prior,revision_pct,price_now,
 2026-11-30,CPT,Camden Property Trust,United States (NYSE & Nasdaq),Real Estate,9.9,0.46,1.09,-57.8,98.95,105.21,-5.95,-51.85,2
 2026-11-30,MRNA,Moderna,United States (NYSE & Nasdaq),Healthcare,92.5,-4.4466,-4.9215,9.65,228.64,137.99,65.69,-56.04,20
 2026-11-30,MSB.AX,Mesoblast,Australia (ASX),Healthcare,1.5,0.0207,0.3295,-93.72,1.75,2.36,-26.06,-67.66,3
+2026-12-07,MPC,Marathon Petroleum,United States (NYSE & Nasdaq),Energy,102.4,57.3574,33.8275,69.56,376.21,387.82,-2.99,72.55,18
+2026-12-07,VLO,Valero Energy,United States (NYSE & Nasdaq),Energy,99.4,49.6201,29.8822,66.05,356.38,369.37,-3.52,69.57,18
+2026-12-07,SMCI,Supermicro,United States (NYSE & Nasdaq),Technology,16.2,6.9451,5.3259,30.4,24.53,39.59,-38.04,68.44,18
+2026-12-07,NVDA,Nvidia,United States (NYSE & Nasdaq),Technology,3351.8,16.6053,12.9992,27.74,138.81,229.74,-39.58,67.32,55
+2026-12-07,MRVL,Marvell Technology,United States (NYSE & Nasdaq),Technology,136.7,8.6533,6.7209,28.75,151.91,223.5,-32.03,60.78,36
+2026-12-07,SNDK,Sandisk,United States (NYSE & Nasdaq),Technology,116.6,35.4795,33.0902,7.22,102.46,217.5,-52.89,60.11,20
+2026-12-07,PDI.AX,Predictive Discovery,Australia (ASX),Basic Materials,3.2,0.6437,0.3825,68.28,4.89,4.52,8.19,60.09,3
+2026-12-07,WDC,Western Digital,United States (NYSE & Nasdaq),Technology,118.2,39.696,31.7495,25.03,315.64,467.06,-32.42,57.45,23
+2026-12-07,DELL,Dell Technologies,United States (NYSE & Nasdaq),Technology,225.8,30.4896,24.6637,23.62,355.17,523.41,-32.14,55.76,8
+2026-12-07,LITE,Lumentum,United States (NYSE & Nasdaq),Technology,52.4,40.0959,33.3012,20.4,577.87,881.26,-34.43,54.83,22
+2026-12-07,STX,Seagate Technology,United States (NYSE & Nasdaq),Technology,124.7,64.1935,55.3714,15.93,543.12,848.6,-36.0,51.93,21
+2026-12-07,HOOD,Robinhood Markets,United States (NYSE & Nasdaq),Financial Services,62.2,2.9247,2.7521,6.27,69.06,122.11,-43.44,49.71,27
+2026-12-07,PSX,Phillips 66,United States (NYSE & Nasdaq),Energy,98.2,31.1198,21.0023,48.17,251.83,253.79,-0.77,48.94,20
+2026-12-07,CVE.TO,Cenovus Energy Inc.,Canada (TSX),Energy,52.1,4.9266,3.5615,38.33,40.29,44.62,-9.7,48.03,6
+2026-12-07,OXY,Occidental Petroleum,United States (NYSE & Nasdaq),Energy,54.6,5.3376,3.8367,39.12,54.56,59.77,-8.71,47.83,25
+2026-12-07,MU,Micron Technology,United States (NYSE & Nasdaq),Technology,825.2,203.8869,171.0249,19.21,727.08,1016.43,-28.47,47.68,36
+2026-12-07,IFT.AX,Infratil,Australia (ASX),Industrials,7.1,-0.099,-0.153,35.29,10.75,11.98,-10.26,45.55,1
+2026-12-07,CLS.TO,Celestica Inc.,Canada (TSX),Technology,25.9,21.7826,19.3605,12.51,291.99,432.45,-32.48,44.99,9
+2026-12-07,HPE,Hewlett Packard Enterprise,United States (NYSE & Nasdaq),Technology,60.8,5.9731,4.4714,33.58,46.22,51.87,-10.89,44.47,19
+2026-12-07,FLEX,Flex Ltd.,United States (NYSE & Nasdaq),Technology,27.3,7.9076,7.1111,11.2,73.98,109.51,-32.44,43.64,11
+2026-12-07,CCC.L,Computacenter,United Kingdom (LSE),Technology,6.3,3.0621,2.4343,25.79,4640.0,5589.72,-16.99,42.78,11
+2026-12-07,LLC.AX,Lendlease,Australia (ASX),Real Estate,0.7,0.2404,0.2479,-3.05,1.58,2.91,-45.7,42.65,6
+2026-12-07,IMO.TO,Imperial Oil Limited,Canada (TSX),Energy,58.0,15.7299,11.1812,40.68,174.77,177.12,-1.33,42.01,11
+2026-12-07,LRCX,Lam Research,United States (NYSE & Nasdaq),Technology,245.5,12.2511,11.5726,5.86,196.5,306.83,-35.96,41.82,28
+2026-12-07,TER,Teradyne,United States (NYSE & Nasdaq),Technology,36.8,12.207,11.3656,7.4,235.6,356.8,-33.97,41.37,18
+2026-12-07,VRT,Vertiv,United States (NYSE & Nasdaq),Industrials,73.8,9.9061,9.1224,8.59,191.54,280.31,-31.67,40.26,31
+2026-12-07,ORCL,Oracle Corporation,United States (NYSE & Nasdaq),Technology,304.0,11.0588,10.9676,0.83,97.52,158.19,-38.35,39.18,40
+2026-12-07,FIX,Comfort Systems USA,United States (NYSE & Nasdaq),Industrials,41.4,67.1837,60.1785,11.64,1183.17,1608.95,-26.46,38.1,14
+2026-12-07,5E2.SI,Seatrium Limited,Singapore (SGX),Energy,3.3,0.1435,0.1504,-4.6,1.27,2.19,-42.01,37.41,9
+2026-12-07,ASM.AS,ASM International,Netherlands (Euronext Amsterdam),Technology,33.4,34.623,30.4258,13.8,633.0,825.2,-23.29,37.09,15
+2026-12-07,PDN.AX,Paladin Energy,Australia (ASX),Energy,2.4,0.2444,0.2546,-3.99,6.97,11.71,-40.52,36.53,9
+2026-12-07,COIN,Coinbase,United States (NYSE & Nasdaq),Financial Services,24.2,2.4827,2.905,-14.54,91.32,184.64,-50.54,36.0,27
+2026-12-07,NOW,ServiceNow,United States (NYSE & Nasdaq),Technology,87.7,4.7916,5.0055,-4.27,84.46,141.26,-40.21,35.94,45
+2026-12-07,0992.HK,Lenovo,Hong Kong (HKEX),Technology,31.1,0.3847,0.3923,-1.93,19.01,30.36,-37.38,35.45,14
+2026-12-07,REP.MC,Repsol,Spain (BME),Energy,32.6,4.9034,3.5314,38.85,28.77,27.74,3.71,35.14,20
+2026-12-07,SFR.AX,Sandfire Resources,Australia (ASX),Basic Materials,5.8,1.7116,1.4219,20.37,19.0,22.13,-14.13,34.5,11
+2026-12-07,AMAT,Applied Materials,United States (NYSE & Nasdaq),Technology,255.2,24.7647,23.5965,4.95,321.6,454.03,-29.17,34.12,28
+2026-12-07,2899.HK,Zijin Mining,Hong Kong (HKEX),Basic Materials,86.1,3.3273,3.2575,2.14,25.36,36.96,-31.39,33.53,3
+2026-12-07,MTS.MC,ArcelorMittal,Spain (BME),Basic Materials,46.0,5.5315,4.7065,17.53,56.58,67.05,-15.62,33.15,2
+2026-12-07,TPL,Texas Pacific Land Corporation,United States (NYSE & Nasdaq),Energy,19.3,10.71,9.7649,9.68,279.7,361.61,-22.65,32.33,1
+2026-12-07,GLW,Corning Inc.,United States (NYSE & Nasdaq),Technology,97.3,4.5507,4.3205,5.33,112.93,153.94,-26.64,31.97,19
+2026-12-07,TIT.MI,Telecom Italia,Italy (Borsa Italiana),Communication Services,12.7,0.2849,0.2784,2.33,5.5,7.75,-29.03,31.36,6
+2026-12-07,GQG.AX,GQG Partners,Australia (ASX),Financial Services,1.0,0.101,0.1339,-24.59,0.53,1.19,-55.82,31.23,9
+2026-12-07,CRM,Salesforce,United States (NYSE & Nasdaq),Technology,143.5,16.121,16.0082,0.7,180.23,258.77,-30.35,31.05,52
+2026-12-07,APA,APA Corporation,United States (NYSE & Nasdaq),Energy,15.2,5.7952,4.2188,37.37,45.36,42.55,6.59,30.78,26
+2026-12-07,SUM.NZ,Summerset Group Holdings Limited,New Zealand (NZX),Healthcare,0.7,1.0775,1.0867,-0.85,5.56,8.08,-31.2,30.35,4
+2026-12-07,JBL,Jabil,United States (NYSE & Nasdaq),Technology,25.3,22.1681,20.2517,9.46,245.68,310.47,-20.87,30.33,9
+2026-12-07,FM.TO,First Quantum Minerals Ltd.,Canada (TSX),Basic Materials,16.1,1.8423,2.0151,-8.58,27.47,44.58,-38.38,29.8,18
+2026-12-07,STLD,Steel Dynamics,United States (NYSE & Nasdaq),Basic Materials,33.1,23.8692,18.9453,25.99,232.91,241.48,-3.55,29.54,14
+2026-12-07,TECK-B.TO,Teck Resources Limited,Canada (TSX),Basic Materials,27.8,5.6684,4.9902,13.59,80.68,95.46,-15.48,29.07,18
+2026-12-07,GLEN.L,Glencore,United Kingdom (LSE),Basic Materials,73.7,0.6428,0.5885,9.23,485.4,601.7,-19.33,28.56,16
+2026-12-07,BP.L,BP,United Kingdom (LSE),Energy,113.6,0.9767,0.7317,33.49,566.5,539.62,4.98,28.51,18
+2026-12-07,BESI.AS,BE Semiconductors,Netherlands (Euronext Amsterdam),Technology,12.2,6.5383,6.4956,0.66,142.45,196.65,-27.56,28.22,21
+2026-12-07,KLAC,KLA Corporation,United States (NYSE & Nasdaq),Technology,189.8,7.1101,6.6895,6.29,145.65,185.32,-21.41,27.7,23
+2026-12-07,0981.HK,Semiconductor Manufacturing International Corporation,Hong Kong (HKEX),Technology,57.1,0.2419,0.2247,7.64,52.25,65.35,-20.05,27.69,18
+2026-12-07,CBK.DE,Commerzbank,Germany (XETRA),Financial Services,36.8,3.9049,3.8307,1.94,31.44,42.06,-25.25,27.19,13
+2026-12-07,CAT,Caterpillar Inc.,United States (NYSE & Nasdaq),Industrials,268.4,32.1606,32.3773,-0.67,586.44,812.01,-27.78,27.11,27
+2026-12-07,WHC.AX,Whitehaven Coal,Australia (ASX),Energy,4.3,0.6242,0.5426,15.03,7.91,8.98,-11.97,27.0,11
+2026-12-07,OBM.AX,Ora Banda Mining,Australia (ASX),Basic Materials,1.8,0.1595,0.1369,16.54,1.39,1.55,-10.29,26.83,6
+2026-12-07,FCX,Freeport-McMoRan,United States (NYSE & Nasdaq),Basic Materials,77.6,4.189,4.1354,1.3,54.06,72.57,-25.51,26.81,16
+2026-12-07,INTC,Intel,United States (NYSE & Nasdaq),Technology,311.0,1.7883,2.0356,-12.15,58.51,95.8,-38.92,26.77,46
+2026-12-07,FSLR,First Solar,United States (NYSE & Nasdaq),Technology,16.1,23.0577,23.0685,-0.05,149.66,204.45,-26.8,26.75,33
+2026-12-07,COHR,Coherent Corp.,United States (NYSE & Nasdaq),Technology,48.1,15.7514,13.9489,12.92,244.3,281.86,-13.33,26.25,24
+2026-12-07,ASML.AS,ASML Holding,Netherlands (Euronext Amsterdam),Technology,515.1,56.9816,51.7099,10.19,1235.0,1465.44,-15.72,25.91,27
+2026-12-07,ZIP.AX,Zip,Australia (ASX),Financial Services,1.6,0.9808,0.9056,8.3,9.81,11.9,-17.56,25.86,10
+2026-12-07,SU.TO,Suncor Energy Inc.,Canada (TSX),Energy,78.1,10.3767,7.9694,30.21,96.55,92.51,4.37,25.84,11
+2026-12-07,BN4.SI,Keppel Corporation,Singapore (SGX),Industrials,11.8,0.587,0.602,-2.48,8.58,11.88,-27.78,25.3,11
+2026-12-07,CSC.AX,Capstone Copper,Australia (ASX),Basic Materials,4.8,1.2586,1.4198,-11.36,9.54,15.0,-36.4,25.04,3
+2026-12-07,0005.HK,HSBC Holdings plc,Hong Kong (HKEX),Financial Services,279.0,1.891,1.8465,2.41,128.0,164.78,-22.32,24.73,6
+2026-12-07,NFLX,Netflix,United States (NYSE & Nasdaq),Communication Services,238.1,3.7643,3.8163,-1.36,57.98,78.25,-25.9,24.54,44
+2026-12-07,MPWR,Monolithic Power Systems,United States (NYSE & Nasdaq),Technology,65.3,46.6484,34.795,34.07,1339.74,1222.05,9.63,24.44,15
+2026-12-07,FANG,Diamondback Energy,United States (NYSE & Nasdaq),Energy,50.9,21.2567,18.2898,16.22,182.37,197.92,-7.86,24.08,28
+2026-12-07,JIOFIN.NS,Jio Financial Services,India (NSE),Financial Services,16.0,5.1,4.46,14.35,216.5,239.5,-9.6,23.95,2
+2026-12-07,SU.PA,Schneider Electric,France (Euronext Paris),Industrials,147.1,12.5932,12.0948,4.12,231.3,288.0,-19.69,23.81,14
+2026-12-07,0175.HK,Geely Auto,Hong Kong (HKEX),Consumer Cyclical,16.5,2.2157,2.3441,-5.48,12.0,16.92,-29.08,23.6,17
+2026-12-07,ADM,Archer Daniels Midland,United States (NYSE & Nasdaq),Consumer Defensive,31.4,5.7638,5.6396,2.2,66.02,83.98,-21.38,23.58,10
+2026-12-07,IBKR,Interactive Brokers,United States (NYSE & Nasdaq),Financial Services,127.9,3.3197,3.1734,4.61,75.04,92.44,-18.83,23.44,17
+2026-12-07,TATASTEEL.NS,Tata Steel,India (NSE),Basic Materials,21.7,19.5,17.9,8.94,161.9,188.79,-14.24,23.18,30
+2026-12-07,GEV,GE Vernova,United States (NYSE & Nasdaq),Industrials,207.8,26.165,24.5603,6.53,785.17,941.4,-16.6,23.13,24
+2026-12-07,STO.AX,Santos,Australia (ASX),Energy,,0.6841,0.5018,36.32,9.47,8.35,13.41,22.91,12
+2026-12-07,EME,Emcor,United States (NYSE & Nasdaq),Industrials,29.3,41.0627,36.745,11.75,669.82,753.76,-11.14,22.89,12
+2026-12-07,CCO.TO,Cameco Corporation,Canada (TSX),Energy,28.7,2.3503,2.6184,-10.24,93.94,139.07,-32.45,22.21,18
+2026-12-07,1211.HK,BYD Company,Hong Kong (HKEX),Consumer Cyclical,64.8,4.7138,5.3314,-11.58,55.65,83.85,-33.63,22.05,6
+2026-12-07,GS,Goldman Sachs,United States (NYSE & Nasdaq),Financial Services,236.4,74.6576,73.7634,1.21,819.5,1032.49,-20.63,21.84,24
+2026-12-07,NUE,Nucor,United States (NYSE & Nasdaq),Basic Materials,61.7,24.1914,19.0456,27.02,274.16,260.45,5.26,21.76,12
+2026-12-07,BG,Bunge Global,United States (NYSE & Nasdaq),Consumer Defensive,17.5,11.0229,11.1636,-1.26,91.01,117.85,-22.77,21.51,8
+2026-12-07,HWM,Howmet Aerospace,United States (NYSE & Nasdaq),Industrials,90.9,6.6468,6.0556,9.76,228.64,259.09,-11.75,21.51,21
+2026-12-07,MS,Morgan Stanley,United States (NYSE & Nasdaq),Financial Services,265.6,13.626,13.6493,-0.17,169.9,216.4,-21.49,21.32,22
+2026-12-07,C09.SI,City Developments Limited,Singapore (SGX),Real Estate,4.3,0.5126,0.5325,-3.74,6.3,8.39,-24.91,21.17,7
+2026-12-07,DASH,DoorDash,United States (NYSE & Nasdaq),Consumer Cyclical,74.7,4.5588,4.4671,2.05,171.39,211.73,-19.05,21.1,34
+2026-12-07,BAC,Bank of America,United States (NYSE & Nasdaq),Financial Services,322.9,5.0907,5.2889,-3.75,46.8,62.26,-24.83,21.08,17
+2026-12-07,0868.HK,Xinyi Glass,Hong Kong (HKEX),Basic Materials,4.1,1.0635,1.0555,0.76,7.26,9.1,-20.26,21.02,2
+2026-12-07,ENR.DE,Siemens Energy,Germany (XETRA),Industrials,119.7,8.8655,8.0816,9.7,130.04,146.52,-11.25,20.95,21
+2026-12-07,KEYS,Keysight Technologies,United States (NYSE & Nasdaq),Technology,49.6,17.2769,15.6949,10.08,291.74,327.21,-10.84,20.92,12
+2026-12-07,BKNG,Booking Holdings,United States (NYSE & Nasdaq),Consumer Cyclical,111.9,12.248,12.3771,-1.04,150.5,192.82,-21.95,20.91,29
+2026-12-07,AMD,Advanced Micro Devices,United States (NYSE & Nasdaq),Technology,746.7,17.6061,15.3288,14.86,451.14,477.57,-5.53,20.39,49
+2026-12-07,CVX,Chevron Corporation,United States (NYSE & Nasdaq),Energy,414.3,16.5047,13.4302,22.89,212.31,206.88,2.62,20.27,26
+2026-12-07,WDS.AX,Woodside Energy Group,Australia (ASX),Energy,42.1,2.0674,1.661,24.47,33.69,32.33,4.21,20.26,10
+2026-12-07,NTAP,NetApp,United States (NYSE & Nasdaq),Technology,33.7,12.3446,10.9062,13.19,172.42,185.17,-6.89,20.08,20
+2026-12-07,IFX.DE,Infineon Technologies,Germany (XETRA),Technology,66.2,3.892,3.7864,2.79,47.03,56.86,-17.29,20.08,22
+2026-12-07,DDOG,Datadog,United States (NYSE & Nasdaq),Technology,67.3,3.1887,2.9685,7.42,186.54,212.93,-12.39,19.81,45
+2026-12-07,ANTO.L,Antofagasta plc,United Kingdom (LSE),Basic Materials,37.8,1.944,2.0455,-4.96,2950.0,3915.0,-24.65,19.69,17
+2026-12-07,UBSG.SW,UBS Group AG,Switzerland (SIX),Financial Services,134.2,3.6292,3.4885,4.04,37.8,44.81,-15.64,19.68,12
+2026-12-07,AAF.L,Airtel Africa,United Kingdom (LSE),Communication Services,13.2,0.3438,0.3431,0.18,281.4,349.37,-19.46,19.64,6
+2026-12-07,CIEN,Ciena,United States (NYSE & Nasdaq),Technology,39.4,10.3552,9.7596,6.1,278.01,321.0,-13.39,19.49,7
+2026-12-07,CMI,Cummins,United States (NYSE & Nasdaq),Industrials,60.8,33.3974,33.7317,-0.99,444.05,557.82,-20.4,19.41,13
+2026-12-07,BKT.MC,Bankinter,Spain (BME),Financial Services,12.9,1.4499,1.4523,-0.16,13.24,16.46,-19.57,19.41,19
+2026-12-07,PLS.AX,PLS Group,Australia (ASX),Basic Materials,5.7,0.1809,0.2449,-26.12,2.69,4.93,-45.44,19.32,10
+2026-12-07,GOOG,Alphabet Inc. (Class C),United States (NYSE & Nasdaq),Communication Services,3463.8,15.4072,14.9204,3.26,281.75,335.31,-15.97,19.23,25
+2026-12-07,RELIANCE.NS,Reliance Industries,India (NSE),Energy,,33.9,28.1,20.64,1341.6,1322.0,1.48,19.16,26
+2026-12-07,9988.HK,Alibaba Group,Hong Kong (HKEX),Consumer Cyclical,213.9,7.6318,7.9499,-4.0,84.15,109.5,-23.15,19.15,19
+2026-12-07,ETN,Eaton Corporation,United States (NYSE & Nasdaq),Industrials,133.2,16.4872,16.067,2.62,342.78,409.59,-16.31,18.93,20
+2026-12-07,2628.HK,China Life,Hong Kong (HKEX),Financial Services,82.5,4.6066,4.7418,-2.85,22.86,29.17,-21.63,18.78,8
+2026-12-07,DBK.DE,Deutsche Bank,Germany (XETRA),Financial Services,60.4,3.9617,3.8306,3.42,30.12,35.57,-15.31,18.73,12
+2026-12-07,0688.HK,China Overseas Land & Investment Limited,Hong Kong (HKEX),Real Estate,15.1,1.4328,1.3831,3.59,10.84,12.76,-15.07,18.66,13
+2026-12-07,COP,ConocoPhillips,United States (NYSE & Nasdaq),Energy,162.4,11.4346,9.4033,21.6,137.33,133.38,2.96,18.64,25
+2026-12-07,ACX.MC,Acerinox,Spain (BME),Basic Materials,4.0,1.5494,1.5697,-1.29,14.71,18.36,-19.88,18.59,11
+2026-12-07,0285.HK,BYD Electronics,Hong Kong (HKEX),Technology,5.0,1.7689,2.0223,-12.53,17.58,25.52,-31.11,18.58,7
+2026-12-07,PRY.MI,Prysmian,Italy (Borsa Italiana),Industrials,34.6,6.518,6.1536,5.92,106.85,122.25,-12.6,18.52,15
+2026-12-07,V03.SI,Venture Corporation,Singapore (SGX),Technology,3.1,0.939,0.9183,2.26,13.96,16.66,-16.21,18.47,11
+2026-12-07,COF,Capital One,United States (NYSE & Nasdaq),Financial Services,106.5,23.8763,24.014,-0.57,177.09,218.7,-19.03,18.46,20
+2026-12-07,ADBE,Adobe Inc.,United States (NYSE & Nasdaq),Technology,85.1,27.4834,27.364,0.44,218.6,266.51,-17.98,18.42,38
+2026-12-07,ACS.MC,ACS,Spain (BME),Industrials,24.0,5.0236,4.9344,1.81,85.3,102.1,-16.45,18.26,17
+2026-12-07,AXON,Axon Enterprise,United States (NYSE & Nasdaq),Industrials,29.9,9.4445,10.5594,-10.56,367.14,515.67,-28.8,18.24,20
+2026-12-07,IFT.NZ,Infratil Limited,New Zealand (NZX),Industrials,7.1,0.3499,0.3254,7.54,13.11,14.65,-10.51,18.05,3
+2026-12-07,DXCM,Dexcom,United States (NYSE & Nasdaq),Healthcare,27.0,3.1406,3.126,0.46,72.52,87.9,-17.5,17.96,25
+2026-12-07,F34.SI,Wilmar International,Singapore (SGX),Consumer Defensive,13.5,0.2475,0.2664,-7.09,2.8,3.73,-24.93,17.84,9
+2026-12-07,0881.HK,Zhongsheng Group,Hong Kong (HKEX),Consumer Cyclical,0.5,0.7623,1.2637,-39.68,1.51,3.55,-57.46,17.78,11
+2026-12-07,SWKS,Skyworks Solutions,United States (NYSE & Nasdaq),Technology,19.2,7.5107,5.8681,27.99,81.69,74.02,10.36,17.63,21
+2026-12-07,BS6.SI,Yangzijiang Shipbuilding Holdings [zh],Singapore (SGX),Industrials,,3.0916,3.0478,1.44,4.31,5.14,-16.15,17.59,9
+2026-12-07,ANA.MC,Acciona,Spain (BME),Industrials,11.1,10.81,9.622,12.35,192.9,203.2,-5.07,17.42,4
+2026-12-07,BGEO.L,Lion Finance Group,United Kingdom (LSE),Financial Services,6.8,19.5637,18.3507,6.61,12150.0,13618.06,-10.78,17.39,3
+2026-12-07,SCHW,Charles Schwab Corporation,United States (NYSE & Nasdaq),Financial Services,155.2,7.7965,7.8043,-0.1,89.89,108.91,-17.46,17.36,24
+2026-12-07,VEA.AX,Viva Energy,Australia (ASX),Energy,2.8,0.2615,0.2462,6.2,2.6,2.92,-11.13,17.33,10
+2026-12-07,HLG.NZ,Hallenstein Glasson Holdings Limited,New Zealand (NZX),Consumer Cyclical,0.4,1.1731,0.9265,26.62,12.9,11.79,9.39,17.23,1
+2026-12-07,APH,Amphenol,United States (NYSE & Nasdaq),Technology,195.9,3.6646,3.239,13.14,79.33,82.65,-4.02,17.16,19
+2026-12-07,CEG,Constellation Energy,United States (NYSE & Nasdaq),Utilities,87.2,13.4095,13.377,0.24,248.05,298.5,-16.9,17.14,22
+2026-12-07,K.TO,Kinross Gold Corporation,Canada (TSX),Basic Materials,23.9,2.5751,3.0352,-15.16,28.84,42.6,-32.3,17.14,17
+2026-12-07,INGA.AS,ING Group,Netherlands (Euronext Amsterdam),Financial Services,84.1,2.9838,2.8959,3.04,27.5,32.01,-14.08,17.12,15
+2026-12-07,2388.HK,BOC Hong Kong (Holdings) Ltd,Hong Kong (HKEX),Financial Services,59.5,4.4349,4.271,3.84,44.1,50.84,-13.25,17.09,10
+2026-12-07,SGM.AX,Sims Metal,Australia (ASX),Basic Materials,2.7,1.928,1.9059,1.16,20.93,24.89,-15.91,17.07,13
+2026-12-07,C,Citigroup,United States (NYSE & Nasdaq),Financial Services,193.0,13.1554,12.8833,2.11,116.59,136.97,-14.88,16.99,13
+2026-12-07,HSBA.L,HSBC,United Kingdom (LSE),Financial Services,283.3,1.8671,1.9082,-2.15,1278.2,1580.08,-19.11,16.96,13
+2026-12-07,CF,CF Industries,United States (NYSE & Nasdaq),Basic Materials,17.6,11.5701,10.7611,7.52,120.31,132.71,-9.34,16.86,11
+2026-12-07,SYF,Synchrony Financial,United States (NYSE & Nasdaq),Financial Services,20.6,10.4527,10.4728,-0.19,66.01,79.56,-17.03,16.84,22
+2026-12-07,STT,State Street Corporation,United States (NYSE & Nasdaq),Financial Services,44.4,15.4977,15.303,1.27,163.19,193.24,-15.55,16.82,15
+2026-12-07,TKO,TKO Group Holdings,United States (NYSE & Nasdaq),Communication Services,39.3,6.3602,4.9198,29.28,208.37,185.25,12.48,16.8,9
+2026-12-07,FIS,Fidelity National Information Services,United States (NYSE & Nasdaq),Technology,13.6,5.3914,6.701,-19.54,26.39,41.41,-36.27,16.73,31
+2026-12-07,KER.PA,Kering,France (Euronext Paris),Consumer Cyclical,23.4,8.8087,9.9565,-11.53,175.98,245.2,-28.23,16.7,24
+2026-12-07,O39.SI,OCBC Bank,Singapore (SGX),Financial Services,91.8,1.9282,1.9316,-0.18,26.46,31.7,-16.53,16.35,15
+2026-12-07,1378.HK,China Hongqiao Group,Hong Kong (HKEX),Basic Materials,21.2,2.9472,3.3115,-11.0,17.09,23.52,-27.34,16.34,17
+2026-12-07,ALD.AX,Ampol,Australia (ASX),Energy,5.8,3.0293,2.8262,7.19,36.95,40.63,-9.06,16.25,10
+2026-12-07,Q,Qnity Electronics,United States (NYSE & Nasdaq),Technology,24.1,6.0321,5.3781,12.16,115.47,120.38,-4.08,16.24,10
+2026-12-07,SLR.MC,Solaria,Spain (BME),Utilities,2.0,1.7523,1.7242,1.63,14.37,16.82,-14.57,16.2,16
+2026-12-07,GOOGL,Alphabet Inc. (Class A),United States (NYSE & Nasdaq),Communication Services,3508.6,14.8971,14.8549,0.28,285.39,338.46,-15.68,15.96,52
+2026-12-07,TTD,Trade Desk (The),United States (NYSE & Nasdaq),Communication Services,7.1,1.1912,0.9953,19.68,14.97,14.43,3.74,15.94,22
+2026-12-07,BAJAJ-AUTO.NS,Bajaj Auto,India (NSE),Consumer Cyclical,29.6,465.175,465.175,0.0,10027.0,11919.0,-15.87,15.87,39
+2026-12-07,ANET,Arista Networks,United States (NYSE & Nasdaq),Technology,247.7,6.037,5.1603,16.99,196.05,193.78,1.17,15.82,30
+2026-12-07,0960.HK,Longfor Properties,Hong Kong (HKEX),Real Estate,3.2,0.3727,0.5048,-26.18,3.62,6.22,-41.85,15.67,6
+2026-12-07,SCL.NZ,Scales Corporation Limited,New Zealand (NZX),Consumer Defensive,0.5,0.45,0.4373,2.91,6.32,7.25,-12.76,15.67,2
+2026-12-07,FRES.L,Fresnillo plc,United Kingdom (LSE),Basic Materials,,2.7923,2.9865,-6.5,2450.0,3146.0,-22.12,15.62,12
+2026-12-07,U14.SI,UOL Group,Singapore (SGX),Real Estate,4.8,0.595,0.605,-1.64,7.27,8.78,-17.2,15.56,8
+2026-12-07,IGO.AX,IGO,Australia (ASX),Basic Materials,2.5,0.4678,0.6107,-23.39,5.0,8.18,-38.87,15.48,13
+2026-12-07,RYM.NZ,Ryman Healthcare Limited,New Zealand (NZX),Healthcare,0.9,0.1616,0.1781,-9.28,1.57,2.08,-24.76,15.48,3
+2026-12-07,BBVA.MC,BBVA,Spain (BME),Financial Services,128.6,2.3503,2.2923,2.53,21.79,24.99,-12.81,15.34,15
+2026-12-07,EXPE,Expedia Group,United States (NYSE & Nasdaq),Consumer Cyclical,30.6,24.8976,24.3797,2.12,258.23,297.45,-13.19,15.31,30
+2026-12-07,0267.HK,CITIC Limited,Hong Kong (HKEX),Industrials,45.1,2.728,2.555,6.77,12.15,13.28,-8.52,15.29,3
+2026-12-07,ENI.MI,Eni,Italy (Borsa Italiana),Energy,76.2,2.9376,2.347,25.16,24.33,22.14,9.89,15.27,21
+2026-12-07,NTR.TO,Nutrien Ltd.,Canada (TSX),Basic Materials,32.6,5.1769,4.9382,4.83,97.77,109.15,-10.43,15.26,21
+2026-12-07,SAND.ST,Sandvik,Sweden (Nasdaq Stockholm),Industrials,41.6,20.4794,19.791,3.48,344.2,390.1,-11.77,15.25,16
+2026-12-07,HAL,Halliburton,United States (NYSE & Nasdaq),Energy,26.2,2.9354,2.9049,1.05,31.66,36.88,-14.15,15.2,25
+2026-12-07,CFG,Citizens Financial Group,United States (NYSE & Nasdaq),Financial Services,24.8,6.4984,6.5286,-0.46,59.25,70.22,-15.62,15.16,17
+2026-12-07,ON,ON Semiconductor,United States (NYSE & Nasdaq),Technology,25.8,4.7268,4.5291,4.36,66.39,74.38,-10.74,15.1,29
+2026-12-07,ABN.AS,ABN AMRO,Netherlands (Euronext Amsterdam),Financial Services,34.2,3.8546,3.6774,4.82,38.73,43.13,-10.2,15.02,16
+2026-12-07,EDEN.PA,Edenred,France (Euronext Paris),Financial Services,6.2,2.4069,2.466,-2.39,25.16,30.45,-17.37,14.98,14
+2026-12-07,XOM,ExxonMobil,United States (NYSE & Nasdaq),Energy,662.1,12.4852,10.6416,17.33,162.3,158.47,2.42,14.91,24
+2026-12-07,MTLN.L,Metlen Energy & Metals,United Kingdom (LSE),Utilities,6.4,5.2976,5.2471,0.96,41.54,48.26,-13.92,14.88,3
+2026-12-07,CABK.MC,CaixaBank,Spain (BME),Financial Services,84.5,1.082,1.0882,-0.56,11.26,13.3,-15.31,14.75,17
+2026-12-07,F,Ford Motor Company,United States (NYSE & Nasdaq),Consumer Cyclical,47.8,1.8702,1.9154,-2.36,11.98,14.44,-17.06,14.7,20
+2026-12-07,SAN.MC,Banco Santander,Spain (BME),Financial Services,165.9,1.2483,1.2699,-1.7,10.64,12.71,-16.28,14.58,18
+2026-12-07,S68.SI,Singapore Exchange,Singapore (SGX),Financial Services,17.1,0.8283,0.8336,-0.64,20.76,24.47,-15.16,14.52,13
+2026-12-07,CNQ.TO,Canadian Natural Resources Limited,Canada (TSX),Energy,95.8,5.9316,5.3258,11.37,67.0,69.16,-3.12,14.49,10
+2026-12-07,6862.HK,Haidilao,Hong Kong (HKEX),Consumer Cyclical,6.6,0.8286,0.8428,-1.68,9.55,11.38,-16.12,14.44,24
+2026-12-07,KEY,KeyCorp,United States (NYSE & Nasdaq),Financial Services,20.3,2.1757,2.1367,1.83,19.22,21.96,-12.46,14.29,16
+2026-12-07,WSM,"Williams-Sonoma, Inc.",United States (NYSE & Nasdaq),Consumer Cyclical,22.6,10.4446,10.5069,-0.59,193.32,226.73,-14.74,14.15,13
+2026-12-07,TTWO,Take-Two Interactive,United States (NYSE & Nasdaq),Communication Services,43.5,6.4752,5.2919,22.36,232.38,214.69,8.24,14.12,15
+2026-12-07,VOD.L,Vodafone Group,United Kingdom (LSE),Communication Services,31.9,0.1244,0.1261,-1.32,106.2,125.57,-15.43,14.11,11
+2026-12-07,BARC.L,Barclays,United Kingdom (LSE),Financial Services,71.0,0.6241,0.6421,-2.81,413.0,496.65,-16.84,14.03,14
+2026-12-07,9888.HK,Baidu,Hong Kong (HKEX),Communication Services,21.8,5.4034,6.4232,-15.88,62.8,89.55,-29.87,13.99,9
+2026-12-07,S63.SI,Singapore Technologies Engineering,Singapore (SGX),Industrials,21.7,0.3896,0.3833,1.65,9.02,10.28,-12.26,13.91,13
+2026-12-07,JPM,JPMorgan Chase,United States (NYSE & Nasdaq),Financial Services,844.1,25.6672,24.954,2.86,317.85,356.86,-10.93,13.79,16
+2026-12-07,ADYEN.AS,Adyen,Netherlands (Euronext Amsterdam),Technology,28.8,44.8471,46.7315,-4.03,843.8,1026.6,-17.81,13.78,30
+2026-12-07,SCA-B.ST,SCA B,Sweden (Nasdaq Stockholm),Basic Materials,7.5,5.012,4.5818,9.39,111.2,116.0,-4.14,13.53,12
+2026-12-07,EOG,EOG Resources,United States (NYSE & Nasdaq),Energy,77.7,17.0108,14.4855,17.43,149.91,144.22,3.95,13.48,29
+2026-12-07,STMPA.PA,STMicroelectronics,France (Euronext Paris),Technology,38.4,2.6442,2.5808,2.46,39.8,44.71,-10.99,13.45,15
+2026-12-07,0700.HK,Tencent Holdings Limited,Hong Kong (HKEX),Communication Services,391.3,28.3991,30.9963,-8.38,340.4,435.4,-21.82,13.44,36
+2026-12-07,0968.HK,Xinyi Solar,Hong Kong (HKEX),Technology,1.9,0.1534,0.1719,-10.75,1.63,2.15,-24.19,13.44,7
+2026-12-07,PRX.AS,Prosus,Netherlands (Euronext Amsterdam),Consumer Cyclical,68.8,4.1869,4.3456,-3.65,30.56,36.85,-17.07,13.42,16
+2026-12-07,NWSA,News Corp (Class A),United States (NYSE & Nasdaq),Communication Services,14.0,1.5104,1.5117,-0.09,26.2,30.29,-13.5,13.41,5
+2026-12-07,APTV,Aptiv,United States (NYSE & Nasdaq),Consumer Cyclical,7.7,6.0277,6.5118,-7.43,37.98,47.95,-20.79,13.36,19
+2026-12-07,UNI.MC,Unicaja,Spain (BME),Financial Services,9.0,0.287,0.2761,3.97,3.24,3.56,-9.2,13.17,14
+2026-12-07,MTB,M&T Bank,United States (NYSE & Nasdaq),Financial Services,29.7,21.097,21.0678,0.14,206.98,237.82,-12.97,13.11,18
+2026-12-07,RIO.L,Rio Tinto,United Kingdom (LSE),Basic Materials,130.3,7.7591,8.2782,-6.27,6171.0,7641.0,-19.24,12.97,19
+2026-12-07,D05.SI,DBS Group Holdings,Singapore (SGX),Financial Services,144.6,4.3595,4.4327,-1.65,65.92,77.21,-14.62,12.97,15
+2026-12-07,AAL.L,Anglo American plc,United Kingdom (LSE),Basic Materials,49.4,2.3133,2.3552,-1.78,3552.0,4166.0,-14.74,12.96,13
+2026-12-07,IVZ,Invesco,United States (NYSE & Nasdaq),Financial Services,12.8,3.3123,3.2613,1.56,29.09,32.82,-11.37,12.93,16
+2026-12-07,UNH,UnitedHealth Group,United States (NYSE & Nasdaq),Healthcare,324.5,23.4669,22.4354,4.6,362.16,394.71,-8.25,12.85,27
+2026-12-07,NWS,News Corp (Class B),United States (NYSE & Nasdaq),Communication Services,15.8,1.5104,1.5117,-0.09,29.43,33.8,-12.92,12.83,5
+2026-12-07,SHEL.L,Shell plc,United Kingdom (LSE),Energy,274.3,5.9899,4.9035,22.16,3757.5,3436.63,9.34,12.82,20
+2026-12-07,CVS,CVS Health,United States (NYSE & Nasdaq),Healthcare,110.1,8.7049,8.5071,2.32,86.05,96.05,-10.41,12.73,27
+2026-12-07,0101.HK,Hang Lung Properties Limited,Hong Kong (HKEX),Real Estate,4.0,0.603,0.6175,-2.35,6.0,7.07,-15.07,12.72,10
+2026-12-07,MSFT,Microsoft,United States (NYSE & Nasdaq),Technology,3341.8,24.2636,23.5733,2.93,450.0,498.74,-9.77,12.7,33
+2026-12-07,ATM.NZ,The a2 Milk Company Limited,New Zealand (NZX),Consumer Defensive,2.8,0.3859,0.387,-0.29,7.03,8.08,-12.99,12.7,5
+2026-12-07,MCHP,Microchip Technology,United States (NYSE & Nasdaq),Technology,34.0,4.4574,4.5652,-2.36,62.5,73.56,-15.04,12.68,25
+2026-12-07,NTRS,Northern Trust,United States (NYSE & Nasdaq),Financial Services,30.5,12.9867,12.5678,3.33,168.4,185.67,-9.3,12.63,12
+2026-12-07,BPE.MI,BPER Banca,Italy (Borsa Italiana),Financial Services,27.5,1.3148,1.3014,1.03,12.28,13.89,-11.57,12.6,10
+2026-12-07,GNE.NZ,Genesis Energy Limited,New Zealand (NZX),Utilities,1.7,0.1569,0.1557,0.78,2.38,2.7,-11.8,12.58,5
+2026-12-07,AMP.AX,AMP,Australia (ASX),Financial Services,3.2,0.1457,0.1502,-3.0,2.06,2.44,-15.57,12.57,9
+2026-12-07,VST,Vistra Corp.,United States (NYSE & Nasdaq),Utilities,43.8,10.3252,10.4157,-0.87,129.05,149.06,-13.42,12.55,10
+2026-12-07,BNY,BNY Mellon,United States (NYSE & Nasdaq),Financial Services,98.3,10.4072,10.2458,1.58,146.14,164.13,-10.96,12.54,15
+2026-12-07,RF,Regions Financial Corporation,United States (NYSE & Nasdaq),Financial Services,22.4,2.8492,2.8426,0.23,26.43,30.09,-12.17,12.4,17
+2026-12-07,ABBN.SW,ABB Ltd,Switzerland (SIX),Industrials,149.0,3.6864,3.5762,3.08,70.52,77.76,-9.31,12.39,13
+2026-12-07,INTU,Intuit,United States (NYSE & Nasdaq),Technology,72.9,25.9014,27.003,-4.08,276.65,331.16,-16.46,12.38,30
+2026-12-07,CPRT,Copart,United States (NYSE & Nasdaq),Industrials,26.3,1.7676,1.8314,-3.49,28.38,33.72,-15.84,12.35,8
+2026-12-07,PODD,Insulet Corporation,United States (NYSE & Nasdaq),Healthcare,9.2,7.9106,7.7109,2.59,133.11,147.48,-9.74,12.33,25
+2026-12-07,ISP.MI,Intesa Sanpaolo,Italy (Borsa Italiana),Financial Services,106.9,0.6532,0.651,0.34,5.71,6.48,-11.96,12.3,13
+2026-12-07,STAN.L,Standard Chartered,United Kingdom (LSE),Financial Services,55.1,2.7991,2.8057,-0.24,1967.0,2244.0,-12.34,12.1,8
+2026-12-07,APE.AX,Eagers Automotive,Australia (ASX),Consumer Cyclical,2.7,1.0456,1.2908,-19.0,14.65,21.26,-31.09,12.09,13
+2026-12-07,ROST,Ross Stores,United States (NYSE & Nasdaq),Consumer Cyclical,65.8,8.9727,8.8728,1.13,205.03,230.25,-10.95,12.08,12
+2026-12-07,BKR,Baker Hughes,United States (NYSE & Nasdaq),Energy,48.6,2.8274,3.1607,-10.54,48.91,63.2,-22.61,12.07,9
+2026-12-07,RJF,Raymond James Financial,United States (NYSE & Nasdaq),Financial Services,30.9,16.4767,15.9942,3.02,161.64,177.68,-9.03,12.05,12
+2026-12-07,AZM.MI,Azimut,Italy (Borsa Italiana),Financial Services,5.4,3.8505,3.6456,5.62,36.73,39.23,-6.37,11.99,7
+2026-12-07,DNL.AX,Dyno Nobel,Australia (ASX),Basic Materials,3.9,0.2148,0.2177,-1.33,3.36,3.87,-13.22,11.89,14
+2026-12-07,PNC,PNC Financial Services,United States (NYSE & Nasdaq),Financial Services,84.4,21.3597,21.5159,-0.73,212.82,243.36,-12.55,11.82,20
+2026-12-07,XYZ,"Block, Inc.",United States (NYSE & Nasdaq),Technology,46.5,5.4009,5.1551,4.77,76.94,82.76,-7.03,11.8,46
+2026-12-07,CA.PA,Carrefour,France (Euronext Paris),Consumer Defensive,10.6,1.7975,1.8713,-3.94,13.83,16.41,-15.7,11.76,13
+2026-12-07,PLD,Prologis,United States (NYSE & Nasdaq),Real Estate,124.8,3.6025,3.4025,5.88,128.37,136.26,-5.79,11.67,4
+2026-12-07,A2M.AX,a2 Milk Company,Australia (ASX),Consumer Defensive,2.8,0.3731,0.3795,-1.69,5.75,6.64,-13.36,11.67,10
+2026-12-07,ACA.PA,Crédit Agricole,France (Euronext Paris),Financial Services,51.6,2.4458,2.4865,-1.64,15.77,18.15,-13.11,11.47,13
+2026-12-07,9618.HK,JD.com,Hong Kong (HKEX),Consumer Cyclical,34.7,16.6175,16.1217,3.08,99.5,108.6,-8.38,11.46,7
+2026-12-07,FBK.MI,FinecoBank,Italy (Borsa Italiana),Financial Services,14.0,1.2901,1.2663,1.88,21.14,23.37,-9.54,11.42,15
+2026-12-07,LR.PA,Legrand,France (Euronext Paris),Industrials,37.6,7.1443,6.7735,5.47,132.55,140.9,-5.93,11.4,16
+2026-12-07,BMED.MI,Banca Mediolanum,Italy (Borsa Italiana),Financial Services,17.1,1.63,1.5756,3.45,21.3,23.13,-7.89,11.34,7
+2026-12-07,ME8U.SI,Mapletree Industrial Trust,Singapore (SGX),Real Estate,3.6,0.1177,0.1205,-2.29,1.64,1.9,-13.55,11.26,13
+2026-12-07,A17U.SI,CapitaLand Ascendas REIT,Singapore (SGX),Real Estate,8.0,0.1568,0.1583,-0.99,2.08,2.37,-12.24,11.25,13
+2026-12-07,STLAM.MI,Stellantis,Italy (Borsa Italiana),Consumer Cyclical,10.0,0.8797,1.1355,-22.53,3.17,4.79,-33.7,11.17,10
+2026-12-07,EQIX,Equinix,United States (NYSE & Nasdaq),Real Estate,100.4,20.695,18.885,9.58,1014.52,1030.81,-1.58,11.16,6
+2026-12-07,T,AT&T,United States (NYSE & Nasdaq),Communication Services,154.3,2.5979,2.5637,1.33,22.9,25.39,-9.82,11.15,23
+2026-12-07,STJ.L,St. James's Place,United Kingdom (LSE),Financial Services,6.7,1.0725,1.0667,0.54,1037.0,1160.0,-10.6,11.14,14
+2026-12-07,WEIR.L,Weir Group,United Kingdom (LSE),Industrials,7.8,1.4175,1.477,-4.03,2312.0,2723.8,-15.12,11.09,21
+2026-12-07,SLB,Schlumberger,United States (NYSE & Nasdaq),Energy,71.5,3.0707,3.206,-4.22,48.43,57.17,-15.28,11.06,23
+2026-12-07,GDG.AX,Generation Development Group,Australia (ASX),Financial Services,0.7,0.148,0.1691,-12.46,2.57,3.36,-23.51,11.05,10
+2026-12-07,EVN.AX,Evolution Mining,Australia (ASX),Basic Materials,18.0,1.0524,1.0406,1.13,13.23,14.69,-9.88,11.01,13
+2026-12-07,U11.SI,United Overseas Bank,Singapore (SGX),Financial Services,45.5,3.4814,3.5848,-2.88,35.82,41.6,-13.89,11.01,13
+2026-12-07,AVGO,Broadcom,United States (NYSE & Nasdaq),Technology,1514.1,19.2739,19.323,-0.25,317.18,357.25,-11.22,10.97,50
+2026-12-07,AMP,Ameriprise Financial,United States (NYSE & Nasdaq),Financial Services,43.2,51.5562,51.5446,0.02,497.53,558.66,-10.94,10.96,13
+2026-12-07,WDAY,"Workday, Inc.",United States (NYSE & Nasdaq),Technology,41.3,13.1564,13.2127,-0.43,173.52,195.79,-11.37,10.94,41
+2026-12-07,WFC,Wells Fargo,United States (NYSE & Nasdaq),Financial Services,241.9,8.0482,7.9681,1.01,80.59,89.44,-9.89,10.9,22
+2026-12-07,TTE.PA,TotalEnergies,France (Euronext Paris),Energy,190.7,11.7241,9.9382,17.97,80.55,75.22,7.08,10.89,21
+2026-12-07,BOL.ST,Boliden,Sweden (Nasdaq Stockholm),Basic Materials,13.7,53.3995,52.2921,2.12,499.7,547.6,-8.75,10.87,9
+2026-12-07,SHRIRAMFIN.NS,Shriram Finance,India (NSE),Financial Services,22.9,70.5892,71.7728,-1.65,903.95,1032.87,-12.48,10.83,33
+2026-12-07,EDV.L,Endeavour Mining,United Kingdom (LSE),Basic Materials,11.5,6.2892,7.0945,-11.35,3679.0,4722.04,-22.09,10.74,9
+2026-12-07,GLE.PA,Société Générale,France (Euronext Paris),Financial Services,52.6,9.3186,9.026,3.24,67.85,73.34,-7.49,10.73,16
+2026-12-07,USB,U.S. Bancorp,United States (NYSE & Nasdaq),Financial Services,88.4,5.8582,5.7976,1.05,56.72,62.78,-9.65,10.7,22
+2026-12-07,JBHT,J.B. Hunt,United States (NYSE & Nasdaq),Industrials,22.1,9.843,10.1154,-2.69,237.04,273.21,-13.24,10.55,23
+2026-12-07,BAS.DE,BASF,Germany (XETRA),Basic Materials,47.6,3.1671,2.9774,6.37,51.14,53.36,-4.16,10.53,14
+2026-12-07,UCG.MI,UniCredit,Italy (Borsa Italiana),Financial Services,126.2,8.9523,8.3514,7.2,77.81,80.46,-3.29,10.49,12
+2026-12-07,GL,Globe Life,United States (NYSE & Nasdaq),Financial Services,11.6,16.3786,16.5046,-0.76,154.41,173.92,-11.22,10.46,11
+2026-12-07,NWG.L,NatWest Group,United Kingdom (LSE),Financial Services,60.0,0.798,0.8474,-5.83,585.8,699.8,-16.29,10.46,14
+2026-12-07,DVN,Devon Energy,United States (NYSE & Nasdaq),Energy,49.7,4.905,4.8247,1.66,43.59,47.75,-8.71,10.37,14
+2026-12-07,NDA-SE.ST,Nordea Bank Abp,Sweden (Nasdaq Stockholm),Financial Services,58.8,1.5608,1.5493,0.74,180.0,199.15,-9.62,10.36,10
+2026-12-07,MT.AS,ArcelorMittal,Netherlands (Euronext Amsterdam),Basic Materials,46.1,7.1918,7.5827,-5.16,56.68,67.07,-15.49,10.33,9
+2026-12-07,SOLV,Solventum,United States (NYSE & Nasdaq),Healthcare,14.7,7.5755,7.2236,4.87,86.69,91.69,-5.45,10.32,15
+2026-12-07,TEF.MC,Telefónica,Spain (BME),Communication Services,20.7,0.4026,0.3919,2.72,3.4,3.68,-7.58,10.3,9
+2026-12-07,SHELL.AS,Shell plc,Netherlands (Euronext Amsterdam),Energy,274.3,5.7304,4.6326,23.7,45.08,39.75,13.42,10.28,5
+2026-12-07,S58.SI,SATS,Singapore (SGX),Industrials,4.1,0.2485,0.2507,-0.91,3.59,4.04,-11.14,10.23,7
+2026-12-07,GAW.L,Games Workshop,United Kingdom (LSE),Consumer Cyclical,7.1,6.5323,6.5323,-0.0,16570.0,18449.24,-10.19,10.19,4
+2026-12-07,HINDALCO.NS,Hindalco Industries,India (NSE),Basic Materials,21.7,110.6731,110.7518,-0.07,907.5,1011.0,-10.24,10.17,24
+2026-12-07,VHP.NZ,Vital Healthcare Property Trust,New Zealand (NZX),Real Estate,0.7,0.1104,0.1104,0.0,1.64,1.83,-10.16,10.16,3
+2026-12-07,1928.HK,Sands China,Hong Kong (HKEX),Consumer Cyclical,,0.122,0.1472,-17.1,9.81,13.48,-27.24,10.14,14
+2026-12-07,MIN.AX,Mineral Resources,Australia (ASX),Basic Materials,5.6,2.8044,3.5708,-21.46,42.59,62.23,-31.56,10.1,14
+2026-12-07,9999.HK,NetEase,Hong Kong (HKEX),Communication Services,65.8,13.5933,14.2042,-4.3,161.1,188.07,-14.34,10.04,17
+2026-12-07,BAMI.MI,Banco BPM,Italy (Borsa Italiana),Financial Services,22.0,1.3801,1.4245,-3.11,13.49,15.53,-13.14,10.03,14
+2026-12-07,MRL.MC,Merlin Properties,Spain (BME),Real Estate,7.8,0.5708,0.5745,-0.65,11.64,13.03,-10.64,9.99,15
+2026-12-07,NDA-FI.HE,Nordea,Finland (Nasdaq Helsinki),Financial Services,58.9,1.5632,1.5718,-0.55,16.03,17.91,-10.5,9.95,6
+2026-12-07,INVP.L,Investec,United Kingdom (LSE),Financial Services,4.7,0.9509,0.9891,-3.86,578.0,670.0,-13.73,9.87,4
+2026-12-07,RRL.AX,Regis Resources,Australia (ASX),Basic Materials,3.6,1.013,1.0328,-1.92,7.16,8.12,-11.77,9.85,10
+2026-12-07,2359.HK,WuXi AppTec,Hong Kong (HKEX),Healthcare,76.4,9.8402,8.8964,10.61,197.1,195.4,0.87,9.74,10
+2026-12-07,MONC.MI,Moncler,Italy (Borsa Italiana),Consumer Cyclical,11.6,2.4922,2.5974,-4.05,39.54,45.84,-13.74,9.69,24
+2026-12-07,DLR,Digital Realty,United States (NYSE & Nasdaq),Real Estate,65.2,2.8926,2.8913,0.04,169.42,187.11,-9.45,9.49,5
+2026-12-07,UBER,Uber,United States (NYSE & Nasdaq),Technology,131.8,4.3877,4.6329,-5.29,64.56,75.76,-14.78,9.49,37
+2026-12-07,DVA,DaVita,United States (NYSE & Nasdaq),Healthcare,10.4,16.9187,17.0153,-0.57,165.51,183.99,-10.04,9.47,8
+2026-12-07,KKR,KKR & Co.,United States (NYSE & Nasdaq),Financial Services,87.0,7.1886,7.3684,-2.44,94.77,107.51,-11.85,9.41,24
+2026-12-07,2618.HK,JD Logistics,Hong Kong (HKEX),Industrials,6.7,1.4386,1.642,-12.39,8.62,11.02,-21.73,9.34,12
+2026-12-07,NHC.AX,New Hope,Australia (ASX),Energy,3.0,0.4234,0.4239,-0.11,5.48,6.05,-9.44,9.33,6
+2026-12-07,1093.HK,CSPC Pharmaceutical Group,Hong Kong (HKEX),Healthcare,12.5,0.698,0.6813,2.45,8.6,9.23,-6.87,9.32,7
+2026-12-07,LYB,LyondellBasell,United States (NYSE & Nasdaq),Basic Materials,17.9,6.3122,6.4721,-2.47,55.38,62.76,-11.76,9.29,17
+2026-12-07,SAB.MC,Banco Sabadell,Spain (BME),Financial Services,17.7,0.3333,0.3238,2.92,3.49,3.73,-6.36,9.28,16
+2026-12-07,EXPD,Expeditors International,United States (NYSE & Nasdaq),Industrials,26.7,9.6202,8.0707,19.2,206.97,188.03,10.07,9.13,15
+2026-12-07,FICO,Fair Isaac,United States (NYSE & Nasdaq),Technology,14.0,50.9481,64.3102,-20.78,653.46,932.26,-29.91,9.13,17
+2026-12-07,RHM.DE,Rheinmetall,Germany (XETRA),Industrials,40.4,46.4416,53.6788,-13.48,800.2,1034.0,-22.61,9.13,21
+2026-12-07,SEB-A.ST,SEB A,Sweden (Nasdaq Stockholm),Financial Services,39.4,18.6874,18.3304,1.95,210.3,226.5,-7.15,9.1,11
+2026-12-07,ABB.ST,ABB Ltd,Sweden (Nasdaq Stockholm),Industrials,149.4,4.105,3.9867,2.97,860.4,916.0,-6.07,9.04,2
+2026-12-07,BAJAJFINSV.NS,Bajaj Finserv,India (NSE),Financial Services,30.6,94.15,94.9241,-0.82,1776.6,1970.0,-9.82,9.0,4
+2026-12-07,RR.L,Rolls-Royce Holdings,United Kingdom (LSE),Industrials,149.0,0.5088,0.4924,3.32,1406.2,1489.4,-5.59,8.91,17
+2026-12-07,CNU.AX,Chorus,Australia (ASX),Communication Services,1.9,0.257,0.241,6.64,6.82,6.97,-2.24,8.88,3
+2026-12-07,PRN.AX,Perenti,Australia (ASX),Basic Materials,1.2,0.2232,0.2266,-1.51,2.01,2.24,-10.39,8.88,6
+2026-12-07,PLTR,Palantir Technologies,United States (NYSE & Nasdaq),Technology,428.7,2.5661,2.3142,10.89,177.92,174.33,2.06,8.83,34
+2026-12-07,FITB,Fifth Third Bancorp,United States (NYSE & Nasdaq),Financial Services,44.8,4.8815,4.8856,-0.08,49.58,54.42,-8.89,8.81,15
+2026-12-07,S32.AX,South32,Australia (ASX),Basic Materials,13.4,0.2552,0.2586,-1.3,4.56,5.06,-9.93,8.63,4
+2026-12-07,2269.HK,WuXi Biologics,Hong Kong (HKEX),Healthcare,24.3,1.8905,1.8492,2.23,46.16,49.3,-6.37,8.6,14
+2026-12-07,0857.HK,PetroChina Company Limited,Hong Kong (HKEX),Energy,225.6,1.0024,0.9579,4.64,9.65,10.05,-3.95,8.59,13
+2026-12-07,EPI-A.ST,Epiroc A,Sweden (Nasdaq Stockholm),Industrials,28.1,10.1054,9.975,1.31,241.5,260.38,-7.25,8.56,16
+2026-12-07,ZBRA,Zebra Technologies,United States (NYSE & Nasdaq),Technology,15.6,22.273,22.252,0.09,332.15,362.74,-8.43,8.52,17
+2026-12-07,SLF.TO,Sun Life Financial Inc.,Canada (TSX),Financial Services,39.0,8.5642,8.6783,-1.32,100.1,110.98,-9.8,8.48,13
+2026-12-07,LLOY.L,Lloyds Banking Group,United Kingdom (LSE),Financial Services,69.8,0.1127,0.1216,-7.37,94.8,112.6,-15.81,8.44,16
+2026-12-07,IRM,Iron Mountain,United States (NYSE & Nasdaq),Real Estate,31.4,2.716,2.7315,-0.57,105.56,115.96,-8.97,8.4,7
+2026-12-07,GIS,General Mills,United States (NYSE & Nasdaq),Consumer Defensive,17.9,3.1309,3.2099,-2.46,33.51,37.58,-10.82,8.36,19
+2026-12-07,HBAN,Huntington Bancshares,United States (NYSE & Nasdaq),Financial Services,28.8,1.7478,1.877,-6.88,14.3,16.86,-15.2,8.32,18
+2026-12-07,MB.MI,Mediobanca,Italy (Borsa Italiana),Financial Services,22.5,1.8644,1.8666,-0.11,25.74,28.1,-8.4,8.29,3
+2026-12-07,AJBU.SI,Keppel DC Reit,Singapore (SGX),Real Estate,4.3,0.1275,0.1263,0.95,2.03,2.19,-7.31,8.26,11
+2026-12-07,1088.HK,China Shenhua Energy,Hong Kong (HKEX),Energy,108.3,2.8037,2.935,-4.48,38.78,44.42,-12.69,8.21,9
+2026-12-07,RY.TO,Royal Bank of Canada,Canada (TSX),Financial Services,260.5,19.6529,19.4225,1.19,269.48,289.66,-6.97,8.16,10
+2026-12-07,MAP.MC,Mapfre,Spain (BME),Financial Services,13.5,0.4225,0.4231,-0.13,4.06,4.42,-8.24,8.11,8
+2026-12-07,APO,Apollo Global Management,United States (NYSE & Nasdaq),Financial Services,71.2,10.593,10.7357,-1.33,120.51,133.03,-9.41,8.08,23
+2026-12-07,PST.MI,Poste italiane,Italy (Borsa Italiana),Industrials,41.6,1.9576,1.9736,-0.81,24.08,26.4,-8.8,7.99,6
+2026-12-07,TMUS,T-Mobile US,United States (NYSE & Nasdaq),Communication Services,178.1,14.0702,13.8955,1.26,168.17,180.25,-6.7,7.96,21
+2026-12-07,ABX.TO,Barrick Mining Corporation,Canada (TSX),Basic Materials,61.8,4.1905,4.3856,-4.45,53.99,61.62,-12.39,7.94,15
+2026-12-07,GGP.AX,Greatland Resources,Australia (ASX),Basic Materials,4.8,0.8281,0.8076,2.53,10.87,11.49,-5.4,7.93,12
+2026-12-07,BNS.TO,Bank of Nova Scotia,Canada (TSX),Financial Services,101.3,10.3657,10.2967,0.67,119.18,128.5,-7.25,7.92,7
+2026-12-07,BX,Blackstone Inc.,United States (NYSE & Nasdaq),Financial Services,150.4,7.3601,7.4905,-1.74,121.88,134.86,-9.63,7.89,25
+2026-12-07,TITAN.NS,Titan Company,India (NSE),Consumer Cyclical,43.7,83.9483,84.8442,-1.06,4575.0,5020.0,-8.86,7.8,27
+2026-12-07,360.AX,Life360,Australia (ASX),Technology,3.2,1.0086,0.9437,6.88,19.87,20.03,-0.8,7.68,8
+2026-12-07,BHP.AX,BHP,Australia (ASX),Basic Materials,193.8,2.571,2.5768,-0.22,57.97,62.93,-7.89,7.67,13
+2026-12-07,CNC,Centene Corporation,United States (NYSE & Nasdaq),Healthcare,32.3,5.5708,5.3125,4.86,65.27,67.04,-2.64,7.5,21
+2026-12-07,BRG.AX,Breville Group,Australia (ASX),Consumer Cyclical,2.8,1.1911,1.191,0.01,29.53,31.88,-7.36,7.37,14
+2026-12-07,DRR.AX,Deterra Royalties,Australia (ASX),Basic Materials,1.3,0.2727,0.2778,-1.83,3.85,4.24,-9.2,7.37,9
+2026-12-07,CSCO,Cisco,United States (NYSE & Nasdaq),Technology,431.5,6.0493,5.6023,7.98,109.46,108.78,0.63,7.35,28
+2026-12-07,U96.SI,Sembcorp Industries,Singapore (SGX),Utilities,7.8,0.6208,0.6253,-0.73,5.71,6.21,-8.05,7.32,5
+2026-12-07,9CI.SI,CapitaLand Investment,Singapore (SGX),Real Estate,8.6,0.1283,0.1389,-7.63,2.22,2.61,-14.94,7.31,13
+2026-12-07,BCE.TO,BCE Inc.,Canada (TSX),Communication Services,19.9,2.6844,2.6526,1.2,30.38,32.35,-6.09,7.29,18
+2026-12-07,AGN.AS,Aegon,Netherlands (Euronext Amsterdam),Financial Services,12.5,0.9792,0.9172,6.76,7.94,7.98,-0.53,7.29,6
+2026-12-07,ATCO-A.ST,Atlas Copco A,Sweden (Nasdaq Stockholm),Industrials,91.4,7.7035,7.3836,4.33,194.4,200.3,-2.95,7.28,15
+2026-12-07,NEM,Newmont,United States (NYSE & Nasdaq),Basic Materials,118.9,9.7338,10.0556,-3.2,114.43,127.76,-10.43,7.23,9
+2026-12-07,COL.MC,Inmobiliaria Colonial,Spain (BME),Real Estate,3.4,0.3769,0.3708,1.66,5.01,5.3,-5.47,7.13,12
+2026-12-07,ROK,Rockwell Automation,United States (NYSE & Nasdaq),Industrials,44.2,16.7387,16.6972,0.25,402.62,432.25,-6.85,7.1,26
+2026-12-07,0003.HK,Hong Kong and China Gas Company Limited,Hong Kong (HKEX),Utilities,17.2,0.3488,0.3294,5.9,7.22,7.3,-1.16,7.06,8
+2026-12-07,TFC,Truist Financial,United States (NYSE & Nasdaq),Financial Services,55.3,4.8659,5.0084,-2.85,46.1,51.11,-9.81,6.96,16
+2026-12-07,0066.HK,MTR Corporation Ltd,Hong Kong (HKEX),Industrials,24.6,1.6256,1.6117,0.86,30.96,32.96,-6.07,6.93,7
+2026-12-07,SDLF.L,Standard Life,United Kingdom (LSE),Financial Services,11.4,0.7597,0.7506,1.21,879.0,932.22,-5.71,6.92,5
+2026-12-07,ML.PA,Michelin,France (Euronext Paris),Unclassified,,3.1946,3.2277,-1.03,32.39,35.16,-7.88,6.85,13
+2026-12-07,PRU.AX,Perseus Mining,Australia (ASX),Basic Materials,6.1,0.8267,0.7362,12.3,7.03,6.67,5.47,6.83,4
+2026-12-07,0388.HK,HKEx Limited,Hong Kong (HKEX),Financial Services,58.8,15.5992,16.0227,-2.64,364.2,402.0,-9.4,6.76,18
+2026-12-07,TT,Trane Technologies,United States (NYSE & Nasdaq),Industrials,92.5,17.7387,17.5274,1.21,422.35,446.82,-5.48,6.69,26
+2026-12-07,0386.HK,Sinopec Corp,Hong Kong (HKEX),Energy,68.6,0.4136,0.4144,-0.18,4.45,4.78,-6.83,6.65,14
+2026-12-07,ADI,Analog Devices,United States (NYSE & Nasdaq),Technology,169.0,19.8026,19.1746,3.28,350.09,362.25,-3.36,6.64,27
+2026-12-07,RSG.AX,Resolute Mining,Australia (ASX),Basic Materials,1.8,0.1677,0.1726,-2.85,1.29,1.42,-9.47,6.62,4
+2026-12-07,VNT.AX,Ventia Services Group,Australia (ASX),Industrials,2.8,0.3623,0.3694,-1.92,5.24,5.73,-8.46,6.54,13
+2026-12-07,GPC,Genuine Parts Company,United States (NYSE & Nasdaq),Consumer Cyclical,17.3,8.1394,8.3048,-1.99,125.25,136.89,-8.5,6.51,11
+2026-12-07,GIL.TO,Gildan Activewear Inc.,Canada (TSX),Consumer Cyclical,6.4,4.0821,5.5307,-26.19,49.43,73.36,-32.62,6.43,12
+2026-12-07,MFT.NZ,Mainfreight Limited,New Zealand (NZX),Industrials,3.9,3.7104,3.2955,12.59,71.74,67.55,6.2,6.39,6
+2026-12-07,TRMB,Trimble Inc.,United States (NYSE & Nasdaq),Technology,12.5,4.0315,4.1234,-2.23,54.4,59.47,-8.53,6.3,13
+2026-12-07,BMO.TO,Bank of Montreal,Canada (TSX),Financial Services,110.8,18.3799,18.18,1.1,228.61,241.07,-5.17,6.27,13
+2026-12-07,BGL.AX,Bellevue Gold,Australia (ASX),Basic Materials,1.6,0.2065,0.1919,7.6,1.67,1.64,1.34,6.26,9
+2026-12-07,PH,Parker Hannifin,United States (NYSE & Nasdaq),Industrials,119.9,41.2488,39.2395,5.12,951.1,960.58,-0.99,6.11,23
+2026-12-07,MNG.L,M&G,United Kingdom (LSE),Financial Services,10.2,0.3107,0.3166,-1.88,329.2,357.33,-7.87,5.99,9
+2026-12-07,ELV,Elevance Health,United States (NYSE & Nasdaq),Healthcare,84.0,30.2865,29.6343,2.2,388.96,403.93,-3.71,5.91,22
+2026-12-07,HUM,Humana,United States (NYSE & Nasdaq),Healthcare,51.6,18.7415,16.568,13.12,429.61,400.69,7.22,5.9,26
+2026-12-07,PRU.L,Prudential plc,United Kingdom (LSE),Financial Services,30.6,1.0269,1.0208,0.6,968.6,1022.43,-5.27,5.87,7
+2026-12-07,JSWSTEEL.NS,JSW Steel,India (NSE),Basic Materials,34.2,75.9389,72.8581,4.23,1303.6,1325.0,-1.62,5.85,31
+2026-12-07,CBRE,CBRE Group,United States (NYSE & Nasdaq),Real Estate,39.2,8.886,9.084,-2.18,136.08,147.85,-7.96,5.78,12
+2026-12-07,PWR,Quanta Services,United States (NYSE & Nasdaq),Industrials,98.7,21.7231,19.6413,10.6,654.85,624.3,4.89,5.71,29
+2026-12-07,ICG.L,ICG,United Kingdom (LSE),Financial Services,6.7,1.8789,1.9179,-2.03,1796.0,1945.69,-7.69,5.66,14
+2026-12-07,HSIC,Henry Schein,United States (NYSE & Nasdaq),Healthcare,9.4,5.9989,5.9984,0.01,84.75,89.81,-5.63,5.64,16
+2026-12-07,BNP.PA,BNP Paribas,France (Euronext Paris),Financial Services,110.8,12.9528,13.2168,-2.0,93.44,101.17,-7.64,5.64,11
+2026-12-07,HPQ,HP Inc.,United States (NYSE & Nasdaq),Technology,28.4,3.3701,3.2718,3.01,31.5,32.33,-2.55,5.56,12
+2026-12-07,NWL.AX,Netwealth Group,Australia (ASX),Financial Services,2.8,0.6563,0.7095,-7.49,17.59,20.23,-13.03,5.54,12
+2026-12-07,CM.TO,Canadian Imperial Bank of Commerce,Canada (TSX),Financial Services,98.2,12.5409,12.33,1.71,155.69,161.67,-3.7,5.41,11
+2026-12-07,CHTR,Charter Communications,United States (NYSE & Nasdaq),Communication Services,26.9,47.1943,45.2612,4.27,150.29,151.99,-1.12,5.39,10
+2026-12-07,AXP,American Express,United States (NYSE & Nasdaq),Financial Services,207.2,20.1562,20.1085,0.24,309.04,325.15,-4.96,5.2,25
+2026-12-07,VCT.NZ,Vector Limited,New Zealand (NZX),Utilities,2.5,0.3081,0.3062,0.63,4.57,4.79,-4.49,5.12,2
+2026-12-07,TXN,Texas Instruments,United States (NYSE & Nasdaq),Technology,257.9,11.5954,10.1005,14.8,282.19,257.18,9.72,5.08,27
+2026-12-07,JCI,Johnson Controls,United States (NYSE & Nasdaq),Industrials,86.6,7.4411,7.0979,4.84,144.29,144.54,-0.17,5.01,22
+2026-12-07,MG.TO,Magna International Inc.,Canada (TSX),Consumer Cyclical,16.6,7.8918,7.7562,1.75,91.51,94.59,-3.26,5.01,19
+2026-12-07,XRO.AX,Xero,Australia (ASX),Technology,9.2,2.5756,2.3775,8.33,78.82,76.24,3.39,4.94,12
+2026-12-07,Z74.SI,Singtel,Singapore (SGX),Communication Services,51.4,0.2111,0.2173,-2.84,4.1,4.45,-7.77,4.93,15
+2026-12-07,PKG,Packaging Corporation of America,United States (NYSE & Nasdaq),Consumer Cyclical,22.0,14.2037,12.9364,9.8,247.32,235.72,4.92,4.88,10
+2026-12-07,RMS.PA,Hermès,France (Euronext Paris),Consumer Cyclical,147.3,47.8356,50.8448,-5.92,1301.0,1457.0,-10.71,4.79,22
+2026-12-07,INVE-B.ST,Investor B,Sweden (Nasdaq Stockholm),Financial Services,123.3,27.5316,25.584,7.61,418.05,406.55,2.83,4.78,1
+2026-12-07,CFR.SW,Compagnie Financière Richemont SA,Switzerland (SIX),Consumer Cyclical,122.0,8.759,8.5265,2.73,177.1,180.76,-2.02,4.75,22
+2026-12-07,FBU.NZ,Fletcher Building Limited,New Zealand (NZX),Industrials,2.1,0.2482,0.255,-2.65,3.65,3.94,-7.36,4.71,13
+2026-12-07,6618.HK,JD Health,Hong Kong (HKEX),Healthcare,13.9,2.4685,2.5134,-1.79,34.24,36.6,-6.45,4.66,11
+2026-12-07,HLMA.L,Halma plc,United Kingdom (LSE),Industrials,,1.5018,1.4248,5.4,3632.0,3604.0,0.78,4.62,18
+2026-12-07,1024.HK,Kuaishou,Hong Kong (HKEX),Communication Services,11.5,1.6617,2.4396,-31.89,20.98,33.04,-36.5,4.61,26
+2026-12-07,LVS,Las Vegas Sands,United States (NYSE & Nasdaq),Consumer Cyclical,22.8,3.066,3.5156,-12.79,36.36,44.01,-17.38,4.59,15
+2026-12-07,1299.HK,AIA Group Limited,Hong Kong (HKEX),Financial Services,98.6,0.8716,0.8541,2.05,74.95,76.9,-2.54,4.59,6
+2026-12-07,ASB.AX,Austal,Australia (ASX),Industrials,1.3,0.2688,0.2487,8.04,4.57,4.42,3.51,4.53,6
+2026-12-07,1109.HK,China Resources Land Limited,Hong Kong (HKEX),Real Estate,25.8,3.7114,3.7808,-1.83,28.3,30.21,-6.31,4.48,15
+2026-12-07,ODFL,Old Dominion,United States (NYSE & Nasdaq),Industrials,37.5,6.7486,6.59,2.41,181.92,185.58,-1.97,4.38,20
+2026-12-07,COO,Cooper Companies (The),United States (NYSE & Nasdaq),Healthcare,11.6,4.9354,5.3607,-7.93,61.06,69.59,-12.26,4.33,16
+2026-12-07,PCAR,Paccar,United States (NYSE & Nasdaq),Industrials,59.9,6.8701,7.1723,-4.21,113.69,124.29,-8.53,4.32,13
+2026-12-07,ABDN.L,Aberdeen Group,United Kingdom (LSE),Financial Services,5.5,0.1556,0.1563,-0.49,238.0,250.0,-4.8,4.31,16
+2026-12-07,LIFCO-B.ST,Lifco B,Sweden (Nasdaq Stockholm),Industrials,12.9,10.6574,10.8832,-2.07,294.2,314.2,-6.37,4.3,7
+2026-12-07,BEN,Franklin Resources,United States (NYSE & Nasdaq),Financial Services,17.5,3.6351,3.5103,3.56,34.14,34.38,-0.7,4.26,12
+2026-12-07,BNR.DE,Brenntag,Germany (XETRA),Basic Materials,8.9,4.0416,4.1656,-2.98,56.74,61.16,-7.23,4.25,14
+2026-12-07,IMI.L,IMI,United Kingdom (LSE),Industrials,8.7,1.5467,1.5439,0.18,2924.0,3044.0,-3.94,4.12,15
+2026-12-07,CASY,Casey's,United States (NYSE & Nasdaq),Consumer Cyclical,26.7,23.5301,23.5869,-0.24,722.52,755.36,-4.35,4.11,18
+2026-12-07,DTE.DE,Deutsche Telekom,Germany (XETRA),Communication Services,141.9,2.564,2.5471,0.66,27.42,28.4,-3.45,4.11,16
+2026-12-07,HUBB,Hubbell Incorporated,United States (NYSE & Nasdaq),Industrials,23.4,23.0199,22.9132,0.47,442.85,459.11,-3.54,4.01,15
+2026-12-07,SNPS,Synopsys,United States (NYSE & Nasdaq),Technology,77.9,18.7736,17.512,7.2,406.45,393.84,3.2,4.0,23
+2026-12-07,COALINDIA.NS,Coal India,India (NSE),Energy,25.7,56.2536,56.4329,-0.32,387.5,404.92,-4.3,3.98,21
+2026-12-07,NWS.AX,News Corp Class B,Australia (ASX),Communication Services,15.8,1.565,1.5739,-0.57,44.79,46.9,-4.5,3.93,6
+2026-12-07,ABNB,Airbnb,United States (NYSE & Nasdaq),Consumer Cyclical,107.7,6.3784,6.1857,3.11,180.46,181.94,-0.81,3.92,38
+2026-12-07,BMY,Bristol Myers Squibb,United States (NYSE & Nasdaq),Healthcare,132.6,6.6886,6.558,1.99,64.88,66.14,-1.9,3.89,28
+2026-12-07,CIA.AX,Champion Iron,Australia (ASX),Basic Materials,0.7,0.2617,0.4537,-42.31,1.9,3.53,-46.18,3.87,12
+2026-12-07,3692.HK,Hansoh Pharmaceutical Group,Hong Kong (HKEX),Healthcare,28.1,1.1829,1.1223,5.4,36.34,35.79,1.53,3.87,17
+2026-12-07,BSL.AX,BlueScope,Australia (ASX),Basic Materials,,2.8116,2.468,13.92,34.35,31.21,10.06,3.86,13
+2026-12-07,MQG.AX,Macquarie Group,Australia (ASX),Unclassified,,13.8356,13.6698,1.21,240.13,246.6,-2.62,3.83,12
+2026-12-07,NTPC.NS,NTPC,India (NSE),Utilities,33.6,25.2934,24.897,1.59,322.0,329.35,-2.23,3.82,22
+2026-12-07,VOW3.DE,Volkswagen Group,Germany (XETRA),Consumer Cyclical,34.7,19.0819,23.1628,-17.62,64.0,81.3,-21.28,3.66,12
+2026-12-07,WPM.TO,Wheaton Precious Metals Corp.,Canada (TSX),Basic Materials,63.2,4.8619,5.0592,-3.9,198.02,214.07,-7.5,3.6,16
+2026-12-07,GMD.AX,Genesis Minerals,Australia (ASX),Basic Materials,9.9,0.7056,0.7239,-2.53,7.62,8.12,-6.09,3.56,6
+2026-12-07,PAYX,Paychex,United States (NYSE & Nasdaq),Technology,41.4,6.3911,6.3907,0.01,116.29,120.48,-3.48,3.49,20
+2026-12-07,INCY,Incyte,United States (NYSE & Nasdaq),Healthcare,24.5,8.6915,8.829,-1.56,120.37,126.75,-5.03,3.47,23
+2026-12-07,DPLM.L,Diploma,United Kingdom (LSE),Industrials,12.6,2.9032,2.7721,4.73,7210.0,7120.0,1.26,3.47,16
+2026-12-07,CMCSA,Comcast,United States (NYSE & Nasdaq),Communication Services,86.8,3.52,3.6222,-2.82,24.45,26.08,-6.27,3.45,21
+2026-12-07,3690.HK,Meituan,Hong Kong (HKEX),Consumer Cyclical,50.9,3.4343,4.1075,-16.39,64.65,80.6,-19.79,3.4,31
+2026-12-07,RIO.AX,Rio Tinto,Australia (ASX),Basic Materials,161.0,7.7085,8.7372,-11.77,150.49,177.36,-15.15,3.38,14
+2026-12-07,0001.HK,CK Hutchison Holdings Limited,Hong Kong (HKEX),Industrials,32.4,6.8283,6.8376,-0.14,66.2,68.6,-3.5,3.36,8
+2026-12-07,C38U.SI,CapitaLand Integrated Commercial Trust,Singapore (SGX),Real Estate,13.7,0.1222,0.1229,-0.5,2.25,2.34,-3.85,3.35,11
+2026-12-07,NWH.AX,NRW Holdings,Australia (ASX),Industrials,2.2,0.4821,0.4789,0.67,7.37,7.57,-2.65,3.32,11
+2026-12-07,PAH3.DE,Porsche SE,Germany (XETRA),Consumer Cyclical,7.7,12.2814,14.7597,-16.79,23.19,29.01,-20.06,3.27,3
+2026-12-07,TD.TO,Toronto-Dominion Bank,Canada (TSX),Financial Services,182.7,12.4144,12.525,-0.88,160.19,167.08,-4.12,3.24,12
+2026-12-07,CDNS,Cadence Design Systems,United States (NYSE & Nasdaq),Technology,80.3,9.8481,9.5436,3.19,292.62,292.7,-0.03,3.22,25
+2026-12-07,GM,General Motors,United States (NYSE & Nasdaq),Consumer Cyclical,71.2,14.7755,14.8389,-0.43,84.39,87.57,-3.63,3.2,23
+2026-12-07,2382.HK,Sunny Optical,Hong Kong (HKEX),Technology,8.7,4.232,4.3709,-3.18,63.15,67.3,-6.17,2.99,16
+2026-12-07,0016.HK,Sun Hung Kai Properties Limited,Hong Kong (HKEX),Real Estate,40.4,8.778,9.1078,-3.62,109.1,116.81,-6.6,2.98,11
+2026-12-07,SAF.PA,Safran,France (Euronext Paris),Industrials,138.6,12.5289,13.0671,-4.12,310.0,333.5,-7.05,2.93,19
+2026-12-07,Y92.SI,Thai Beverages,Singapore (SGX),Consumer Defensive,,1.1655,1.211,-3.76,0.42,0.45,-6.67,2.91,12
+2026-12-07,MBG.DE,Mercedes-Benz Group,Germany (XETRA),Consumer Cyclical,38.5,5.6085,6.8825,-18.51,37.48,47.69,-21.4,2.89,12
+2026-12-07,AMZN,Amazon,United States (NYSE & Nasdaq),Consumer Cyclical,2752.2,10.6705,10.5293,1.34,254.52,258.51,-1.54,2.88,58
+2026-12-07,DECK,Deckers Brands,United States (NYSE & Nasdaq),Consumer Cyclical,10.7,8.097,8.3965,-3.57,80.31,85.81,-6.41,2.84,22
+2026-12-07,1929.HK,Chow Tai Fook,Hong Kong (HKEX),Consumer Cyclical,14.2,1.0516,1.116,-5.77,11.24,12.28,-8.47,2.7,16
+2026-12-07,SMR.AX,Stanmore Resources,Australia (ASX),Basic Materials,1.6,0.1047,0.1167,-10.33,2.69,3.09,-13.02,2.69,3
+2026-12-07,ALFA.ST,Alfa Laval,Sweden (Nasdaq Stockholm),Industrials,22.2,25.5288,24.825,2.84,557.2,555.8,0.25,2.59,8
+2026-12-07,NIBE-B.ST,Nibe Industrier B,Sweden (Nasdaq Stockholm),Industrials,8.6,2.086,2.0171,3.42,44.33,43.96,0.84,2.58,11
+2026-12-07,0762.HK,China Unicom,Hong Kong (HKEX),Communication Services,20.6,0.602,0.6366,-5.44,5.28,5.74,-8.02,2.58,11
+2026-12-07,1810.HK,Xiaomi,Hong Kong (HKEX),Technology,78.8,1.2081,1.3172,-8.28,24.0,26.92,-10.85,2.57,18
+2026-12-07,PFI.NZ,Property for Industry Limited,New Zealand (NZX),Real Estate,0.6,0.1202,0.1239,-2.97,2.13,2.25,-5.54,2.57,2
+2026-12-07,NRG,NRG Energy,United States (NYSE & Nasdaq),Utilities,20.9,9.6715,11.1965,-13.62,99.39,118.43,-16.08,2.46,6
+2026-12-07,VICI,Vici Properties,United States (NYSE & Nasdaq),Real Estate,27.2,2.97,2.93,1.37,24.68,24.94,-1.06,2.43,1
+2026-12-07,GE,GE Aerospace,United States (NYSE & Nasdaq),Industrials,348.1,9.9582,9.7173,2.48,336.82,336.61,0.06,2.42,12
+2026-12-07,PGHN.SW,Partners Group Holding AG,Switzerland (SIX),Financial Services,19.2,44.5673,46.4844,-4.12,634.6,679.0,-6.54,2.42,15
+2026-12-07,VZ,Verizon,United States (NYSE & Nasdaq),Communication Services,200.8,5.3066,5.2805,0.49,48.45,49.37,-1.87,2.36,23
+2026-12-07,FDR.MC,Fluidra,Spain (BME),Consumer Cyclical,3.8,1.5476,1.5314,1.05,18.8,19.05,-1.31,2.36,6
+2026-12-07,G.MI,Generali,Italy (Borsa Italiana),Financial Services,72.1,3.4495,3.4061,1.27,44.42,44.87,-1.0,2.27,10
+2026-12-07,POT.NZ,Port of Tauranga Limited,New Zealand (NZX),Industrials,2.9,0.2779,0.2771,0.26,7.96,8.12,-1.96,2.22,5
+2026-12-07,MKC,McCormick & Company,United States (NYSE & Nasdaq),Consumer Defensive,13.2,3.2139,3.298,-2.55,49.14,51.53,-4.64,2.09,12
+2026-12-07,MAA,Mid-America Apartment Communities,United States (NYSE & Nasdaq),Real Estate,14.1,2.9618,3.099,-4.43,118.38,126.62,-6.51,2.08,7
+2026-12-07,HUB.AX,HUB24,Australia (ASX),Financial Services,3.8,2.1723,2.2025,-1.37,70.88,73.39,-3.42,2.05,17
+2026-12-07,TROW,T. Rowe Price,United States (NYSE & Nasdaq),Financial Services,22.3,10.1019,10.2803,-1.73,104.38,108.43,-3.74,2.01,15
+2026-12-07,TEP.PA,Teleperformance,France (Euronext Paris),Industrials,4.2,13.5503,14.1529,-4.26,66.02,70.44,-6.27,2.01,14
+2026-12-07,URW.PA,Unibail-Rodamco-Westfield,France (Euronext Paris),Real Estate,14.9,9.3927,9.4148,-0.24,94.96,97.14,-2.24,2.0,13
+2026-12-07,3988.HK,Bank of China Ltd,Hong Kong (HKEX),Financial Services,237.1,0.8065,0.79,2.08,5.76,5.76,0.09,1.99,12
+2026-12-07,INVH,Invitation Homes,United States (NYSE & Nasdaq),Real Estate,16.0,0.6888,0.6832,0.83,27.75,28.07,-1.15,1.98,2
+2026-12-07,ENT.L,Entain,United Kingdom (LSE),Consumer Cyclical,3.9,0.5968,0.6492,-8.07,475.0,527.8,-10.0,1.93,18
+2026-12-07,CARR,Carrier Global,United States (NYSE & Nasdaq),Industrials,45.8,3.1814,3.3084,-3.84,56.04,59.46,-5.74,1.9,26
+2026-12-07,FRT,Federal Realty Investment Trust,United States (NYSE & Nasdaq),Real Estate,9.8,3.1779,3.1903,-0.39,113.18,115.84,-2.29,1.9,6
+2026-12-07,SGRO.L,Segro,United Kingdom (LSE),Real Estate,16.4,0.4054,0.4049,0.12,933.4,950.2,-1.77,1.89,10
+2026-12-07,NN.AS,NN Group,Netherlands (Euronext Amsterdam),Financial Services,22.5,8.9284,8.7535,2.0,80.4,80.28,0.15,1.85,8
+2026-12-07,OTEX.TO,Open Text Corporation,Canada (TSX),Technology,5.4,4.2459,4.2613,-0.36,32.0,32.71,-2.19,1.83,12
+2026-12-07,PFG,Principal Financial Group,United States (NYSE & Nasdaq),Financial Services,23.3,10.0318,10.3912,-3.46,109.73,115.78,-5.22,1.76,13
+2026-12-07,MFC.TO,Manulife Financial Corporation,Canada (TSX),Financial Services,69.5,5.0262,5.0097,0.33,60.02,60.85,-1.36,1.69,15
+2026-12-07,INF.L,Informa,United Kingdom (LSE),Communication Services,15.7,0.6566,0.6608,-0.63,890.2,911.2,-2.3,1.67,14
+2026-12-07,SAN.NZ,Sanford Limited,New Zealand (NZX),Consumer Defensive,0.3,0.727,0.7383,-1.53,6.68,6.9,-3.18,1.65,2
+2026-12-07,HIG,Hartford (The),United States (NYSE & Nasdaq),Financial Services,36.0,13.5931,13.6889,-0.7,134.47,137.69,-2.34,1.64,24
+2026-12-07,ONGC.NS,Oil and Natural Gas Corporation,India (NSE),Energy,30.1,41.3407,41.545,-0.49,222.13,226.66,-2.0,1.51,20
+2026-12-07,SNA,Snap-on,United States (NYSE & Nasdaq),Industrials,18.6,20.5894,21.3601,-3.61,360.88,380.05,-5.04,1.43,11
+2026-12-07,ABT,Abbott Laboratories,United States (NYSE & Nasdaq),Healthcare,179.8,5.9303,6.0649,-2.22,103.81,107.67,-3.58,1.36,27
+2026-12-07,CI,Cigna,United States (NYSE & Nasdaq),Healthcare,72.2,33.283,33.4895,-0.62,273.82,279.33,-1.97,1.35,25
+2026-12-07,VOW.DE,Volkswagen Group,Germany (XETRA),Consumer Cyclical,34.8,21.7158,27.1509,-20.02,64.2,81.65,-21.37,1.35,3
+2026-12-07,UNI.MI,Unipol,Italy (Borsa Italiana),Financial Services,20.7,2.0962,2.2666,-7.52,25.9,28.42,-8.87,1.35,6
+2026-12-07,FDXF,FedEx Freight,United States (NYSE & Nasdaq),Industrials,19.3,5.1025,5.0537,0.96,128.96,129.45,-0.38,1.34,14
+2026-12-07,1177.HK,Sino Biopharm,Hong Kong (HKEX),Healthcare,14.0,0.2764,0.2592,6.61,6.16,5.84,5.3,1.31,13
+2026-12-07,2688.HK,ENN Energy,Hong Kong (HKEX),Utilities,7.0,5.8068,5.8841,-1.31,49.4,50.68,-2.52,1.21,9
+2026-12-07,1209.HK,China Resources Mixc Lifestyle,Hong Kong (HKEX),Real Estate,11.2,2.072,2.1147,-2.02,38.4,39.66,-3.19,1.17,15
+2026-12-07,ARB.AX,ARB Corporation,Australia (ASX),Consumer Cyclical,1.0,1.2048,1.2528,-3.83,17.67,18.59,-4.97,1.14,16
+2026-12-07,GDDY,GoDaddy,United States (NYSE & Nasdaq),Technology,12.2,9.2332,9.192,0.45,100.62,101.31,-0.68,1.13,15
+2026-12-07,BTRW.L,Barratt Redrow,United Kingdom (LSE),Consumer Cyclical,5.1,0.2833,0.294,-3.64,289.9,304.29,-4.73,1.09,18
+2026-12-07,CON.DE,Continental,Germany (XETRA),Consumer Cyclical,,6.7038,6.4343,4.19,73.78,71.56,3.1,1.09,7
+2026-12-07,RNO.PA,Renault,France (Euronext Paris),Consumer Cyclical,8.3,6.2278,6.7397,-7.6,26.61,29.14,-8.68,1.08,13
+2026-12-07,TEN.MI,Tenaris,Italy (Borsa Italiana),Energy,29.1,2.4116,2.1144,14.06,26.67,23.6,13.01,1.05,14
+2026-12-07,ORI.AX,Orica,Australia (ASX),Basic Materials,6.8,1.4956,1.5115,-1.05,22.16,22.61,-2.03,0.98,14
+2026-12-07,MTX.DE,MTU Aero Engines,Germany (XETRA),Industrials,20.1,20.7475,20.7064,0.2,345.0,347.6,-0.75,0.95,17
+2026-12-07,SEK.AX,Seek,Australia (ASX),Communication Services,3.1,0.6914,0.7112,-2.78,13.2,13.71,-3.72,0.94,14
+2026-12-07,TEL,TE Connectivity,United States (NYSE & Nasdaq),Technology,62.1,15.1457,14.4101,5.1,216.61,207.88,4.2,0.9,13
+2026-12-07,VOLV-B.ST,Volvo B,Sweden (Nasdaq Stockholm),Industrials,67.6,25.5171,25.521,-0.02,345.3,348.5,-0.92,0.9,17
+2026-12-07,2057.HK,ZTO Express,Hong Kong (HKEX),Industrials,15.0,15.1041,15.4376,-2.16,157.3,162.2,-3.02,0.86,6
+2026-12-07,CMM.AX,Capricorn Metals,Australia (ASX),Basic Materials,4.7,1.2171,1.2506,-2.67,15.51,16.08,-3.52,0.85,9
+2026-12-07,FBU.AX,Fletcher Building,Australia (ASX),Industrials,2.1,0.2025,0.2121,-4.51,3.01,3.18,-5.35,0.84,13
+2026-12-07,3968.HK,China Merchants Bank,Hong Kong (HKEX),Financial Services,164.8,6.2334,6.266,-0.52,51.2,51.9,-1.35,0.83,9
+2026-12-07,SCYR.MC,Sacyr,Spain (BME),Industrials,3.8,0.2336,0.228,2.44,4.38,4.31,1.63,0.81,8
+2026-12-07,2318.HK,Ping An Insurance,Hong Kong (HKEX),Financial Services,119.2,8.8828,9.44,-5.9,51.55,55.25,-6.7,0.8,4
+2026-12-07,SRE,Sempra,United States (NYSE & Nasdaq),Utilities,53.5,5.4784,5.536,-1.04,81.83,83.34,-1.81,0.77,18
+2026-12-07,ESS,Essex Property Trust,United States (NYSE & Nasdaq),Real Estate,19.1,6.3109,6.2559,0.88,276.45,275.98,0.17,0.71,6
+2026-12-07,OKE,Oneok,United States (NYSE & Nasdaq),Energy,58.1,6.1211,6.2245,-1.66,92.16,94.38,-2.35,0.69,16
+2026-12-07,0241.HK,Alibaba Health,Hong Kong (HKEX),Healthcare,5.5,0.1479,0.172,-14.04,2.68,3.14,-14.65,0.61,8
+2026-12-07,IVG.MI,Iveco,Italy (Borsa Italiana),Industrials,4.1,2.1622,2.1009,2.91,14.36,14.04,2.31,0.6,2
+2026-12-07,RHC.AX,Ramsay Health Care,Australia (ASX),Healthcare,8.4,2.1676,2.0774,4.34,55.23,53.22,3.78,0.56,9
+2026-12-07,CCH.L,Coca-Cola HBC,United Kingdom (LSE),Consumer Defensive,22.5,3.2395,3.2414,-0.06,4506.0,4534.0,-0.62,0.56,16
+2026-12-07,LYC.AX,Lynas Rare Earths,Australia (ASX),Basic Materials,9.6,0.7668,0.8229,-6.82,14.47,15.62,-7.36,0.54,14
+2026-12-07,SBRY.L,Sainsbury's,United Kingdom (LSE),Consumer Defensive,9.5,0.2643,0.2658,-0.57,337.1,340.86,-1.1,0.53,13
+2026-12-07,C6L.SI,Singapore Airlines,Singapore (SGX),Industrials,15.8,0.3678,0.376,-2.21,6.48,6.66,-2.74,0.53,11
+2026-12-07,RWE.DE,RWE,Germany (XETRA),Utilities,51.5,3.3232,3.1698,4.84,60.96,58.4,4.38,0.46,8
+2026-12-07,EQT.ST,EQT,Sweden (Nasdaq Stockholm),Financial Services,36.9,1.7153,1.7582,-2.44,307.8,316.71,-2.81,0.37,14
+2026-12-07,HGH.NZ,Heartland Group Holdings Limited,New Zealand (NZX),Financial Services,0.6,0.1274,0.129,-1.21,1.25,1.27,-1.57,0.36,2
+2026-12-07,VEEV,Veeva Systems,United States (NYSE & Nasdaq),Healthcare,44.5,10.2618,10.241,0.2,274.73,275.09,-0.13,0.33,28
+2026-12-07,0941.HK,China Mobile Ltd,Hong Kong (HKEX),Communication Services,214.4,6.176,6.2716,-1.52,77.45,78.9,-1.84,0.32,7
+2026-12-07,ALGN,Align Technology,United States (NYSE & Nasdaq),Healthcare,10.9,12.2878,12.5486,-2.08,154.88,158.64,-2.37,0.29,16
+2026-12-07,CSU.TO,Constellation Software Inc.,Canada (TSX),Technology,46.6,136.9717,131.9667,3.79,3128.24,3022.47,3.5,0.29,7
+2026-12-07,CDA.AX,Codan,Australia (ASX),Technology,7.4,1.8448,1.3818,33.51,61.39,46.07,33.25,0.26,10
+2026-12-07,O,Realty Income,United States (NYSE & Nasdaq),Real Estate,57.5,1.5853,1.5852,0.01,60.25,60.38,-0.22,0.23,3
+2026-12-07,TEL2-B.ST,Tele2 B,Sweden (Nasdaq Stockholm),Communication Services,10.8,8.6759,8.7419,-0.75,161.85,163.27,-0.87,0.12,11
+2026-12-07,A2A.MI,A2A,Italy (Borsa Italiana),Utilities,7.6,0.2047,0.2112,-3.06,2.23,2.31,-3.17,0.11,5
+2026-12-07,SW,Smurfit Westrock,United States (NYSE & Nasdaq),Consumer Cyclical,22.0,3.1525,3.3989,-7.25,42.02,45.35,-7.34,0.09,15
+2026-12-07,AEM.TO,Agnico Eagle Mines Limited,Canada (TSX),Basic Materials,92.4,11.5119,12.4923,-7.85,260.05,282.47,-7.94,0.09,18
+2026-12-07,ALL,Allstate,United States (NYSE & Nasdaq),Financial Services,66.2,28.5722,27.6056,3.5,267.39,258.54,3.42,0.08,22
+2026-12-07,REGN,Regeneron Pharmaceuticals,United States (NYSE & Nasdaq),Healthcare,105.4,62.1069,50.3847,23.27,1018.84,826.88,23.22,0.05,10
+2026-12-07,REC.MI,Recordati,Italy (Borsa Italiana),Healthcare,11.9,3.7882,3.78,0.22,52.75,52.65,0.19,0.03,4
+2026-12-07,BAJFINANCE.NS,Bajaj Finance,India (NSE),Financial Services,72.3,50.5022,50.5175,-0.03,1060.5,1060.5,0.0,-0.03,24
+2026-12-07,SBAC,SBA Communications,United States (NYSE & Nasdaq),Real Estate,19.0,7.9204,8.2065,-3.49,181.7,188.19,-3.45,-0.04,10
+2026-12-07,SHOP.TO,Shopify Inc.,Canada (TSX),Technology,182.2,2.4595,2.451,0.35,201.59,200.76,0.41,-0.06,39
+2026-12-07,RTX,RTX Corporation,United States (NYSE & Nasdaq),Industrials,278.3,8.0916,7.8559,3.0,206.26,200.03,3.11,-0.11,24
+2026-12-07,MC.PA,LVMH Moët Hennessy Louis Vuitton,France (Euronext Paris),Consumer Cyclical,210.6,23.6418,25.2655,-6.43,396.65,423.14,-6.26,-0.17,17
+2026-12-07,EXE,Expand Energy,United States (NYSE & Nasdaq),Energy,19.6,7.5583,8.7112,-13.24,84.7,97.27,-12.93,-0.31,22
+2026-12-07,ITRK.L,Intertek,United Kingdom (LSE),Industrials,,2.9097,2.8939,0.54,5910.0,5860.0,0.85,-0.31,10
+2026-12-07,1044.HK,Hengan International Group Co. Ltd,Hong Kong (HKEX),Consumer Defensive,3.1,2.1081,2.1249,-0.79,21.48,21.58,-0.46,-0.33,7
+2026-12-07,AME,Ametek,United States (NYSE & Nasdaq),Industrials,55.4,9.6677,9.5201,1.55,241.52,237.04,1.89,-0.34,20
+2026-12-07,POWERGRID.NS,Power Grid,India (NSE),Utilities,26.2,19.3037,19.4726,-0.87,261.55,262.94,-0.53,-0.34,15
+2026-12-07,FLT.AX,Flight Centre Travel Group,Australia (ASX),Consumer Cyclical,1.5,1.2143,1.247,-2.62,10.91,11.17,-2.27,-0.35,12
+2026-12-07,SKF-B.ST,SKF B,Sweden (Nasdaq Stockholm),Industrials,11.4,18.4992,19.2965,-4.13,260.7,270.75,-3.71,-0.42,14
+2026-12-07,CHRW,C.H. Robinson,United States (NYSE & Nasdaq),Industrials,17.1,7.4722,7.4992,-0.36,147.1,147.0,0.07,-0.43,23
+2026-12-07,FDX,FedEx,United States (NYSE & Nasdaq),Industrials,75.9,20.9408,20.8407,0.48,324.28,321.26,0.94,-0.46,26
+2026-12-07,KNIN.SW,Kuehne + Nagel,Switzerland (SIX),Industrials,31.5,9.9584,9.3451,6.56,226.2,211.3,7.05,-0.49,19
+2026-12-07,CEN.NZ,Contact Energy Limited,New Zealand (NZX),Utilities,5.2,0.4188,0.4158,0.72,8.86,8.75,1.26,-0.54,4
+2026-12-07,POW.TO,Power Corporation of Canada,Canada (TSX),Financial Services,42.0,7.0144,6.965,0.71,95.79,94.6,1.26,-0.55,9
+2026-12-07,AMP.MI,Amplifon,Italy (Borsa Italiana),Healthcare,4.2,0.8933,0.8804,1.47,12.07,11.83,2.07,-0.6,10
+2026-12-07,ALB,Albemarle Corporation,United States (NYSE & Nasdaq),Basic Materials,10.0,7.5348,11.2973,-33.3,84.76,125.86,-32.65,-0.65,20
+2026-12-07,NOVN.SW,Novartis International AG,Switzerland (SIX),Healthcare,295.0,10.048,9.8328,2.19,133.3,129.58,2.87,-0.68,20
+2026-12-07,PNI.AX,Pinnacle Investment Management,Australia (ASX),Financial Services,2.3,0.9867,1.0164,-2.92,14.64,14.97,-2.2,-0.72,10
+2026-12-07,LNW.AX,Light & Wonder,Australia (ASX),Consumer Cyclical,6.3,8.8643,8.9109,-0.52,125.6,125.3,0.24,-0.76,14
+2026-12-07,FMG.AX,Fortescue,Australia (ASX),Basic Materials,29.6,0.6418,0.7896,-18.72,14.6,17.77,-17.84,-0.88,16
+2026-12-07,GRMN,Garmin,United States (NYSE & Nasdaq),Technology,55.9,11.4644,11.005,4.17,290.02,275.96,5.09,-0.92,8
+2026-12-07,PFE,Pfizer,United States (NYSE & Nasdaq),Healthcare,164.5,2.9522,2.8954,1.96,28.86,28.04,2.92,-0.96,24
+2026-12-07,COL.AX,Coles Group,Australia (ASX),Consumer Defensive,19.7,1.0005,1.072,-6.67,22.23,23.57,-5.71,-0.96,15
+2026-12-07,VGN.AX,Virgin Australia Holdings,Australia (ASX),Industrials,1.4,0.5307,0.5573,-4.77,2.69,2.8,-3.74,-1.03,10
+2026-12-07,GPN,Global Payments,United States (NYSE & Nasdaq),Industrials,25.0,16.2136,15.992,1.39,94.57,92.28,2.48,-1.09,39
+2026-12-07,CAR.AX,CAR Group,Australia (ASX),Communication Services,6.4,1.3091,1.3083,0.06,25.84,25.55,1.15,-1.09,13
+2026-12-07,REG,Regency Centers,United States (NYSE & Nasdaq),Real Estate,14.3,2.5511,2.5217,1.17,76.22,74.51,2.3,-1.13,6
+2026-12-07,MTS.AX,Metcash,Australia (ASX),Consumer Defensive,,0.254,0.2586,-1.81,2.94,2.96,-0.68,-1.13,12
+2026-12-07,AAI.AX,Alcoa,Australia (ASX),Basic Materials,9.8,6.905,8.635,-20.03,56.58,69.68,-18.8,-1.23,2
+2026-12-07,III.L,3i,United Kingdom (LSE),Financial Services,35.3,5.9304,6.1958,-4.28,2686.0,2770.57,-3.05,-1.23,10
+2026-12-07,IT,Gartner,United States (NYSE & Nasdaq),Technology,12.0,16.6231,16.5347,0.53,189.74,186.42,1.78,-1.25,15
+2026-12-07,MCO,Moody's Corporation,United States (NYSE & Nasdaq),Financial Services,84.8,18.6062,18.8779,-1.44,491.57,492.47,-0.18,-1.26,25
+2026-12-07,DCC.L,DCC Energy,United Kingdom (LSE),Energy,7.2,5.4076,5.36,0.89,6475.0,6335.0,2.21,-1.32,6
+2026-12-07,WES.AX,Wesfarmers,Australia (ASX),Consumer Cyclical,57.7,2.8788,2.9214,-1.46,77.25,77.3,-0.06,-1.4,14
+2026-12-07,ADDT-B.ST,Addtech B,Sweden (Nasdaq Stockholm),Industrials,8.8,11.8353,11.6903,1.24,339.2,330.4,2.66,-1.42,6
+2026-12-07,NXT.L,Next plc,United Kingdom (LSE),Consumer Cyclical,23.1,8.8026,8.7767,0.3,15600.0,15334.06,1.73,-1.43,19
+2026-12-07,SREN.SW,Swiss Reinsurance Company Ltd,Switzerland (SIX),Financial Services,49.7,15.5699,15.6897,-0.76,143.8,142.85,0.67,-1.43,12
+2026-12-07,EN.PA,Bouygues,France (Euronext Paris),Industrials,18.6,3.8793,3.9181,-0.99,44.71,44.51,0.45,-1.44,5
+2026-12-07,IQV,IQVIA,United States (NYSE & Nasdaq),Healthcare,43.7,14.1095,14.4595,-2.42,265.18,267.77,-0.97,-1.45,19
+2026-12-07,WMB,Williams Companies,United States (NYSE & Nasdaq),Energy,91.4,2.5446,2.6008,-2.16,73.1,73.62,-0.7,-1.46,16
+2026-12-07,HER.MI,Hera,Italy (Borsa Italiana),Utilities,5.8,0.3277,0.332,-1.29,3.73,3.73,0.21,-1.5,5
+2026-12-07,TPR,"Tapestry, Inc.",United States (NYSE & Nasdaq),Consumer Cyclical,25.2,9.2167,8.8709,3.9,128.29,121.71,5.41,-1.51,22
+2026-12-07,BLK,BlackRock,United States (NYSE & Nasdaq),Financial Services,176.8,64.9498,64.3079,1.0,1144.7,1116.56,2.52,-1.52,19
+2026-12-07,0027.HK,Galaxy Entertainment Group Ltd.,Hong Kong (HKEX),Consumer Cyclical,18.1,2.4922,2.6389,-5.56,32.36,33.72,-4.03,-1.53,10
+2026-12-07,REA.AX,REA Group,Australia (ASX),Communication Services,14.0,6.4478,6.5704,-1.87,162.63,163.16,-0.32,-1.55,11
+2026-12-07,DIA.MI,Diasorin,Italy (Borsa Italiana),Healthcare,4.1,4.3524,4.2886,1.49,77.7,75.36,3.11,-1.62,12
+2026-12-07,SWED-A.ST,Swedbank A,Sweden (Nasdaq Stockholm),Financial Services,44.2,31.6633,30.3716,4.25,408.6,385.9,5.88,-1.63,9
+2026-12-07,NSC,Norfolk Southern,United States (NYSE & Nasdaq),Industrials,76.1,14.558,14.3211,1.65,338.91,328.11,3.29,-1.64,22
+2026-12-07,CNU.NZ,Chorus Limited,New Zealand (NZX),Communication Services,1.9,0.2125,0.2209,-3.83,8.33,8.51,-2.1,-1.73,3
+2026-12-07,VRTX,Vertex Pharmaceuticals,United States (NYSE & Nasdaq),Healthcare,138.8,19.9096,20.2285,-1.58,547.34,546.12,0.22,-1.8,25
+2026-12-07,SUNPHARMA.NS,Sun Pharma,India (NSE),Healthcare,48.3,62.4663,64.5329,-3.2,1872.4,1899.0,-1.4,-1.8,29
+2026-12-07,DOW,Dow Inc.,United States (NYSE & Nasdaq),Basic Materials,21.3,1.824,1.8358,-0.64,29.44,29.1,1.17,-1.81,19
+2026-12-07,DOC,Healthpeak Properties,United States (NYSE & Nasdaq),Real Estate,15.0,0.14,0.14,0.0,20.7,20.33,1.81,-1.81,1
+2026-12-07,FRW.NZ,Freightways Group Limited,New Zealand (NZX),Industrials,1.2,0.7389,0.7752,-4.68,12.59,12.96,-2.85,-1.83,2
+2026-12-07,HWDN.L,Howdens Joinery,United Kingdom (LSE),Consumer Cyclical,5.5,0.5605,0.5635,-0.54,785.0,774.95,1.3,-1.84,15
+2026-12-07,META,Meta Platforms,United States (NYSE & Nasdaq),Communication Services,1599.4,33.7966,33.91,-0.33,625.7,616.28,1.53,-1.86,56
+2026-12-07,MET,MetLife,United States (NYSE & Nasdaq),Financial Services,62.5,11.2074,11.1347,0.65,99.53,97.05,2.56,-1.91,18
+2026-12-07,ASIANPAINT.NS,Asian Paints,India (NSE),Basic Materials,26.6,60.694,60.5729,0.2,2576.3,2521.34,2.18,-1.98,29
+2026-12-07,SAP.DE,SAP,Germany (XETRA),Technology,238.6,8.4416,8.3655,0.91,191.06,185.68,2.9,-1.99,24
+2026-12-07,GNRC,Generac,United States (NYSE & Nasdaq),Industrials,13.4,14.1147,11.8202,19.41,227.56,187.35,21.46,-2.05,20
+2026-12-07,0939.HK,China Construction Bank,Hong Kong (HKEX),Financial Services,326.3,1.4172,1.3876,2.13,9.77,9.37,4.22,-2.09,12
+2026-12-07,MDT,Medtronic,United States (NYSE & Nasdaq),Healthcare,115.4,6.3076,6.3995,-1.44,94.06,93.4,0.7,-2.14,30
+2026-12-07,VCX.AX,Vicinity Centres,Australia (ASX),Real Estate,7.7,0.1631,0.164,-0.53,2.51,2.47,1.62,-2.15,9
+2026-12-07,FE,FirstEnergy,United States (NYSE & Nasdaq),Utilities,27.7,2.952,2.9494,0.09,47.35,46.31,2.25,-2.16,17
+2026-12-07,AIR.PA,Airbus,France (Euronext Paris),Industrials,171.5,8.6055,8.7119,-1.22,200.85,198.96,0.95,-2.17,20
+2026-12-07,IEX,IDEX Corporation,United States (NYSE & Nasdaq),Industrials,17.4,9.8314,9.4648,3.87,236.56,223.03,6.07,-2.2,15
+2026-12-07,IFF,International Flavors & Fragrances,United States (NYSE & Nasdaq),Basic Materials,21.5,3.8572,3.9558,-2.49,85.72,85.94,-0.26,-2.23,17
+2026-12-07,LGEN.L,Legal & General,United Kingdom (LSE),Financial Services,20.6,0.2526,0.2539,-0.51,300.8,295.7,1.72,-2.23,10
+2026-12-07,ARES,Ares Management,United States (NYSE & Nasdaq),Financial Services,45.7,6.9795,7.1919,-2.95,137.75,138.68,-0.67,-2.28,18
+2026-12-07,J69U.SI,Frasers Centrepoint Trust,Singapore (SGX),Real Estate,3.3,0.1235,0.1256,-1.72,2.08,2.07,0.6,-2.32,13
+2026-12-07,PCG,PG&E Corporation,United States (NYSE & Nasdaq),Utilities,32.1,1.8021,1.8024,-0.02,14.57,14.24,2.31,-2.33,17
+2026-12-07,NEXI.MI,Nexi,Italy (Borsa Italiana),Technology,5.6,0.6635,0.6643,-0.11,4.37,4.28,2.27,-2.38,14
+2026-12-07,ABF.L,Associated British Foods,United Kingdom (LSE),Consumer Defensive,17.8,1.6335,1.7757,-8.01,1955.5,2072.0,-5.62,-2.39,17
+2026-12-07,NDSN,Nordson Corporation,United States (NYSE & Nasdaq),Industrials,18.7,12.9829,12.5444,3.5,336.23,317.41,5.93,-2.43,7
+2026-12-07,EBAY,eBay Inc.,United States (NYSE & Nasdaq),Consumer Cyclical,47.4,6.8884,6.7329,2.31,108.01,103.11,4.75,-2.44,30
+2026-12-07,BAX,Baxter International,United States (NYSE & Nasdaq),Healthcare,13.7,2.0455,2.0364,0.45,26.57,25.82,2.9,-2.45,15
+2026-12-07,SUL.AX,Super Retail Group,Australia (ASX),Consumer Cyclical,1.9,1.0384,1.0845,-4.25,12.64,12.86,-1.75,-2.5,12
+2026-12-07,AV.L,Aviva,United Kingdom (LSE),Financial Services,29.4,0.7001,0.6909,1.33,758.0,729.8,3.86,-2.53,8
+2026-12-07,MCY.AX,Mercury NZ,Australia (ASX),Utilities,5.4,0.25,0.24,4.17,5.71,5.35,6.73,-2.56,1
+2026-12-07,CIP.AX,Centuria Industrial REIT,Australia (ASX),Real Estate,1.2,0.1975,0.1992,-0.85,2.97,2.92,1.74,-2.59,8
+2026-12-07,NAB.AX,National Australia Bank,Australia (ASX),Financial Services,78.1,2.3581,2.4502,-3.76,38.14,38.59,-1.17,-2.59,7
+2026-12-07,1398.HK,Industrial and Commercial Bank of China,Hong Kong (HKEX),Financial Services,342.1,1.0861,1.0867,-0.05,7.52,7.33,2.54,-2.59,14
+2026-12-07,XYL,Xylem Inc.,United States (NYSE & Nasdaq),Industrials,23.0,5.7919,6.2455,-7.26,100.37,105.22,-4.61,-2.65,19
+2026-12-07,PPL,PPL Corporation,United States (NYSE & Nasdaq),Utilities,27.0,2.1196,2.117,0.12,35.82,34.82,2.87,-2.75,18
+2026-12-07,GMG.AX,Goodman Group,Australia (ASX),Real Estate,38.5,1.5955,1.5871,0.53,28.48,27.57,3.28,-2.75,16
+2026-12-07,ETR,Entergy,United States (NYSE & Nasdaq),Utilities,52.5,5.1136,5.0968,0.33,109.97,106.62,3.14,-2.81,22
+2026-12-07,BT-A.L,BT Group,United Kingdom (LSE),Communication Services,26.7,0.1893,0.1879,0.7,209.0,201.9,3.52,-2.82,14
+2026-12-07,ALK.AX,Alkane Resources,Australia (ASX),Basic Materials,,0.2629,0.2801,-6.14,1.85,1.91,-3.3,-2.84,5
+2026-12-07,MRK,Merck & Co.,United States (NYSE & Nasdaq),Healthcare,356.4,8.9559,9.5429,-6.15,144.56,149.45,-3.27,-2.88,26
+2026-12-07,PYPL,PayPal,United States (NYSE & Nasdaq),Financial Services,47.8,5.9034,5.7878,2.0,57.51,54.83,4.89,-2.89,45
+2026-12-07,GEBN.SW,Geberit AG,Switzerland (SIX),Industrials,22.1,20.9533,20.8643,0.43,582.2,563.4,3.34,-2.91,11
+2026-12-07,BSX,Boston Scientific,United States (NYSE & Nasdaq),Healthcare,65.2,3.1295,3.4329,-8.84,44.97,47.8,-5.92,-2.92,27
+2026-12-07,H78.SI,Hongkong Land Holdings,Singapore (SGX),Real Estate,19.0,0.303,0.2963,2.27,8.92,8.48,5.19,-2.92,9
+2026-12-07,CNA.L,Centrica,United Kingdom (LSE),Utilities,9.2,0.1305,0.1292,1.01,155.7,149.8,3.94,-2.93,13
+2026-12-07,DTG.DE,Daimler Truck,Germany (XETRA),Industrials,37.7,4.6693,4.7852,-2.42,45.99,45.73,0.57,-2.99,13
+2026-12-07,GRF.MC,Grifols,Spain (BME),Healthcare,7.1,1.0774,1.1303,-4.68,9.59,9.76,-1.67,-3.01,9
+2026-12-07,ORLY,O’Reilly Automotive,United States (NYSE & Nasdaq),Consumer Cyclical,73.0,3.6712,3.6494,0.6,91.07,87.89,3.62,-3.02,21
+2026-12-07,MCY.NZ,Mercury NZ Limited,New Zealand (NZX),Utilities,5.4,0.3047,0.3023,0.8,7.04,6.78,3.83,-3.03,5
+2026-12-07,0002.HK,CLP Holdings Limited,Hong Kong (HKEX),Utilities,25.5,4.9451,4.9451,0.0,79.0,76.63,3.09,-3.09,4
+2026-12-07,SHB-A.ST,Handelsbanken A,Sweden (Nasdaq Stockholm),Financial Services,30.9,12.2611,11.8969,3.06,160.15,150.8,6.2,-3.14,12
+2026-12-07,QCOM,Qualcomm,United States (NYSE & Nasdaq),Technology,173.3,12.143,13.0062,-6.64,161.97,167.81,-3.48,-3.16,30
+2026-12-07,UNP,Union Pacific Corporation,United States (NYSE & Nasdaq),Industrials,179.6,14.3941,14.155,1.69,302.24,288.26,4.85,-3.16,24
+2026-12-07,CSX,CSX Corporation,United States (NYSE & Nasdaq),Industrials,96.5,2.3417,2.2723,3.05,52.36,49.28,6.26,-3.21,16
+2026-12-07,ORA.PA,Orange,France (Euronext Paris),Communication Services,43.5,1.1072,1.1357,-2.51,15.15,15.04,0.73,-3.24,11
+2026-12-07,FISV,Fiserv,United States (NYSE & Nasdaq),Unclassified,28.7,7.9597,8.0676,-1.34,54.01,53.0,1.91,-3.25,40
+2026-12-07,AFL,Aflac,United States (NYSE & Nasdaq),Financial Services,61.3,7.7647,7.5414,2.96,123.9,116.65,6.22,-3.26,15
+2026-12-07,ALV.DE,Allianz,Germany (XETRA),Financial Services,189.2,33.6752,33.5185,0.47,467.5,450.6,3.75,-3.28,10
+2026-12-07,ES,Eversource Energy,United States (NYSE & Nasdaq),Utilities,27.2,4.913,4.9329,-0.4,72.25,70.22,2.89,-3.29,17
+2026-12-07,BLND.L,British Land,United Kingdom (LSE),Real Estate,5.7,0.3229,0.3256,-0.82,428.2,417.88,2.47,-3.29,16
+2026-12-07,GD,General Dynamics,United States (NYSE & Nasdaq),Industrials,101.9,18.9886,18.5945,2.12,377.11,357.66,5.44,-3.32,21
+2026-12-07,CS.PA,Axa,France (Euronext Paris),Financial Services,101.6,4.4861,4.4604,0.58,46.39,44.64,3.92,-3.34,11
+2026-12-07,SGO.PA,Saint-Gobain,France (Euronext Paris),Industrials,39.8,6.5721,6.8262,-3.72,75.5,75.78,-0.37,-3.35,11
+2026-12-07,JKHY,Jack Henry & Associates,United States (NYSE & Nasdaq),Technology,12.2,7.9869,7.832,1.98,174.54,165.64,5.37,-3.39,13
+2026-12-07,ATO,Atmos Energy,United States (NYSE & Nasdaq),Utilities,29.4,9.8167,9.7892,0.28,172.64,166.47,3.7,-3.42,11
+2026-12-07,ADANIENT.NS,Adani Enterprises,India (NSE),Energy,38.1,56.2567,65.84,-14.56,2612.9,2938.0,-11.07,-3.49,3
+2026-12-07,DG,Dollar General,United States (NYSE & Nasdaq),Consumer Defensive,30.2,8.3788,8.3234,0.67,138.17,132.55,4.24,-3.57,28
+2026-12-07,LT.NS,Larsen & Toubro,India (NSE),Industrials,60.8,126.0,125.9,0.08,4110.7,3964.1,3.7,-3.62,24
+2026-12-07,BPT.AX,Beach Energy,Australia (ASX),Energy,,0.1598,0.1522,4.99,0.94,0.87,8.62,-3.63,14
+2026-12-07,MEL.NZ,Meridian Energy Limited,New Zealand (NZX),Utilities,8.0,0.1602,0.1589,0.81,5.62,5.38,4.46,-3.65,4
+2026-12-07,WST,West Pharmaceutical Services,United States (NYSE & Nasdaq),Healthcare,25.6,10.3935,9.9648,4.3,366.83,339.76,7.97,-3.67,16
+2026-12-07,ENB.TO,Enbridge Inc.,Canada (TSX),Energy,108.5,3.1171,3.1938,-2.4,69.22,68.34,1.29,-3.69,17
+2026-12-07,ANE.MC,Acciona Energía,Spain (BME),Utilities,7.3,0.6719,0.7178,-6.4,20.66,21.2,-2.55,-3.85,13
+2026-12-07,SBILIFE.NS,SBI Life Insurance Company,India (NSE),Financial Services,19.7,34.4697,34.8398,-1.06,1825.3,1775.0,2.83,-3.89,27
+2026-12-07,DBI.AX,Dalrymple Bay Infrastructure,Australia (ASX),Industrials,1.8,0.2478,0.2474,0.14,5.57,5.35,4.05,-3.91,9
+2026-12-07,VNA.DE,Vonovia,Germany (XETRA),Real Estate,16.6,1.6934,1.8716,-9.52,18.08,19.15,-5.59,-3.93,4
+2026-12-07,BWP.AX,BWP Trust,Australia (ASX),Real Estate,2.0,0.2021,0.2027,-0.29,3.83,3.69,3.66,-3.95,8
+2026-12-07,PUB.PA,Publicis,France (Euronext Paris),Communication Services,,8.6294,8.5832,0.54,105.65,101.1,4.5,-3.96,16
+2026-12-07,TMPV.NS,Tata Motors Passenger Vehicles,India (NSE),Consumer Cyclical,10.3,37.3841,47.2239,-20.84,259.0,311.5,-16.85,-3.99,18
+2026-12-07,UDR,"UDR, Inc.",United States (NYSE & Nasdaq),Real Estate,13.6,0.56,0.56,0.0,37.37,35.93,4.0,-4.0,1
+2026-12-07,JNJ,Johnson & Johnson,United States (NYSE & Nasdaq),Healthcare,645.9,11.562,12.3075,-6.06,268.29,273.86,-2.04,-4.02,23
+2026-12-07,DE,Deere & Company,United States (NYSE & Nasdaq),Industrials,180.7,26.5144,28.5653,-7.18,670.16,691.88,-3.14,-4.04,20
+2026-12-07,SCG.AX,Scentre Group,Australia (ASX),Real Estate,12.7,0.2479,0.249,-0.46,3.69,3.56,3.65,-4.11,9
+2026-12-07,J36.SI,Jardine Matheson Holdings Limited,Singapore (SGX),Industrials,17.9,5.9119,5.8858,0.44,61.38,58.71,4.55,-4.11,9
+2026-12-07,AC.PA,Accor,France (Euronext Paris),Consumer Cyclical,12.0,2.6519,2.6455,0.24,48.95,46.9,4.37,-4.13,17
+2026-12-07,FFIV,"F5, Inc.",United States (NYSE & Nasdaq),Technology,22.5,19.8203,20.3908,-2.8,395.9,390.47,1.39,-4.19,8
+2026-12-07,AEP,American Electric Power,United States (NYSE & Nasdaq),Utilities,70.6,6.9039,6.8532,0.74,129.68,123.56,4.95,-4.21,19
+2026-12-07,THL.NZ,Tourism Holdings Limited,New Zealand (NZX),Consumer Cyclical,0.3,0.3442,0.3682,-6.51,2.69,2.75,-2.27,-4.24,2
+2026-12-07,QSR.TO,Restaurant Brands International Inc.,Canada (TSX),Consumer Cyclical,36.9,6.1914,6.1803,0.18,114.83,109.93,4.46,-4.28,26
+2026-12-07,LAND.L,Land Securities,United Kingdom (LSE),Real Estate,7.4,0.5539,0.5571,-0.57,687.5,662.82,3.72,-4.29,17
+2026-12-07,LMP.L,LondonMetric Property,United Kingdom (LSE),Real Estate,5.9,0.145,0.1499,-3.31,186.3,184.47,0.99,-4.3,14
+2026-12-07,BEN.AX,Bendigo & Adelaide Bank,Australia (ASX),Financial Services,4.0,0.8646,0.8942,-3.31,10.6,10.5,1.0,-4.31,11
+2026-12-07,BEL.NS,Bharat Electronics,India (NSE),Industrials,33.1,11.0726,11.1361,-0.57,420.55,405.35,3.75,-4.32,21
+2026-12-07,TDG,TransDigm Group,United States (NYSE & Nasdaq),Industrials,66.4,56.2301,56.0429,0.33,1216.82,1162.05,4.71,-4.38,19
+2026-12-07,SYY,Sysco,United States (NYSE & Nasdaq),Consumer Defensive,41.0,5.3973,5.3706,0.5,83.38,79.48,4.9,-4.4,12
+2026-12-07,RCI-B.TO,Rogers Communications Inc.,Canada (TSX),Communication Services,19.7,4.6502,4.8132,-3.39,51.88,51.35,1.03,-4.42,17
+2026-12-07,WAB,Wabtec,United States (NYSE & Nasdaq),Industrials,50.1,12.5982,12.4422,1.25,298.66,282.56,5.7,-4.45,12
+2026-12-07,HOLN.SW,Holcim Limited,Switzerland (SIX),Basic Materials,50.2,4.3515,4.3355,0.37,77.4,73.84,4.82,-4.45,11
+2026-12-07,BR,Broadridge Financial Solutions,United States (NYSE & Nasdaq),Technology,20.4,11.5694,11.5758,-0.06,180.62,172.88,4.48,-4.54,9
+2026-12-07,PSN.L,Persimmon,United Kingdom (LSE),Consumer Cyclical,5.0,1.0098,1.0172,-0.73,1188.5,1144.82,3.82,-4.55,19
+2026-12-07,EICHERMOT.NS,Eicher Motors,India (NSE),Consumer Cyclical,23.9,275.8819,271.6366,1.56,8100.0,7630.5,6.15,-4.59,33
+2026-12-07,BC.MI,Brunello Cucinelli,Italy (Borsa Italiana),Consumer Cyclical,6.3,2.645,2.618,1.03,85.6,81.04,5.63,-4.6,17
+2026-12-07,DHL.DE,Deutsche Post,Germany (XETRA),Industrials,71.8,3.958,3.7992,4.18,59.8,54.96,8.81,-4.63,17
+2026-12-07,LHX,L3Harris,United States (NYSE & Nasdaq),Industrials,50.3,13.65,13.4923,1.17,270.15,255.26,5.83,-4.66,19
+2026-12-07,SLHN.SW,Swiss Life Holding AG,Switzerland (SIX),Financial Services,32.2,51.2237,51.1733,0.1,983.2,938.4,4.77,-4.67,11
+2026-12-07,CVNA,Carvana,United States (NYSE & Nasdaq),Consumer Cyclical,80.7,2.0915,2.2396,-6.61,73.18,74.59,-1.89,-4.72,12
+2026-12-07,GEN,Gen Digital,United States (NYSE & Nasdaq),Technology,19.1,3.3374,3.3072,0.91,32.27,30.52,5.72,-4.81,11
+2026-12-07,EMR.AX,Emerald Resources,Australia (ASX),Basic Materials,3.3,0.9753,0.97,0.55,7.45,7.07,5.37,-4.82,4
+2026-12-07,EVO.ST,Evolution,Sweden (Nasdaq Stockholm),Consumer Cyclical,15.1,6.0597,6.1257,-1.08,877.6,846.0,3.74,-4.82,18
+2026-12-07,RMD,ResMed,United States (NYSE & Nasdaq),Healthcare,33.7,13.2438,13.2121,0.24,239.68,227.72,5.25,-5.01,21
+2026-12-07,MNST,Monster Beverage,United States (NYSE & Nasdaq),Consumer Defensive,88.4,1.2805,1.3063,-1.98,45.15,43.82,3.04,-5.02,13
+2026-12-07,URI,United Rentals,United States (NYSE & Nasdaq),Industrials,70.4,62.0643,57.5511,7.84,1137.73,1008.1,12.86,-5.02,19
+2026-12-07,RACE.MI,Ferrari,Italy (Borsa Italiana),Consumer Cyclical,71.1,11.1338,11.0034,1.18,375.4,353.2,6.29,-5.11,16
+2026-12-07,NEM.AX,Newmont,Australia (ASX),Basic Materials,119.1,13.6427,14.3462,-4.9,174.26,173.88,0.22,-5.12,6
+2026-12-07,CMS,CMS Energy,United States (NYSE & Nasdaq),Utilities,22.4,4.1499,4.1568,-0.17,71.28,67.91,4.97,-5.14,16
+2026-12-07,SBUX,Starbucks,United States (NYSE & Nasdaq),Consumer Cyclical,124.7,3.727,3.7223,0.13,109.37,103.86,5.31,-5.18,34
+2026-12-07,ORG.AX,Origin Energy,Australia (ASX),Utilities,14.5,0.6337,0.5817,8.94,12.81,11.22,14.13,-5.19,12
+2026-12-07,ACGL,Arch Capital Group,United States (NYSE & Nasdaq),Financial Services,34.3,9.9796,9.7662,2.18,105.36,98.1,7.4,-5.22,20
+2026-12-07,PEG,Public Service Enterprise Group,United States (NYSE & Nasdaq),Utilities,38.0,4.6323,4.6724,-0.86,76.26,73.03,4.42,-5.28,20
+2026-12-07,AZJ.AX,Aurizon,Australia (ASX),Industrials,4.4,0.2481,0.2462,0.75,3.96,3.73,6.17,-5.42,15
+2026-12-07,WOW.AX,Woolworths Group,Australia (ASX),Consumer Defensive,,1.6135,1.6221,-0.53,41.78,39.82,4.93,-5.46,15
+2026-12-07,1113.HK,CK Asset Holdings,Hong Kong (HKEX),Real Estate,22.0,3.8204,3.8195,0.02,49.18,46.62,5.5,-5.48,9
+2026-12-07,SDF.AX,Steadfast Group,Australia (ASX),Financial Services,4.3,0.3463,0.3595,-3.67,5.82,5.71,1.84,-5.51,4
+2026-12-07,HSX.L,Hiscox,United Kingdom (LSE),Financial Services,8.1,2.0606,2.0391,1.06,2002.0,1878.0,6.6,-5.54,9
+2026-12-07,NTGY.MC,Naturgy,Spain (BME),Utilities,31.8,2.1609,2.0903,3.38,31.74,29.13,8.95,-5.57,14
+2026-12-07,EDV.AX,Endeavour Group,Australia (ASX),Consumer Defensive,3.9,0.1987,0.2055,-3.28,3.31,3.23,2.32,-5.6,14
+2026-12-07,BXP,"BXP, Inc.",United States (NYSE & Nasdaq),Real Estate,11.3,1.8411,2.092,-11.99,62.71,66.92,-6.29,-5.7,4
+2026-12-07,PEP,PepsiCo,United States (NYSE & Nasdaq),Consumer Defensive,188.3,8.5914,8.9754,-4.28,138.17,136.17,1.47,-5.75,24
+2026-12-07,TGT,Target Corporation,United States (NYSE & Nasdaq),Consumer Defensive,80.1,9.7694,9.5261,2.55,176.84,163.29,8.3,-5.75,35
+2026-12-07,PRU,Prudential Financial,United States (NYSE & Nasdaq),Financial Services,40.9,13.8257,14.8547,-6.93,119.21,120.59,-1.14,-5.79,17
+2026-12-07,NVR,"NVR, Inc.",United States (NYSE & Nasdaq),Consumer Cyclical,15.0,346.3685,411.6239,-15.85,5667.34,6298.85,-10.03,-5.82,7
+2026-12-07,ULVR.L,Unilever,United Kingdom (LSE),Consumer Defensive,142.8,3.494,3.4452,1.42,5108.0,4762.62,7.25,-5.83,16
+2026-12-07,D,Dominion Energy,United States (NYSE & Nasdaq),Utilities,60.8,3.8215,3.8154,0.16,69.17,65.21,6.07,-5.91,17
+2026-12-07,J,Jacobs Solutions,United States (NYSE & Nasdaq),Industrials,18.1,9.4243,9.3641,0.64,155.44,145.88,6.55,-5.91,13
+2026-12-07,BA.L,BAE Systems,United Kingdom (LSE),Industrials,78.9,0.9601,0.9572,0.3,2079.0,1956.35,6.27,-5.97,17
+2026-12-07,NEE,NextEra Energy,United States (NYSE & Nasdaq),Utilities,183.4,4.3709,4.3886,-0.4,87.44,82.82,5.58,-5.98,23
+2026-12-07,PGR,Progressive Corporation,United States (NYSE & Nasdaq),Financial Services,132.4,16.0053,16.2183,-1.31,229.16,218.84,4.71,-6.02,24
+2026-12-07,SMIN.L,Smiths Group,United Kingdom (LSE),Industrials,9.7,1.436,1.4001,2.56,2787.0,2566.68,8.58,-6.02,12
+2026-12-07,AMCR,Amcor,United States (NYSE & Nasdaq),Consumer Cyclical,21.0,4.1648,4.3399,-4.03,45.38,44.48,2.02,-6.05,6
+2026-12-07,CNP,CenterPoint Energy,United States (NYSE & Nasdaq),Utilities,27.8,2.0901,2.0867,0.16,41.88,39.43,6.21,-6.05,21
+2026-12-07,FSF.NZ,Fonterra Shareholders' Fund,New Zealand (NZX),Financial Services,0.5,0.7238,0.6376,13.53,8.99,7.52,19.58,-6.05,3
+2026-12-07,LII,Lennox International,United States (NYSE & Nasdaq),Industrials,12.6,23.2017,26.1992,-11.44,368.14,389.06,-5.38,-6.06,18
+2026-12-07,AIA.NZ,Auckland International Airport Limited,New Zealand (NZX),Industrials,8.4,0.2193,0.2171,1.02,9.13,8.52,7.16,-6.14,10
+2026-12-07,BRBY.L,Burberry Group,United Kingdom (LSE),Consumer Cyclical,5.4,0.5657,0.5668,-0.19,1169.5,1103.5,5.98,-6.17,13
+2026-12-07,ZURN.SW,Zurich Insurance Group AG,Switzerland (SIX),Financial Services,115.7,44.1399,42.572,3.68,661.0,601.6,9.87,-6.19,14
+2026-12-07,AIZ,Assurant,United States (NYSE & Nasdaq),Financial Services,15.5,24.4601,23.4335,4.38,315.97,285.74,10.58,-6.2,7
+2026-12-07,BMW.DE,BMW,Germany (XETRA),Consumer Cyclical,36.7,7.8073,9.1641,-14.81,57.4,62.8,-8.6,-6.21,13
+2026-12-07,AIG,American International Group,United States (NYSE & Nasdaq),Financial Services,41.6,8.7552,8.7756,-0.23,80.25,75.71,6.0,-6.23,22
+2026-12-07,D01.SI,DFI Retail Group Holdings Limited,Singapore (SGX),Consumer Defensive,4.9,0.2255,0.2419,-6.78,3.6,3.62,-0.55,-6.23,11
+2026-12-07,IMD.AX,IMDEX,Australia (ASX),Industrials,1.2,0.1652,0.1711,-3.41,3.55,3.45,2.86,-6.27,9
+2026-12-07,ADM.L,Admiral Group,United Kingdom (LSE),Financial Services,15.8,2.741,2.729,0.44,4072.0,3816.0,6.71,-6.27,10
+2026-12-07,RMS.AX,Ramelius Resources,Australia (ASX),Basic Materials,4.9,0.3417,0.3548,-3.68,3.99,3.89,2.6,-6.28,10
+2026-12-07,ITX.MC,Inditex,Spain (BME),Consumer Cyclical,201.1,2.37,2.3892,-0.8,59.66,56.56,5.48,-6.28,23
+2026-12-07,INFY.NS,Infosys,India (NSE),Technology,51.0,79.743,79.9959,-0.32,1171.3,1104.69,6.03,-6.35,37
+2026-12-07,WTW,Willis Towers Watson,United States (NYSE & Nasdaq),Financial Services,32.8,22.9417,22.8917,0.22,355.61,333.63,6.59,-6.37,21
+2026-12-07,SPGI,S&P Global,United States (NYSE & Nasdaq),Financial Services,136.0,20.1231,20.2149,-0.45,469.16,442.56,6.01,-6.46,24
+2026-12-07,IP,International Paper,United States (NYSE & Nasdaq),Consumer Cyclical,17.3,2.4697,2.9898,-17.39,32.73,36.74,-10.91,-6.48,11
+2026-12-07,DTE,DTE Energy,United States (NYSE & Nasdaq),Utilities,28.7,8.0179,8.3666,-4.17,138.06,134.85,2.38,-6.55,11
+2026-12-07,ATD.TO,Alimentation Couche-Tard Inc.,Canada (TSX),Consumer Cyclical,54.9,3.5383,3.6186,-2.22,85.08,81.55,4.33,-6.55,18
+2026-12-07,FPH.NZ,Fisher & Paykel Healthcare Corporation Limited,New Zealand (NZX),Healthcare,15.4,1.1314,1.0875,4.04,48.74,44.06,10.62,-6.58,11
+2026-12-07,TDY,Teledyne Technologies,United States (NYSE & Nasdaq),Technology,31.0,27.7247,26.7259,3.74,673.8,610.65,10.34,-6.6,12
+2026-12-07,APOLLOHOSP.NS,Apollo Hospitals,India (NSE),Healthcare,14.4,219.3815,217.8728,0.69,9281.0,8650.0,7.29,-6.6,26
+2026-12-07,EL,Estée Lauder Companies (The),United States (NYSE & Nasdaq),Consumer Defensive,41.3,4.0617,3.9245,3.5,114.03,103.54,10.14,-6.64,30
+2026-12-07,KMI,Kinder Morgan,United States (NYSE & Nasdaq),Energy,74.0,1.5381,1.5365,0.11,33.23,31.12,6.77,-6.66,21
+2026-12-07,NXG.AX,Nexgen Energy,Australia (ASX),Energy,5.1,-0.205,-0.1565,-30.99,11.23,14.84,-24.33,-6.66,2
+2026-12-07,HM-B.ST,Hennes & Mauritz B,Sweden (Nasdaq Stockholm),Consumer Cyclical,27.7,8.2314,8.3902,-1.89,180.2,171.99,4.77,-6.66,24
+2026-12-07,CQR.AX,Charter Hall Retail REIT,Australia (ASX),Real Estate,1.6,0.2785,0.2807,-0.79,4.11,3.88,5.88,-6.67,9
+2026-12-07,DPZ,Domino's,United States (NYSE & Nasdaq),Consumer Cyclical,11.8,20.6704,20.9206,-1.2,357.7,338.98,5.52,-6.72,26
+2026-12-07,APA.AX,APA Group,Australia (ASX),Utilities,10.1,0.2694,0.2694,0.0,11.54,10.81,6.75,-6.75,7
+2026-12-07,EXC,Exelon,United States (NYSE & Nasdaq),Utilities,47.6,3.0238,3.0383,-0.48,45.96,43.24,6.28,-6.76,20
+2026-12-07,ABI.BR,Anheuser-Busch InBev,Belgium (Euronext Brussels),Consumer Defensive,154.3,4.8405,4.9053,-1.32,72.42,68.67,5.45,-6.77,25
+2026-12-07,TJX,TJX Companies,United States (NYSE & Nasdaq),Consumer Cyclical,151.9,5.6983,5.7735,-1.3,138.83,131.62,5.48,-6.78,21
+2026-12-07,ELE.MC,Endesa,Spain (BME),Utilities,49.1,2.4241,2.3847,1.65,44.71,41.22,8.47,-6.82,21
+2026-12-07,KHC,Kraft Heinz,United States (NYSE & Nasdaq),Consumer Defensive,30.2,2.0424,2.0927,-2.41,25.54,24.46,4.42,-6.83,19
+2026-12-07,CLW.AX,Charter Hall Long WALE REIT,Australia (ASX),Real Estate,1.8,0.2503,0.2509,-0.24,3.67,3.44,6.61,-6.85,7
+2026-12-07,SJM,J.M. Smucker Company (The),United States (NYSE & Nasdaq),Consumer Defensive,14.6,9.1929,9.01,2.03,136.16,125.01,8.92,-6.89,7
+2026-12-07,CAH,Cardinal Health,United States (NYSE & Nasdaq),Healthcare,62.4,14.4419,14.0767,2.59,270.11,246.61,9.53,-6.94,17
+2026-12-07,PM,Philip Morris International,United States (NYSE & Nasdaq),Consumer Defensive,297.1,9.008,9.1575,-1.63,190.62,180.98,5.33,-6.96,17
+2026-12-07,WYNN,Wynn Resorts,United States (NYSE & Nasdaq),Consumer Cyclical,8.5,4.0143,4.7915,-16.22,82.85,91.27,-9.23,-6.99,11
+2026-12-07,HDFCLIFE.NS,HDFC Life,India (NSE),Financial Services,13.5,11.7083,11.9,-1.61,575.9,546.4,5.4,-7.01,21
+2026-12-07,EBO.NZ,EBOS Group Limited,New Zealand (NZX),Healthcare,2.5,1.3584,1.3459,0.92,22.22,20.58,7.97,-7.05,7
+2026-12-07,1997.HK,Wharf Real Estate Investment Company Limited,Hong Kong (HKEX),Real Estate,13.0,2.2207,2.2313,-0.48,33.46,31.38,6.63,-7.11,11
+2026-12-07,BRO,Brown & Brown,United States (NYSE & Nasdaq),Financial Services,25.0,4.7534,4.8252,-1.49,75.26,71.24,5.64,-7.13,20
+2026-12-07,CTSH,Cognizant,United States (NYSE & Nasdaq),Technology,29.5,6.2747,6.314,-0.62,66.02,61.99,6.51,-7.13,31
+2026-12-07,SPK.AX,Spark New Zealand,Australia (ASX),Communication Services,2.2,0.1184,0.1239,-4.48,1.75,1.7,2.65,-7.13,7
+2026-12-07,0316.HK,Orient Overseas (International) Limited,Hong Kong (HKEX),Industrials,13.3,1.4225,1.4334,-0.76,158.3,148.8,6.38,-7.14,1
+2026-12-07,JHX.AX,James Hardie,Australia (ASX),Basic Materials,16.5,1.5217,1.596,-4.66,43.03,41.99,2.49,-7.15,16
+2026-12-07,APD,Air Products,United States (NYSE & Nasdaq),Basic Materials,70.9,15.5392,15.6585,-0.76,318.48,299.31,6.4,-7.16,22
+2026-12-07,ANZ.AX,Australia & New Zealand Banking Group,Australia (ASX),Financial Services,,2.6351,2.6124,0.87,40.14,37.14,8.07,-7.2,13
+2026-12-07,HLN.L,Haleon,United Kingdom (LSE),Healthcare,41.8,0.2223,0.2286,-2.78,368.5,352.8,4.45,-7.23,17
+2026-12-07,ENGI.PA,Engie,France (Euronext Paris),Utilities,72.4,2.1582,2.1079,2.39,26.32,24.01,9.62,-7.23,15
+2026-12-07,LOGN.SW,Logitech International SA,Switzerland (SIX),Technology,14.1,5.8562,6.0127,-2.6,84.74,80.97,4.65,-7.25,9
+2026-12-07,AKAM,Akamai Technologies,United States (NYSE & Nasdaq),Technology,15.7,6.9091,7.1875,-3.87,108.82,105.22,3.42,-7.29,24
+2026-12-07,FPH.AX,Fisher & Paykel Healthcare,Australia (ASX),Healthcare,15.4,1.1373,1.0966,3.7,39.84,35.89,11.0,-7.3,7
+2026-12-07,SGP.AX,Stockland,Australia (ASX),Real Estate,7.2,0.3836,0.4043,-5.14,4.49,4.4,2.16,-7.3,6
+2026-12-07,SKL.NZ,Skellerup Holdings Limited,New Zealand (NZX),Industrials,0.8,0.4124,0.4063,1.52,7.97,7.32,8.85,-7.33,2
+2026-12-07,EFX,Equifax,United States (NYSE & Nasdaq),Industrials,20.9,9.4857,10.0972,-6.06,178.77,176.51,1.28,-7.34,21
+2026-12-07,WOR.AX,Worley,Australia (ASX),Energy,3.4,0.8874,0.8964,-1.0,10.71,10.07,6.36,-7.36,11
+2026-12-07,SY1.DE,Symrise,Germany (XETRA),Basic Materials,14.7,4.4544,4.3605,2.15,99.0,90.4,9.51,-7.36,11
+2026-12-07,MGR.AX,Mirvac,Australia (ASX),Real Estate,4.9,0.1426,0.1462,-2.5,1.93,1.85,4.88,-7.38,10
+2026-12-07,CBA.AX,Commonwealth Bank,Australia (ASX),Financial Services,190.3,6.7625,6.7828,-0.3,173.11,161.54,7.16,-7.46,14
+2026-12-07,EXO.AS,Exor,Netherlands (Euronext Amsterdam),Financial Services,25.8,1.1926,1.2628,-5.56,75.25,73.85,1.9,-7.46,2
+2026-12-07,TRN.MI,Terna,Italy (Borsa Italiana),Utilities,20.9,0.5389,0.5618,-4.07,9.64,9.32,3.42,-7.49,18
+2026-12-07,0823.HK,Link REIT,Hong Kong (HKEX),Real Estate,13.2,2.475,2.5065,-1.26,39.84,37.5,6.23,-7.49,11
+2026-12-07,SYK,Stryker Corporation,United States (NYSE & Nasdaq),Healthcare,120.4,16.2812,16.7549,-2.83,316.29,302.17,4.67,-7.5,29
+2026-12-07,DG.PA,Vinci SA,France (Euronext Paris),Industrials,70.1,9.7206,10.0326,-3.11,117.75,112.79,4.4,-7.51,15
+2026-12-07,WGX.AX,Westgold Resources,Australia (ASX),Basic Materials,3.9,0.554,0.5986,-7.46,6.34,6.34,0.07,-7.53,7
+2026-12-07,AEE,Ameren,United States (NYSE & Nasdaq),Utilities,31.5,5.8365,5.8348,0.03,113.76,105.72,7.6,-7.57,8
+2026-12-07,TSCO,Tractor Supply,United States (NYSE & Nasdaq),Consumer Cyclical,19.4,2.0469,2.0492,-0.11,37.39,34.77,7.53,-7.64,16
+2026-12-07,ITW,Illinois Tool Works,United States (NYSE & Nasdaq),Industrials,81.9,12.3456,12.3946,-0.39,288.23,268.38,7.4,-7.79,14
+2026-12-07,TRV,Travelers Companies (The),United States (NYSE & Nasdaq),Financial Services,83.6,31.1299,30.2374,2.95,407.72,368.09,10.77,-7.82,26
+2026-12-07,ENEL.MI,Enel,Italy (Borsa Italiana),Utilities,106.9,0.7683,0.7535,1.96,9.95,9.07,9.79,-7.83,19
+2026-12-07,ANN.AX,Ansell,Australia (ASX),Healthcare,4.5,1.7674,1.6363,8.01,48.46,41.83,15.85,-7.84,11
+2026-12-07,SPK.NZ,Spark New Zealand Limited,New Zealand (NZX),Communication Services,2.2,0.1425,0.1499,-4.97,2.15,2.09,2.89,-7.86,8
+2026-12-07,CMG,Chipotle Mexican Grill,United States (NYSE & Nasdaq),Consumer Cyclical,48.9,1.3242,1.3697,-3.32,38.65,36.96,4.57,-7.89,35
+2026-12-07,HST,Host Hotels & Resorts,United States (NYSE & Nasdaq),Real Estate,17.9,1.1571,1.0507,10.12,25.8,21.85,18.06,-7.94,6
+2026-12-07,0322.HK,Tingyi,Hong Kong (HKEX),Consumer Defensive,9.6,0.8424,0.8463,-0.47,13.35,12.42,7.49,-7.96,16
+2026-12-07,6690.HK,Haier,Hong Kong (HKEX),Consumer Cyclical,25.3,2.473,2.6706,-7.4,21.34,21.22,0.57,-7.97,12
+2026-12-07,0012.HK,Henderson Land Development Company Limited,Hong Kong (HKEX),Real Estate,17.9,1.8793,1.8719,0.4,28.9,26.66,8.4,-8.0,10
+2026-12-07,MRO.L,Melrose Industries,United Kingdom (LSE),Industrials,8.6,0.444,0.4547,-2.37,532.2,503.8,5.64,-8.01,15
+2026-12-07,CNR.TO,Canadian National Railway Company,Canada (TSX),Industrials,77.3,9.0121,9.0054,0.07,183.4,169.66,8.1,-8.03,30
+2026-12-07,MUV2.DE,Munich Re,Germany (XETRA),Financial Services,77.8,51.8509,51.7277,0.24,571.4,527.6,8.3,-8.06,12
+2026-12-07,AZO,AutoZone,United States (NYSE & Nasdaq),Consumer Cyclical,50.6,190.44,195.5574,-2.62,3145.99,2983.29,5.45,-8.07,24
+2026-12-07,2020.HK,Anta Sports,Hong Kong (HKEX),Consumer Cyclical,28.5,5.5743,5.685,-1.95,80.6,75.95,6.12,-8.07,21
+2026-12-07,AVY,Avery Dennison,United States (NYSE & Nasdaq),Consumer Cyclical,14.1,11.0693,11.1862,-1.05,186.44,174.12,7.08,-8.13,11
+2026-12-07,DSY.PA,Dassault Systèmes,France (Euronext Paris),Technology,33.3,1.4512,1.4046,3.31,23.43,21.02,11.47,-8.16,19
+2026-12-07,ICE,Intercontinental Exchange,United States (NYSE & Nasdaq),Financial Services,98.6,8.9432,8.8009,1.62,176.49,160.73,9.81,-8.19,13
+2026-12-07,XEL,Xcel Energy,United States (NYSE & Nasdaq),Utilities,52.5,4.5726,4.5425,0.66,81.76,75.11,8.85,-8.19,20
+2026-12-07,MOS,Mosaic Company (The),United States (NYSE & Nasdaq),Basic Materials,6.8,1.2228,1.6058,-23.85,21.41,25.38,-15.63,-8.22,11
+2026-12-07,HSY,Hershey Company (The),United States (NYSE & Nasdaq),Consumer Defensive,35.9,9.4498,9.8682,-4.24,178.56,171.71,3.99,-8.23,22
+2026-12-07,BALL,Ball Corporation,United States (NYSE & Nasdaq),Consumer Cyclical,17.4,4.4731,4.5228,-1.1,66.95,62.48,7.15,-8.25,14
+2026-12-07,0288.HK,WH Group,Hong Kong (HKEX),Consumer Defensive,11.3,0.1113,0.1275,-12.75,6.89,7.21,-4.48,-8.27,10
+2026-12-07,DOV,Dover Corporation,United States (NYSE & Nasdaq),Industrials,28.1,11.811,11.6438,1.44,211.12,192.39,9.74,-8.3,19
+2026-12-07,HNR1.DE,Hannover Re,Germany (XETRA),Financial Services,38.4,24.7549,23.6495,4.67,294.4,260.6,12.97,-8.3,6
+2026-12-07,CIPLA.NS,Cipla,India (NSE),Healthcare,12.8,62.0902,63.4721,-2.18,1470.0,1385.0,6.14,-8.32,34
+2026-12-07,TLS.AX,Telstra,Australia (ASX),Communication Services,37.7,0.229,0.2288,0.12,5.2,4.79,8.46,-8.34,12
+2026-12-07,AMT,American Tower,United States (NYSE & Nasdaq),Real Estate,87.1,6.98,7.01,-0.43,187.78,173.97,7.94,-8.37,10
+2026-12-07,MKS.L,Marks & Spencer,United Kingdom (LSE),Consumer Cyclical,11.6,0.3631,0.3526,2.98,432.0,387.89,11.37,-8.39,18
+2026-12-07,RAND.AS,Randstad,Netherlands (Euronext Amsterdam),Industrials,8.0,2.9154,2.911,0.15,42.34,38.99,8.59,-8.44,15
+2026-12-07,AMGN,Amgen,United States (NYSE & Nasdaq),Healthcare,262.5,25.1733,24.4075,3.14,485.35,434.72,11.65,-8.51,34
+2026-12-07,IMCD.AS,IMCD,Netherlands (Euronext Amsterdam),Basic Materials,6.9,6.6092,6.4709,2.14,107.4,97.06,10.65,-8.51,10
+2026-12-07,NI,NiSource,United States (NYSE & Nasdaq),Utilities,21.4,2.2588,2.256,0.12,44.69,41.11,8.7,-8.58,14
+2026-12-07,ASRNL.AS,ASR Nederland,Netherlands (Euronext Amsterdam),Financial Services,17.9,6.5532,6.4623,1.41,81.86,74.42,10.0,-8.59,11
+2026-12-07,EBO.AX,EBOS Group,Australia (ASX),Healthcare,2.5,1.3458,1.3564,-0.79,18.22,16.9,7.81,-8.6,4
+2026-12-07,ENG.MC,Enagás,Spain (BME),Utilities,5.3,1.1341,1.0882,4.22,18.73,16.6,12.83,-8.61,13
+2026-12-07,EG,Everest Group,United States (NYSE & Nasdaq),Financial Services,15.4,60.7884,59.752,1.73,416.28,376.99,10.42,-8.69,16
+2026-12-07,CINF,Cincinnati Financial,United States (NYSE & Nasdaq),Financial Services,29.0,9.2266,9.0312,2.16,188.6,170.13,10.86,-8.7,8
+2026-12-07,HVN.AX,Harvey Norman,Australia (ASX),Consumer Cyclical,3.3,0.3173,0.3603,-11.92,4.05,4.18,-3.2,-8.72,12
+2026-12-07,EVRG,Evergy,United States (NYSE & Nasdaq),Utilities,20.7,4.5772,4.565,0.27,88.15,80.86,9.02,-8.75,15
+2026-12-07,AMS.MC,Amadeus IT Group,Spain (BME),Technology,28.7,3.9157,3.8766,1.01,63.22,57.6,9.76,-8.75,20
+2026-12-07,RDX.AX,Redox,Australia (ASX),Industrials,1.2,0.1937,0.2084,-7.06,3.55,3.49,1.72,-8.78,4
+2026-12-07,SIE.DE,Siemens,Germany (XETRA),Industrials,221.5,13.3928,14.9769,-10.58,267.8,272.65,-1.78,-8.8,8
+2026-12-07,IFC.TO,Intact Financial Corporation,Canada (TSX),Financial Services,34.5,18.142,18.7113,-3.04,279.78,264.54,5.76,-8.8,13
+2026-12-07,CSGP,CoStar Group,United States (NYSE & Nasdaq),Real Estate,13.5,1.7658,1.7775,-0.66,33.43,30.91,8.15,-8.81,15
+2026-12-07,0300.HK,Midea Group,Hong Kong (HKEX),Consumer Cyclical,98.4,6.4369,6.8143,-5.54,101.0,97.78,3.29,-8.83,5
+2026-12-07,G1A.DE,GEA Group,Germany (XETRA),Industrials,12.7,3.8327,3.7626,1.86,71.9,64.95,10.7,-8.84,14
+2026-12-07,AON,Aon plc,United States (NYSE & Nasdaq),Financial Services,70.7,20.2222,21.3773,-5.4,333.37,322.27,3.45,-8.85,21
+2026-12-07,FAST,Fastenal,United States (NYSE & Nasdaq),Industrials,62.3,1.4121,1.3955,1.19,54.33,49.35,10.09,-8.9,14
+2026-12-07,HRL,Hormel Foods,United States (NYSE & Nasdaq),Consumer Defensive,11.2,1.416,1.6327,-13.27,20.3,21.21,-4.3,-8.97,5
+2026-12-07,PNW,Pinnacle West Capital,United States (NYSE & Nasdaq),Utilities,12.8,5.636,5.6411,-0.09,105.32,96.67,8.95,-9.04,11
+2026-12-07,RGN.AX,Region Group,Australia (ASX),Real Estate,1.9,0.1677,0.1681,-0.25,2.47,2.27,8.81,-9.06,8
+2026-12-07,LNT,Alliant Energy,United States (NYSE & Nasdaq),Utilities,19.1,3.6858,3.6857,0.0,73.59,67.46,9.09,-9.09,14
+2026-12-07,KDP,Keurig Dr Pepper,United States (NYSE & Nasdaq),Consumer Defensive,50.2,2.5231,2.5347,-0.46,35.16,32.36,8.67,-9.13,21
+2026-12-07,MRU.TO,Metro Inc.,Canada (TSX),Consumer Defensive,13.9,5.8222,5.9714,-2.5,95.63,89.67,6.65,-9.15,10
+2026-12-07,M&M.NS,Mahindra & Mahindra,India (NSE),Consumer Cyclical,43.7,153.6579,157.3868,-2.37,3385.0,3170.0,6.78,-9.15,35
+2026-12-07,SO,Southern Company,United States (NYSE & Nasdaq),Utilities,111.6,4.9477,4.9243,0.48,95.82,87.39,9.64,-9.16,21
+2026-12-07,VRSK,Verisk Analytics,United States (NYSE & Nasdaq),Industrials,26.0,8.7073,8.6978,0.11,202.52,185.29,9.3,-9.19,19
+2026-12-07,EMA.TO,Emera Incorporated,Canada (TSX),Utilities,16.3,3.638,3.6388,-0.02,75.32,68.98,9.19,-9.21,10
+2026-12-07,TRGP,Targa Resources,United States (NYSE & Nasdaq),Energy,66.9,11.9285,12.0796,-1.25,312.09,288.89,8.03,-9.28,4
+2026-12-07,SPX.L,Spirax Group,United Kingdom (LSE),Industrials,7.4,3.6404,3.602,1.07,7680.0,6959.52,10.35,-9.28,19
+2026-12-07,CP.TO,Canadian Pacific Kansas City Limited,Canada (TSX),Industrials,83.5,5.9132,5.994,-1.35,136.61,126.49,8.0,-9.35,29
+2026-12-07,EMR,Emerson Electric,United States (NYSE & Nasdaq),Industrials,91.6,8.0488,8.0265,0.28,166.98,152.28,9.66,-9.38,27
+2026-12-07,BN.PA,Danone,France (Euronext Paris),Consumer Defensive,48.3,4.1994,4.2261,-0.63,69.3,63.72,8.76,-9.39,21
+2026-12-07,KIM,Kimco Realty,United States (NYSE & Nasdaq),Real Estate,16.9,0.8875,0.894,-0.73,25.38,23.34,8.74,-9.47,4
+2026-12-07,ROL,"Rollins, Inc.",United States (NYSE & Nasdaq),Consumer Cyclical,17.8,1.2312,1.3006,-5.33,37.16,35.67,4.16,-9.49,19
+2026-12-07,MDLZ,Mondelez International,United States (NYSE & Nasdaq),Consumer Defensive,84.2,3.3628,3.3619,0.03,66.53,60.74,9.53,-9.5,23
+2026-12-07,CB,Chubb Limited,United States (NYSE & Nasdaq),Financial Services,144.2,29.4714,29.1094,1.24,377.29,340.56,10.78,-9.54,25
+2026-12-07,AAPL,Apple Inc.,United States (NYSE & Nasdaq),Technology,5026.2,10.5991,10.7505,-1.41,345.87,319.73,8.18,-9.59,35
+2026-12-07,COR,Cencora,United States (NYSE & Nasdaq),Healthcare,68.3,21.7379,21.9502,-0.97,358.81,330.32,8.62,-9.59,9
+2026-12-07,TAP,Molson Coors Beverage Company,United States (NYSE & Nasdaq),Consumer Defensive,7.3,4.3702,4.9122,-11.03,39.43,40.01,-1.44,-9.59,22
+2026-12-07,UNA.AS,Unilever,Netherlands (Euronext Amsterdam),Consumer Defensive,143.0,3.4822,3.4179,1.88,61.38,55.04,11.51,-9.63,8
+2026-12-07,BEI.DE,Beiersdorf,Germany (XETRA),Consumer Defensive,19.4,3.9804,4.0689,-2.17,82.18,76.44,7.51,-9.68,20
+2026-12-07,ERIC-B.ST,Ericsson B,Sweden (Nasdaq Stockholm),Technology,33.5,7.0631,6.8772,2.7,107.35,95.53,12.38,-9.68,16
+2026-12-07,WTB.L,Whitbread,United Kingdom (LSE),Consumer Cyclical,6.0,2.0385,1.9355,5.32,2737.0,2379.68,15.02,-9.7,18
+2026-12-07,HEXA-B.ST,Hexagon B,Sweden (Nasdaq Stockholm),Technology,28.6,0.3545,0.3368,5.25,110.75,96.32,14.98,-9.73,14
+2026-12-07,PPL.TO,Pembina Pipeline Corporation,Canada (TSX),Energy,30.1,3.2006,3.1487,1.65,73.75,66.21,11.4,-9.75,9
+2026-12-07,KO,Coca-Cola Company (The),United States (NYSE & Nasdaq),Consumer Defensive,411.8,3.5322,3.5264,0.16,95.72,87.06,9.94,-9.78,26
+2026-12-07,GWW,W. W. Grainger,United States (NYSE & Nasdaq),Industrials,69.3,52.1358,51.0441,2.14,1480.64,1322.2,11.98,-9.84,19
+2026-12-07,LULU,Lululemon Athletica,United States (NYSE & Nasdaq),Consumer Cyclical,11.9,8.4586,9.187,-7.93,102.56,100.61,1.94,-9.87,26
+2026-12-07,UHS,Universal Health Services,United States (NYSE & Nasdaq),Healthcare,10.3,22.8512,24.0181,-4.86,178.05,169.47,5.06,-9.92,17
+2026-12-07,FME.DE,Fresenius Medical Care,Germany (XETRA),Healthcare,10.7,3.7808,4.336,-12.81,38.09,39.22,-2.88,-9.93,16
+2026-12-07,CPAY,Corpay,United States (NYSE & Nasdaq),Technology,29.8,31.8362,31.2446,1.89,465.63,416.37,11.83,-9.94,15
+2026-12-07,HCLTECH.NS,HCLTech,India (NSE),Technology,41.9,80.3133,78.5499,2.25,1438.8,1281.99,12.23,-9.98,40
+2026-12-07,IDR.MC,Indra,Spain (BME),Technology,12.5,3.3075,3.2677,1.22,65.96,59.3,11.23,-10.01,15
+2026-12-07,LDO.MI,Leonardo,Italy (Borsa Italiana),Industrials,34.7,2.9,2.8925,0.26,55.64,50.46,10.27,-10.01,13
+2026-12-07,AENA.MC,AENA,Spain (BME),Industrials,46.5,1.6315,1.6176,0.86,28.64,25.82,10.92,-10.06,13
+2026-12-07,JD.L,JD Sports,United Kingdom (LSE),Consumer Cyclical,5.1,0.1097,0.1201,-8.65,83.56,82.38,1.44,-10.09,17
+2026-12-07,PSON.L,Pearson plc,United Kingdom (LSE),Communication Services,10.1,0.7855,0.7886,-0.4,1293.0,1178.5,9.72,-10.12,9
+2026-12-07,GPT.AX,GPT Group,Australia (ASX),Real Estate,6.3,0.3623,0.365,-0.74,5.01,4.58,9.39,-10.13,7
+2026-12-07,TNE.AX,TechnologyOne,Australia (ASX),Technology,7.0,0.7226,0.7237,-0.15,32.33,29.39,10.02,-10.17,16
+2026-12-07,ESSITY-B.ST,Essity B,Sweden (Nasdaq Stockholm),Consumer Defensive,19.0,19.9863,20.5325,-2.66,292.7,272.2,7.53,-10.19,14
+2026-12-07,ADANIPORTS.NS,Adani Ports & SEZ,India (NSE),Industrials,47.5,79.7745,78.1591,2.07,1917.0,1707.3,12.28,-10.21,21
+2026-12-07,AGL.AX,AGL Energy,Australia (ASX),Utilities,4.1,0.684,0.7164,-4.53,9.16,8.67,5.71,-10.24,10
+2026-12-07,TRA.NZ,Turners Automotive Group Limited,New Zealand (NZX),Consumer Cyclical,0.4,0.3161,0.3467,-8.82,7.75,7.64,1.5,-10.32,2
+2026-12-07,EOAN.DE,E.ON,Germany (XETRA),Utilities,54.5,1.2475,1.2504,-0.23,19.27,17.5,10.11,-10.34,18
+2026-12-07,FCT.MI,Fincantieri,Italy (Borsa Italiana),Industrials,5.4,0.7814,0.807,-3.18,13.09,12.22,7.16,-10.34,7
+2026-12-07,SPM.MI,Saipem,Italy (Borsa Italiana),Energy,,0.3138,0.3014,4.13,4.98,4.35,14.48,-10.35,16
+2026-12-07,GSK.L,GSK plc,United Kingdom (LSE),Healthcare,105.0,1.8753,1.9077,-1.7,2007.0,1846.33,8.7,-10.4,20
+2026-12-07,CTAS,Cintas,United States (NYSE & Nasdaq),Industrials,88.3,6.161,6.114,0.77,222.38,200.01,11.18,-10.41,18
+2026-12-07,ALX.AX,Atlas Arteria,Australia (ASX),Industrials,3.9,0.2503,0.299,-16.28,4.05,4.31,-5.86,-10.42,3
+2026-12-07,TECHM.NS,Tech Mahindra,India (NSE),Technology,18.4,45.7283,43.5534,4.99,913.9,791.9,15.41,-10.42,37
+2026-12-07,SKT.NZ,Sky Network Television Limited,New Zealand (NZX),Communication Services,0.3,0.3605,0.3676,-1.93,3.72,3.43,8.49,-10.42,4
+2026-12-07,KPN.AS,KPN,Netherlands (Euronext Amsterdam),Communication Services,18.2,0.2666,0.2717,-1.88,4.45,4.1,8.57,-10.45,12
+2026-12-07,TRP.TO,TC Energy Corporation,Canada (TSX),Energy,69.9,3.9594,3.9186,1.04,95.47,85.62,11.51,-10.47,20
+2026-12-07,FTNT,Fortinet,United States (NYSE & Nasdaq),Technology,131.0,3.9014,3.7698,3.49,178.25,156.29,14.05,-10.56,43
+2026-12-07,SGE.L,Sage Group,United Kingdom (LSE),Technology,13.6,0.6575,0.6576,-0.02,1162.5,1051.5,10.56,-10.58,19
+2026-12-07,BHARTIARTL.NS,Bharti Airtel,India (NSE),Communication Services,137.5,82.8529,82.2094,0.78,2049.0,1840.0,11.36,-10.58,31
+2026-12-07,MGM,MGM Resorts,United States (NYSE & Nasdaq),Consumer Cyclical,8.3,1.4055,2.0395,-31.09,32.77,41.22,-20.5,-10.59,13
+2026-12-07,ADSK,Autodesk,United States (NYSE & Nasdaq),Technology,50.3,14.2649,14.2144,0.36,241.85,217.9,10.99,-10.63,36
+2026-12-07,H.TO,Hydro One Limited,Canada (TSX),Utilities,24.7,2.3989,2.3866,0.52,58.65,52.76,11.17,-10.65,12
+2026-12-07,LYV,Live Nation Entertainment,United States (NYSE & Nasdaq),Communication Services,45.2,1.8834,1.8881,-0.25,191.65,173.5,10.46,-10.71,16
+2026-12-07,AIA.AX,Auckland International Airport Limited,Australia (ASX),Industrials,8.4,0.2221,0.2289,-2.97,7.46,6.92,7.76,-10.73,2
+2026-12-07,WBC.AX,Westpac,Australia (ASX),Financial Services,82.7,2.1477,2.2249,-3.47,36.79,34.29,7.29,-10.76,11
+2026-12-07,ZTS,Zoetis,United States (NYSE & Nasdaq),Healthcare,33.1,6.3628,6.5314,-2.58,81.5,75.3,8.23,-10.81,15
+2026-12-07,DUK,Duke Energy,United States (NYSE & Nasdaq),Utilities,103.1,7.1761,7.1723,0.05,132.17,119.21,10.88,-10.83,22
+2026-12-07,LIN,Linde plc,United States (NYSE & Nasdaq),Basic Materials,242.8,18.2975,18.2557,0.23,528.92,476.11,11.09,-10.86,10
+2026-12-07,NG.L,National Grid plc,United Kingdom (LSE),Utilities,83.7,0.9816,0.9768,0.49,1282.0,1150.84,11.4,-10.91,16
+2026-12-07,0669.HK,Techtronic Industries,Hong Kong (HKEX),Industrials,34.0,0.9218,0.9207,0.12,146.0,131.5,11.03,-10.91,15
+2026-12-07,EQT,EQT Corporation,United States (NYSE & Nasdaq),Energy,31.4,3.787,4.7139,-19.66,50.19,55.0,-8.74,-10.92,8
+2026-12-07,ARE,Alexandria Real Estate Equities,United States (NYSE & Nasdaq),Real Estate,6.9,-1.09,-0.81,-34.57,39.62,51.87,-23.61,-10.96,1
+2026-12-07,WRB,W. R. Berkley Corporation,United States (NYSE & Nasdaq),Financial Services,28.6,4.8506,4.831,0.41,76.89,69.04,11.37,-10.96,17
+2026-12-07,AUTO.L,Autotrader Group,United Kingdom (LSE),Communication Services,5.4,0.4333,0.4376,-0.98,555.4,505.0,9.98,-10.96,18
+2026-12-07,BAM.TO,Brookfield Asset Management Ltd.,Canada (TSX),Financial Services,86.4,2.1726,2.1724,0.01,76.96,69.35,10.98,-10.97,17
+2026-12-07,KMB,Kimberly-Clark,United States (NYSE & Nasdaq),Consumer Defensive,67.4,7.114,7.503,-5.19,109.77,103.73,5.82,-11.01,11
+2026-12-07,FDS,FactSet,United States (NYSE & Nasdaq),Financial Services,11.7,21.7475,21.9141,-0.76,332.06,300.88,10.36,-11.12,17
+2026-12-07,VIE.PA,Veolia,France (Euronext Paris),Industrials,28.3,2.6333,2.6121,0.81,35.71,31.9,11.94,-11.13,16
+2026-12-07,SWK,Stanley Black & Decker,United States (NYSE & Nasdaq),Industrials,16.3,6.5861,6.3794,3.24,109.58,95.78,14.4,-11.16,15
+2026-12-07,CCL-B.TO,CCL Industries Inc.,Canada (TSX),Consumer Cyclical,12.4,5.484,5.4637,0.37,105.62,94.64,11.6,-11.23,10
+2026-12-07,HONA,Honeywell Aerospace,United States (NYSE & Nasdaq),Industrials,52.3,8.7379,9.5587,-8.59,164.92,160.62,2.68,-11.27,14
+2026-12-07,SGH.AX,SGH,Australia (ASX),Unclassified,22.8,2.6581,2.6816,-0.88,42.67,38.65,10.39,-11.27,12
+2026-12-07,BOQ.AX,Bank of Queensland,Australia (ASX),Financial Services,3.1,0.5685,0.5583,1.82,7.29,6.44,13.17,-11.35,12
+2026-12-07,TATACONSUM.NS,Tata Consumer Products,India (NSE),Consumer Defensive,11.9,23.743,23.9121,-0.71,1117.8,1010.0,10.67,-11.38,25
+2026-12-07,ICICIBANK.NS,ICICI Bank,India (NSE),Financial Services,128.6,98.0388,92.9639,5.46,1663.0,1423.2,16.85,-11.39,35
+2026-12-07,TOU.TO,Tourmaline Oil Corp.,Canada (TSX),Energy,17.1,4.49,5.035,-10.82,62.65,62.29,0.58,-11.4,3
+2026-12-07,CME,CME Group,United States (NYSE & Nasdaq),Financial Services,114.3,13.2584,12.9135,2.67,319.43,279.98,14.09,-11.42,17
+2026-12-07,WIPRO.NS,Wipro,India (NSE),Technology,20.8,13.818,13.9113,-0.67,195.49,176.4,10.82,-11.49,35
+2026-12-07,DB1.DE,Deutsche Börse,Germany (XETRA),Financial Services,61.4,13.8193,13.6049,1.58,318.3,281.3,13.15,-11.57,9
+2026-12-07,AJG,Arthur J. Gallagher & Co.,United States (NYSE & Nasdaq),Financial Services,74.6,14.7931,14.8851,-0.62,290.77,261.99,10.99,-11.61,23
+2026-12-07,SPG,Simon Property Group,United States (NYSE & Nasdaq),Real Estate,88.0,6.78,6.7404,0.59,232.59,207.22,12.25,-11.66,3
+2026-12-07,BGA.AX,Bega Cheese,Australia (ASX),Consumer Defensive,1.4,0.299,0.2947,1.48,6.84,6.05,13.14,-11.66,11
+2026-12-07,ISRG,Intuitive Surgical,United States (NYSE & Nasdaq),Healthcare,146.2,12.4695,12.0708,3.3,421.63,366.7,14.98,-11.68,28
+2026-12-07,AWK,American Water Works,United States (NYSE & Nasdaq),Utilities,31.3,6.5987,6.5658,0.5,157.04,139.86,12.28,-11.78,8
+2026-12-07,0836.HK,China Resources Power,Hong Kong (HKEX),Utilities,13.1,2.4852,2.6285,-5.45,19.78,18.58,6.44,-11.89,5
+2026-12-07,BNZL.L,Bunzl,United Kingdom (LSE),Industrials,12.2,1.9713,1.9432,1.45,3014.0,2657.81,13.4,-11.95,17
+2026-12-07,CRH,CRH plc,United States (NYSE & Nasdaq),Basic Materials,63.9,5.9172,6.5476,-9.63,96.07,93.87,2.35,-11.98,15
+2026-12-07,DHR,Danaher Corporation,United States (NYSE & Nasdaq),Healthcare,163.6,9.3175,9.2957,0.23,232.6,207.29,12.21,-11.98,24
+2026-12-07,BAYN.DE,Bayer,Germany (XETRA),Healthcare,58.7,4.8546,4.8043,1.05,55.24,48.85,13.08,-12.03,16
+2026-12-07,SCMN.SW,Swisscom AG,Switzerland (SIX),Communication Services,41.6,29.8261,31.0416,-3.92,685.0,633.5,8.13,-12.05,12
+2026-12-07,NHF.AX,Nib,Australia (ASX),Financial Services,2.4,0.4968,0.5012,-0.88,7.38,6.63,11.24,-12.12,8
+2026-12-07,SHW,Sherwin-Williams,United States (NYSE & Nasdaq),Basic Materials,87.6,13.1706,13.6132,-3.25,362.5,332.95,8.88,-12.13,29
+2026-12-07,HON,Honeywell Technologies,United States (NYSE & Nasdaq),Industrials,73.9,9.8757,9.9512,-0.76,232.74,208.95,11.38,-12.14,24
+2026-12-07,ECL,Ecolab,United States (NYSE & Nasdaq),Basic Materials,87.9,9.448,9.4178,0.32,313.33,278.54,12.49,-12.17,24
+2026-12-07,PPG,PPG Industries,United States (NYSE & Nasdaq),Basic Materials,27.7,8.669,8.6728,-0.04,125.44,111.87,12.13,-12.17,23
+2026-12-07,BRK-B,Berkshire Hathaway,United States (NYSE & Nasdaq),Financial Services,1236.4,22.8166,22.1925,2.81,581.95,506.03,15.0,-12.19,3
+2026-12-07,WN.TO,George Weston Limited,Canada (TSX),Consumer Defensive,30.9,5.7897,5.49,5.46,118.37,100.61,17.65,-12.19,6
+2026-12-07,HII,Huntington Ingalls Industries,United States (NYSE & Nasdaq),Industrials,12.4,20.5255,20.8348,-1.48,315.12,284.58,10.73,-12.21,11
+2026-12-07,TCS.NS,Tata Consultancy Services,India (NSE),Technology,,160.6557,162.4991,-1.13,2546.0,2291.82,11.09,-12.22,37
+2026-12-07,IHG.L,IHG Hotels & Resorts,United Kingdom (LSE),Consumer Cyclical,25.9,6.4833,6.5034,-0.31,179.0,159.8,12.02,-12.33,16
+2026-12-07,MAXHEALTH.NS,Max Healthcare,India (NSE),Healthcare,11.4,22.9136,23.3553,-1.89,1087.8,984.8,10.46,-12.35,27
+2026-12-07,CL,Colgate-Palmolive,United States (NYSE & Nasdaq),Consumer Defensive,78.8,4.1004,4.108,-0.19,99.08,88.27,12.25,-12.44,20
+2026-12-07,HO.PA,Thales,France (Euronext Paris),Industrials,57.9,12.3938,12.4636,-0.56,260.3,232.58,11.92,-12.48,18
+2026-12-07,ROVI.MC,Laboratorios Rovi [es],Spain (BME),Healthcare,3.6,3.2973,3.3774,-2.37,65.3,59.3,10.12,-12.49,7
+2026-12-07,WSP.TO,WSP Global Inc.,Canada (TSX),Industrials,19.5,12.9459,13.1986,-1.91,206.32,186.48,10.64,-12.55,13
+2026-12-07,PMV.AX,Premier Investments,Australia (ASX),Consumer Cyclical,1.2,0.9411,1.0629,-11.45,11.86,11.73,1.11,-12.56,9
+2026-12-07,ALL.AX,Aristocrat Leisure,Australia (ASX),Consumer Cyclical,26.4,3.2921,3.284,0.25,67.86,60.15,12.82,-12.57,16
+2026-12-07,SVT.L,Severn Trent,United Kingdom (LSE),Utilities,13.2,2.5307,2.5209,0.39,3368.0,2981.53,12.96,-12.57,13
+2026-12-07,SUN.AX,Suncorp,Australia (ASX),Financial Services,15.1,1.258,1.2482,0.79,21.67,19.11,13.4,-12.61,11
+2026-12-07,QAN.AX,Qantas,Australia (ASX),Industrials,9.6,1.1874,1.2781,-7.1,9.62,9.12,5.59,-12.69,14
+2026-12-07,IG.MI,Italgas,Italy (Borsa Italiana),Utilities,10.3,0.7874,0.7991,-1.46,9.33,8.39,11.23,-12.69,14
+2026-12-07,DRI,Darden Restaurants,United States (NYSE & Nasdaq),Consumer Cyclical,27.5,12.4194,12.3891,0.24,243.13,215.13,13.02,-12.78,29
+2026-12-07,WEC,WEC Energy Group,United States (NYSE & Nasdaq),Utilities,39.3,6.0514,6.0069,0.74,119.32,105.08,13.55,-12.81,8
+2026-12-07,RED.MC,Redeia Corporación,Spain (BME),Utilities,9.9,0.9638,0.9632,0.06,16.92,14.99,12.88,-12.82,19
+2026-12-07,2331.HK,Li-Ning,Hong Kong (HKEX),Consumer Cyclical,4.1,1.0562,1.1108,-4.92,12.66,11.73,7.91,-12.83,23
+2026-12-07,L.TO,Loblaw Companies Limited,Canada (TSX),Consumer Defensive,57.5,2.89,2.89,0.0,71.27,63.15,12.85,-12.85,1
+2026-12-07,BZU.MI,Buzzi,Italy (Borsa Italiana),Basic Materials,8.5,4.8221,4.9303,-2.19,45.09,40.74,10.68,-12.87,14
+2026-12-07,CCI,Crown Castle,United States (NYSE & Nasdaq),Real Estate,36.5,2.9463,2.8874,2.04,85.9,74.74,14.93,-12.89,9
+2026-12-07,ZBH,Zimmer Biomet,United States (NYSE & Nasdaq),Healthcare,20.7,8.9525,9.0673,-1.27,109.18,97.81,11.62,-12.89,27
+2026-12-07,WELL,Welltower,United States (NYSE & Nasdaq),Real Estate,186.4,2.975,3.13,-4.95,254.11,235.36,7.97,-12.92,2
+2026-12-07,MMM,3M,United States (NYSE & Nasdaq),Industrials,99.2,9.9208,9.7781,1.46,192.04,167.85,14.41,-12.95,18
+2026-12-07,FTS.TO,Fortis Inc.,Canada (TSX),Utilities,31.1,3.8828,3.884,-0.03,85.75,75.88,13.01,-13.04,14
+2026-12-07,HINDUNILVR.NS,Hindustan Unilever,India (NSE),Consumer Defensive,55.8,53.1792,53.2606,-0.15,2207.0,1954.86,12.9,-13.05,20
+2026-12-07,RL,Ralph Lauren Corporation,United States (NYSE & Nasdaq),Consumer Cyclical,23.6,21.2012,20.9673,1.12,399.97,350.2,14.21,-13.09,18
+2026-12-07,LOG.MC,Logista,Spain (BME),Industrials,5.9,2.5857,2.4817,4.19,41.4,35.28,17.35,-13.16,6
+2026-12-07,MND.AX,Monadelphous Group,Australia (ASX),Industrials,2.3,1.4598,1.338,9.1,35.46,28.99,22.32,-13.22,13
+2026-12-07,COH.AX,Cochlear,Australia (ASX),Healthcare,6.7,5.6983,5.7459,-0.83,156.28,139.03,12.41,-13.24,16
+2026-12-07,TSCO.L,Tesco,United Kingdom (LSE),Consumer Defensive,44.3,0.3444,0.3355,2.66,551.0,475.35,15.91,-13.25,15
+2026-12-07,ALC.SW,Alcon Inc,Switzerland (SIX),Healthcare,37.1,4.3758,4.308,1.57,65.82,57.3,14.87,-13.3,24
+2026-12-07,RKT.L,Reckitt,United Kingdom (LSE),Consumer Defensive,47.0,3.5499,3.6061,-1.56,5716.0,5114.0,11.77,-13.33,19
+2026-12-07,SSE.L,SSE plc,United Kingdom (LSE),Utilities,43.6,2.1384,2.096,2.02,2771.0,2401.0,15.41,-13.39,15
+2026-12-07,BATS.L,British American Tobacco,United Kingdom (LSE),Consumer Defensive,130.1,3.8715,3.8805,-0.23,4668.0,4124.39,13.18,-13.41,15
+2026-12-07,WCN.TO,Waste Connections Inc.,Canada (TSX),Industrials,45.2,6.1719,6.2077,-0.58,256.94,227.69,12.85,-13.43,26
+2026-12-07,RTO.L,Rentokil Initial,United Kingdom (LSE),Industrials,12.7,0.3036,0.3082,-1.51,390.1,348.4,11.97,-13.48,18
+2026-12-07,FNV.TO,Franco-Nevada Corporation,Canada (TSX),Basic Materials,51.8,8.4977,9.3634,-9.25,382.45,366.74,4.28,-13.53,13
+2026-12-07,ROP.SW,Roche Holding AG,Switzerland (SIX),Healthcare,382.3,22.1621,21.9034,1.18,409.5,357.0,14.71,-13.53,20
+2026-12-07,NESN.SW,Nestlé SA,Switzerland (SIX),Consumer Defensive,266.3,4.7793,4.816,-0.76,88.34,78.31,12.81,-13.57,16
+2026-12-07,LDOS,Leidos,United States (NYSE & Nasdaq),Technology,17.2,11.8203,12.7827,-7.53,140.67,132.62,6.07,-13.6,16
+2026-12-07,AD.AS,Ahold Delhaize,Netherlands (Euronext Amsterdam),Consumer Defensive,33.7,2.8985,2.9253,-0.91,35.68,31.66,12.7,-13.61,16
+2026-12-07,HEI.DE,Heidelberg Materials,Germany (XETRA),Basic Materials,36.1,14.5584,14.5348,0.16,189.55,166.6,13.78,-13.62,13
+2026-12-07,OTIS,Otis Worldwide,United States (NYSE & Nasdaq),Industrials,30.2,4.4653,4.5441,-1.74,79.24,70.8,11.91,-13.65,14
+2026-12-07,1099.HK,Sinopharm Group,Hong Kong (HKEX),Healthcare,6.9,2.4861,2.6498,-6.18,17.23,16.03,7.49,-13.67,11
+2026-12-07,AI.PA,Air Liquide,France (Euronext Paris),Basic Materials,133.7,7.1988,7.1801,0.26,194.26,170.44,13.98,-13.72,18
+2026-12-07,RSG,Republic Services,United States (NYSE & Nasdaq),Industrials,76.6,8.0147,8.057,-0.53,251.3,221.99,13.2,-13.73,26
+2026-12-07,TWE.AX,Treasury Wine Estates,Australia (ASX),Consumer Defensive,3.4,0.4172,0.4147,0.61,6.39,5.58,14.43,-13.82,14
+2026-12-07,IR,Ingersoll Rand,United States (NYSE & Nasdaq),Industrials,33.7,3.9653,3.9173,1.23,87.87,76.34,15.1,-13.87,14
+2026-12-07,WAF.AX,West African Resources,Australia (ASX),Basic Materials,3.1,0.7686,0.777,-1.08,4.05,3.59,12.8,-13.88,4
+2026-12-07,9633.HK,Nongfu Spring,Hong Kong (HKEX),Consumer Defensive,67.9,1.7935,1.774,1.1,47.28,41.1,15.04,-13.94,23
+2026-12-07,ABBV,AbbVie,United States (NYSE & Nasdaq),Healthcare,511.8,16.2236,16.282,-0.36,289.55,254.89,13.6,-13.96,29
+2026-12-07,GRASIM.NS,Grasim Industries,India (NSE),Basic Materials,22.1,103.3095,133.9804,-22.89,3026.0,3322.0,-8.91,-13.98,6
+2026-12-07,FOXA,Fox Corporation (Class A),United States (NYSE & Nasdaq),Communication Services,38.8,5.325,5.8845,-9.51,68.37,65.42,4.51,-14.02,5
+2026-12-07,NDAQ,"Nasdaq, Inc.",United States (NYSE & Nasdaq),Financial Services,61.7,4.7489,4.6785,1.5,111.24,96.29,15.53,-14.03,17
+2026-12-07,FERG,Ferguson Enterprises,United States (NYSE & Nasdaq),Industrials,50.1,12.6964,12.7354,-0.31,258.83,227.59,13.73,-14.04,21
+2026-12-07,ED,Consolidated Edison,United States (NYSE & Nasdaq),Utilities,45.2,6.5039,6.4899,0.22,121.69,106.49,14.27,-14.05,16
+2026-12-07,SAP.TO,Saputo Inc.,Canada (TSX),Consumer Defensive,12.5,2.344,2.3511,-0.3,45.19,39.73,13.75,-14.05,10
+2026-12-07,HD,Home Depot (The),United States (NYSE & Nasdaq),Consumer Cyclical,356.0,15.6844,16.0377,-2.2,356.79,318.95,11.86,-14.06,34
+2026-12-07,TMO,Thermo Fisher Scientific,United States (NYSE & Nasdaq),Healthcare,261.6,27.7932,27.5281,0.96,705.92,613.31,15.1,-14.14,28
+2026-12-07,GILD,Gilead Sciences,United States (NYSE & Nasdaq),Healthcare,217.0,10.1191,9.8881,2.34,174.92,150.15,16.49,-14.15,28
+2026-12-07,SHL.AX,Sonic Healthcare,Australia (ASX),Healthcare,7.3,1.3156,1.3119,0.29,22.4,19.57,14.46,-14.17,16
+2026-12-07,SRG.MI,Snam,Italy (Borsa Italiana),Utilities,22.7,0.4213,0.437,-3.6,6.26,5.66,10.57,-14.17,18
+2026-12-07,TLC.AX,The Lottery Corporation,Australia (ASX),Consumer Cyclical,8.2,0.1735,0.1762,-1.58,5.63,5.0,12.6,-14.18,15
+2026-12-07,1038.HK,Cheung Kong Infrastructure Holdings Limited,Hong Kong (HKEX),Utilities,23.7,3.3026,3.3348,-0.97,73.8,65.15,13.28,-14.25,10
+2026-12-07,AKZA.AS,AkzoNobel,Netherlands (Euronext Amsterdam),Basic Materials,12.6,4.2314,4.3079,-1.78,67.88,60.29,12.58,-14.36,13
+2026-12-07,SAAB-B.ST,Saab B,Sweden (Nasdaq Stockholm),Industrials,35.8,19.4332,18.8908,2.87,689.7,588.25,17.25,-14.38,13
+2026-12-07,MCK,McKesson Corporation,United States (NYSE & Nasdaq),Healthcare,124.0,52.5547,50.5567,3.95,1073.8,907.2,18.36,-14.41,16
+2026-12-07,WM,Waste Management,United States (NYSE & Nasdaq),Industrials,97.2,8.9421,9.1192,-1.94,244.42,217.18,12.54,-14.48,28
+2026-12-07,STE,Steris,United States (NYSE & Nasdaq),Healthcare,25.3,12.455,12.2427,1.73,260.36,224.0,16.23,-14.5,8
+2026-12-07,V,Visa Inc.,United States (NYSE & Nasdaq),Financial Services,804.1,17.1439,17.038,0.62,430.97,374.38,15.12,-14.5,34
+2026-12-07,FSV.TO,FirstService Corporation,Canada (TSX),Real Estate,6.7,6.7236,6.7092,0.21,228.37,199.09,14.71,-14.5,10
+2026-12-07,TELIA.ST,Telia Company,Sweden (Nasdaq Stockholm),Communication Services,19.4,2.6948,2.6432,1.95,51.12,43.9,16.45,-14.5,14
+2026-12-07,MCD,McDonald's,United States (NYSE & Nasdaq),Consumer Cyclical,200.9,13.6407,13.9784,-2.42,284.64,253.92,12.1,-14.52,31
+2026-12-07,ASSA-B.ST,Assa Abloy B,Sweden (Nasdaq Stockholm),Industrials,,18.6869,18.1511,2.95,410.5,349.33,17.51,-14.56,20
+2026-12-07,ADS.DE,Adidas,Germany (XETRA),Consumer Cyclical,31.4,11.7165,11.6683,0.41,171.6,149.15,15.05,-14.64,27
+2026-12-07,AMC.AX,Amcor,Australia (ASX),Consumer Cyclical,20.9,4.2134,4.3929,-4.09,68.7,62.13,10.58,-14.67,9
+2026-12-07,0291.HK,China Resources Beer,Hong Kong (HKEX),Consumer Defensive,9.0,2.0091,2.0544,-2.2,21.72,19.31,12.48,-14.68,17
+2026-12-07,KGF.L,Kingfisher plc,United Kingdom (LSE),Consumer Cyclical,7.7,0.2916,0.2809,3.81,364.3,307.36,18.52,-14.71,18
+2026-12-07,VRSN,Verisign,United States (NYSE & Nasdaq),Technology,30.3,10.8919,10.7721,1.11,337.42,291.31,15.83,-14.72,4
+2026-12-07,IAG.MC,International Airlines Group,Spain (BME),Industrials,25.3,0.7479,0.7944,-5.86,5.42,4.98,8.86,-14.72,8
+2026-12-07,EVT.AX,EVT,Australia (ASX),Communication Services,1.7,0.4682,0.4854,-3.55,15.63,14.06,11.19,-14.74,6
+2026-12-07,MA,Mastercard,United States (NYSE & Nasdaq),Financial Services,582.0,23.1895,23.0258,0.71,668.06,578.33,15.51,-14.8,42
+2026-12-07,DXS.AX,Dexus,Australia (ASX),Real Estate,4.3,0.5736,0.6168,-7.0,6.21,5.76,7.81,-14.81,6
+2026-12-07,VTRS,Viatris,United States (NYSE & Nasdaq),Healthcare,23.5,2.8574,2.6685,7.08,20.46,16.78,21.95,-14.87,6
+2026-12-07,0006.HK,Power Assets Holdings Limited,Hong Kong (HKEX),Utilities,18.3,3.0549,3.1299,-2.4,67.4,59.87,12.58,-14.98,5
+2026-12-07,TXT,Textron,United States (NYSE & Nasdaq),Industrials,14.1,6.5589,7.263,-9.69,83.29,79.05,5.36,-15.05,2
+2026-12-07,PPT.AX,Perpetual,Australia (ASX),Financial Services,1.4,1.4098,1.6912,-16.64,18.39,18.68,-1.59,-15.05,5
+2026-12-07,MRK.DE,Merck,Germany (XETRA),Healthcare,74.8,9.1645,8.9876,1.97,159.0,135.85,17.04,-15.07,9
+2026-12-07,DGX,Quest Diagnostics,United States (NYSE & Nasdaq),Healthcare,29.7,11.9804,12.0577,-0.64,270.37,236.26,14.44,-15.08,16
+2026-12-07,ADP,Automatic Data Processing,United States (NYSE & Nasdaq),Technology,126.3,13.5225,13.3984,0.93,320.06,275.85,16.02,-15.09,19
+2026-12-07,DLTR,Dollar Tree,United States (NYSE & Nasdaq),Consumer Defensive,28.4,7.995,7.9039,1.15,152.82,131.42,16.28,-15.13,29
+2026-12-07,HAS,Hasbro,United States (NYSE & Nasdaq),Consumer Cyclical,15.8,7.0016,6.5257,7.29,112.62,91.98,22.44,-15.15,14
+2026-12-07,EXR,Extra Space Storage,United States (NYSE & Nasdaq),Real Estate,35.3,4.903,4.7951,2.25,161.63,137.63,17.44,-15.19,6
+2026-12-07,FER.MC,Ferrovial,Spain (BME),Industrials,44.0,1.1683,1.1688,-0.04,56.7,49.2,15.23,-15.27,12
+2026-12-07,IBM,IBM,United States (NYSE & Nasdaq),Technology,255.8,13.2427,13.1624,0.61,270.61,233.28,16.0,-15.39,25
+2026-12-07,EIX,Edison International,United States (NYSE & Nasdaq),Utilities,24.8,6.4939,6.5058,-0.18,64.37,55.85,15.25,-15.43,13
+2026-12-07,TRI.TO,Thomson Reuters Corporation,Canada (TSX),Industrials,47.7,4.6956,5.0836,-7.63,156.66,145.32,7.8,-15.43,18
+2026-12-07,G24.DE,Scout24,Germany (XETRA),Communication Services,6.6,4.7726,4.7634,0.19,88.0,76.1,15.64,-15.45,16
+2026-12-07,AUB.AX,AUB Group,Australia (ASX),Financial Services,2.8,2.1405,2.1327,0.37,33.11,28.54,16.01,-15.64,11
+2026-12-07,TYL,Tyler Technologies,United States (NYSE & Nasdaq),Technology,16.9,15.5534,15.3515,1.32,426.19,364.03,17.08,-15.76,23
+2026-12-07,MO,Altria,United States (NYSE & Nasdaq),Consumer Defensive,131.9,5.947,5.879,1.16,79.28,67.8,16.94,-15.78,10
+2026-12-07,BF-B,Brown–Forman,United States (NYSE & Nasdaq),Consumer Defensive,14.0,1.681,1.7129,-1.86,30.45,26.73,13.92,-15.78,17
+2026-12-07,CHD,Church & Dwight,United States (NYSE & Nasdaq),Consumer Defensive,27.0,4.0542,4.0397,0.36,114.27,98.28,16.27,-15.91,18
+2026-12-07,MSCI,MSCI Inc.,United States (NYSE & Nasdaq),Financial Services,47.2,22.4023,22.464,-0.27,660.72,571.21,15.67,-15.94,19
+2026-12-07,LLY,Lilly (Eli),United States (NYSE & Nasdaq),Healthcare,1268.5,51.0829,47.2554,8.1,1424.07,1147.97,24.05,-15.95,28
+2026-12-07,MPL.AX,Medibank,Australia (ASX),Financial Services,9.9,0.2703,0.2682,0.79,5.44,4.66,16.74,-15.95,8
+2026-12-07,INDIGO.NS,IndiGo,India (NSE),Industrials,23.1,195.6015,204.1658,-4.19,5563.5,4977.0,11.78,-15.97,16
+2026-12-07,BBY,Best Buy,United States (NYSE & Nasdaq),Consumer Cyclical,22.0,7.3766,7.2167,2.22,105.61,89.33,18.22,-16.0,25
+2026-12-07,MRSH,Marsh McLennan,United States (NYSE & Nasdaq),Financial Services,102.4,11.4692,11.4104,0.52,215.28,184.66,16.58,-16.06,23
+2026-12-07,UAL,United Airlines Holdings,United States (NYSE & Nasdaq),Industrials,34.8,12.0986,15.1365,-20.07,106.96,111.38,-3.97,-16.1,24
+2026-12-07,NOC,Northrop Grumman,United States (NYSE & Nasdaq),Industrials,83.4,29.9315,30.44,-1.67,586.8,512.71,14.45,-16.12,26
+2026-12-07,MARUTI.NS,Maruti Suzuki,India (NSE),Consumer Cyclical,45.7,546.6489,604.8838,-9.63,13521.0,12694.0,6.51,-16.14,34
+2026-12-07,PNR,Pentair,United States (NYSE & Nasdaq),Industrials,11.4,5.304,5.1687,2.62,71.2,59.92,18.83,-16.21,15
+2026-12-07,RMD.AX,ResMed,Australia (ASX),Healthcare,33.5,1.3281,1.3391,-0.82,36.17,31.33,15.45,-16.27,10
+2026-12-07,HEN3.DE,Henkel,Germany (XETRA),Consumer Defensive,39.1,5.9629,5.9333,0.5,89.26,76.42,16.8,-16.3,18
+2026-12-07,IBE.MC,Iberdrola,Spain (BME),Utilities,171.1,1.1137,1.0774,3.37,23.82,19.89,19.76,-16.39,13
+2026-12-07,ZAL.DE,Zalando,Germany (XETRA),Consumer Cyclical,7.5,1.9201,1.8494,3.82,28.33,23.51,20.5,-16.68,8
+2026-12-07,EXPN.L,Experian,United Kingdom (LSE),Industrials,36.9,2.2622,2.2925,-1.32,3247.0,2814.0,15.39,-16.71,18
+2026-12-07,LTMC.MI,Lottomatica Group,Italy (Borsa Italiana),Consumer Cyclical,6.9,2.2133,2.2501,-1.64,27.94,24.27,15.12,-16.76,13
+2026-12-07,WHS.NZ,The Warehouse Group Limited,New Zealand (NZX),Consumer Cyclical,0.1,0.1055,0.1176,-10.27,0.73,0.68,6.62,-16.89,2
+2026-12-07,CHC.AX,Charter Hall,Australia (ASX),Real Estate,6.9,1.262,1.2635,-0.11,22.19,19.0,16.79,-16.9,10
+2026-12-07,CDW,CDW Corporation,United States (NYSE & Nasdaq),Technology,23.0,12.4505,11.9374,4.3,183.99,151.75,21.25,-16.95,10
+2026-12-07,NXPI,NXP Semiconductors,United States (NYSE & Nasdaq),Technology,67.7,18.356,18.0951,1.44,268.6,226.82,18.42,-16.98,26
+2026-12-07,CYL.AX,Catalyst Metals,Australia (ASX),Basic Materials,0.8,0.8212,1.4696,-44.12,4.81,6.6,-27.12,-17.0,6
+2026-12-07,SKA-B.ST,Skanska B,Sweden (Nasdaq Stockholm),Industrials,12.7,18.4598,18.3951,0.35,319.3,271.9,17.43,-17.08,8
+2026-12-07,ITC.NS,ITC,India (NSE),Consumer Defensive,40.7,16.0216,16.4647,-2.69,302.15,264.1,14.41,-17.1,24
+2026-12-07,NST.AX,Northern Star Resources,Australia (ASX),Basic Materials,24.9,2.1587,2.1945,-1.63,26.55,22.99,15.48,-17.11,12
+2026-12-07,IAG.AX,Insurance Australia Group,Australia (ASX),Financial Services,14.6,0.4998,0.4951,0.93,9.47,8.02,18.08,-17.15,10
+2026-12-07,IAG.L,International Airlines Group,United Kingdom (LSE),Industrials,25.3,0.6923,0.789,-12.26,452.3,431.15,4.91,-17.17,13
+2026-12-07,ULTRACEMCO.NS,UltraTech Cement,India (NSE),Basic Materials,37.5,375.1417,432.127,-13.19,11869.0,11408.0,4.04,-17.23,33
+2026-12-07,T.TO,Telus Corporation,Canada (TSX),Communication Services,16.6,0.7231,0.7605,-4.91,14.83,13.2,12.37,-17.28,16
+2026-12-07,ORA.AX,Orora,Australia (ASX),Consumer Cyclical,1.4,0.1146,0.116,-1.25,1.74,1.5,16.13,-17.38,13
+2026-12-07,ARGX.BR,Argenx,Belgium (Euronext Brussels),Healthcare,75.7,37.9187,35.4,7.12,1112.5,893.6,24.5,-17.38,4
+2026-12-07,EL.PA,EssilorLuxottica,France (Euronext Paris),Healthcare,85.2,7.8839,8.1144,-2.84,171.7,149.8,14.62,-17.46,21
+2026-12-07,TRENT.NS,Trent,India (NSE),Consumer Cyclical,19.2,51.0038,50.9485,0.11,3354.3,2853.0,17.57,-17.46,14
+2026-12-07,LEN,Lennar,United States (NYSE & Nasdaq),Consumer Cyclical,19.0,5.0631,6.4669,-21.71,79.67,83.04,-4.06,-17.65,12
+2026-12-07,CSL.AX,CSL,Australia (ASX),Healthcare,63.4,6.6663,6.6744,-0.12,200.96,170.96,17.55,-17.67,17
+2026-12-07,CCEP.L,Coca-Cola Europacific Partners,United Kingdom (LSE),Consumer Defensive,52.9,5.0063,4.9814,0.5,9305.0,7868.76,18.25,-17.75,4
+2026-12-07,SHL.DE,Siemens Healthineers,Germany (XETRA),Healthcare,53.9,2.623,2.7137,-3.34,44.62,39.0,14.41,-17.75,19
+2026-12-07,FTV,Fortive,United States (NYSE & Nasdaq),Technology,20.4,3.3317,3.2489,2.55,68.43,56.88,20.31,-17.76,16
+2026-12-07,APP,AppLovin,United States (NYSE & Nasdaq),Communication Services,128.4,20.7488,20.1326,3.06,387.49,320.56,20.88,-17.82,27
+2026-12-07,SN.L,Smith & Nephew,United Kingdom (LSE),Healthcare,13.1,1.1629,1.2095,-3.85,1214.0,1063.88,14.11,-17.96,17
+2026-12-07,UPS,United Parcel Service,United States (NYSE & Nasdaq),Industrials,101.4,8.09,8.0749,0.19,119.1,100.8,18.16,-17.97,28
+2026-12-07,STZ,Constellation Brands,United States (NYSE & Nasdaq),Consumer Defensive,24.9,12.1237,12.3919,-2.16,147.31,127.17,15.84,-18.0,24
+2026-12-07,CWY.AX,Cleanaway,Australia (ASX),Industrials,4.5,0.1245,0.1244,0.12,3.03,2.56,18.15,-18.03,12
+2026-12-07,LH,Labcorp,United States (NYSE & Nasdaq),Healthcare,31.0,19.5986,19.7982,-1.01,381.83,326.26,17.03,-18.04,18
+2026-12-07,ULTA,Ulta Beauty,United States (NYSE & Nasdaq),Consumer Cyclical,28.3,32.3787,31.9258,1.42,673.89,564.12,19.46,-18.04,19
+2026-12-07,OR.PA,L'Oréal,France (Euronext Paris),Consumer Defensive,267.7,15.3161,14.9048,2.76,463.9,383.9,20.84,-18.08,22
+2026-12-07,LSEG.L,London Stock Exchange Group,United Kingdom (LSE),Financial Services,65.4,5.4953,5.416,1.46,10560.0,8830.0,19.59,-18.13,12
+2026-12-07,BDX,Becton Dickinson,United States (NYSE & Nasdaq),Healthcare,59.0,14.2249,14.1776,0.33,217.58,183.66,18.47,-18.14,15
+2026-12-07,VMC,Vulcan Materials Company,United States (NYSE & Nasdaq),Basic Materials,37.5,10.0564,10.7774,-6.69,292.15,262.15,11.45,-18.14,22
+2026-12-07,LMT,Lockheed Martin,United States (NYSE & Nasdaq),Industrials,144.9,33.2957,32.6879,1.86,627.11,522.18,20.09,-18.23,22
+2026-12-07,CAE.TO,CAE Inc.,Canada (TSX),Industrials,9.2,1.5347,1.4848,3.36,41.03,33.73,21.64,-18.28,11
+2026-12-07,QIA.DE,Qiagen,Germany (XETRA),Healthcare,10.1,2.3135,2.2536,2.66,45.3,37.44,21.01,-18.35,5
+2026-12-07,WMT,Walmart,United States (NYSE & Nasdaq),Consumer Defensive,1003.7,3.2267,3.2307,-0.12,126.76,107.14,18.31,-18.43,43
+2026-12-07,FFH.TO,Fairfax Financial Holdings Limited,Canada (TSX),Financial Services,40.4,168.9575,165.6225,2.01,2768.82,2297.34,20.52,-18.51,4
+2026-12-07,DSFIR.AS,DSM Firmenich AG,Netherlands (Euronext Amsterdam),Basic Materials,30.0,4.2268,4.0905,3.33,113.45,93.06,21.91,-18.58,18
+2026-12-07,CAP.PA,Capgemini,France (Euronext Paris),Technology,22.6,10.7061,10.5545,1.44,127.85,106.4,20.16,-18.72,11
+2026-12-07,DAL,Delta Air Lines,United States (NYSE & Nasdaq),Industrials,54.9,7.3247,8.5751,-14.58,83.38,79.95,4.3,-18.88,9
+2026-12-07,LONN.SW,Lonza Group AG,Switzerland (SIX),Healthcare,56.7,22.7575,22.067,3.13,692.2,567.2,22.04,-18.91,14
+2026-12-07,2313.HK,Shenzhou International,Hong Kong (HKEX),Consumer Cyclical,8.0,3.5765,3.7043,-3.45,41.96,36.34,15.47,-18.92,22
+2026-12-07,GIB-A.TO,CGI Inc.,Canada (TSX),Technology,17.5,10.606,10.5345,0.68,121.86,101.86,19.63,-18.95,14
+2026-12-07,HLT,Hilton Worldwide,United States (NYSE & Nasdaq),Consumer Cyclical,82.3,10.4488,10.4552,-0.06,369.84,311.05,18.9,-18.96,29
+2026-12-07,AOS,A. O. Smith,United States (NYSE & Nasdaq),Industrials,9.0,3.7801,4.0906,-7.59,66.97,60.12,11.4,-18.99,12
+2026-12-07,EW,Edwards Lifesciences,United States (NYSE & Nasdaq),Healthcare,61.9,3.4034,3.3775,0.77,107.67,89.9,19.77,-19.0,20
+2026-12-07,WAT,Waters Corporation,United States (NYSE & Nasdaq),Healthcare,95.6,16.5121,16.5466,-0.21,486.44,409.38,18.82,-19.03,24
+2026-12-07,QBE.AX,QBE Insurance,Australia (ASX),Financial Services,28.5,2.1576,1.9694,9.55,29.02,22.57,28.58,-19.03,11
+2026-12-07,HCA,HCA Healthcare,United States (NYSE & Nasdaq),Healthcare,98.3,31.2446,32.1088,-2.69,470.63,404.25,16.42,-19.11,23
+2026-12-07,CTC-A.TO,Canadian Tire Corporation Limited,Canada (TSX),Consumer Cyclical,8.2,15.5978,15.5622,0.23,227.39,190.3,19.49,-19.26,9
+2026-12-07,PHM,PulteGroup,United States (NYSE & Nasdaq),Consumer Cyclical,23.6,9.4275,11.241,-16.13,128.16,124.18,3.21,-19.34,13
+2026-12-07,ALLE,Allegion,United States (NYSE & Nasdaq),Industrials,16.2,10.1113,9.7742,3.45,192.37,156.56,22.87,-19.42,11
+2026-12-07,RWC.AX,Reliance Worldwide Corporation,Australia (ASX),Industrials,2.5,0.3157,0.3086,2.3,5.12,4.21,21.73,-19.43,14
+2026-12-07,LOV.AX,Lovisa,Australia (ASX),Consumer Cyclical,2.0,1.2397,1.2345,0.42,27.9,23.26,19.95,-19.53,11
+2026-12-07,BAB.L,Babcock International,United Kingdom (LSE),Industrials,7.4,0.7218,0.7257,-0.54,1179.0,990.77,19.0,-19.54,12
+2026-12-07,DD,DuPont,United States (NYSE & Nasdaq),Basic Materials,21.3,8.1945,7.9562,2.99,160.72,131.09,22.6,-19.61,17
+2026-12-07,RVTY,Revvity,United States (NYSE & Nasdaq),Healthcare,17.6,5.9619,5.8869,1.27,157.53,130.16,21.03,-19.76,18
+2026-12-07,TSLA,"Tesla, Inc.",United States (NYSE & Nasdaq),Consumer Cyclical,1623.2,2.165,2.2519,-3.86,410.65,354.08,15.98,-19.84,33
+2026-12-07,RI.PA,Pernod Ricard,France (Euronext Paris),Consumer Defensive,19.4,5.899,5.9304,-0.53,71.3,59.75,19.34,-19.87,18
+2026-12-07,BXB.AX,Brambles,Australia (ASX),Industrials,19.7,0.8234,0.8295,-0.74,22.6,18.97,19.17,-19.91,13
+2026-12-07,HEIA.AS,Heineken,Netherlands (Euronext Amsterdam),Consumer Defensive,52.8,5.7077,5.7171,-0.16,87.44,73.02,19.75,-19.91,22
+2026-12-07,AMRZ.SW,Amrize AG,Switzerland (SIX),Basic Materials,23.5,2.6173,3.0262,-13.51,37.63,35.36,6.42,-19.93,7
+2026-12-07,CGF.AX,Challenger,Australia (ASX),Financial Services,5.2,0.7434,0.7391,0.58,11.82,9.81,20.54,-19.96,9
+2026-12-07,DIS,Walt Disney Company (The),United States (NYSE & Nasdaq),Communication Services,222.1,8.5623,8.2754,3.47,130.03,105.31,23.47,-20.0,22
+2026-12-07,CTEC.L,Convatec,United Kingdom (LSE),Healthcare,7.1,0.1941,0.185,4.92,285.2,228.2,24.98,-20.06,11
+2026-12-07,ROP,Roper Technologies,United States (NYSE & Nasdaq),Technology,48.8,24.5732,24.2954,1.14,492.57,406.26,21.25,-20.11,18
+2026-12-07,PUIG.MC,Puig,Spain (BME),Consumer Defensive,13.7,1.2143,1.1873,2.27,22.44,18.32,22.49,-20.22,7
+2026-12-07,LOW,Lowe's,United States (NYSE & Nasdaq),Consumer Cyclical,134.4,12.7323,13.0378,-2.34,239.53,203.16,17.9,-20.24,33
+2026-12-07,DRREDDY.NS,Dr. Reddy's Laboratories,India (NSE),Healthcare,12.4,59.2007,59.2779,-0.13,1383.6,1151.0,20.21,-20.34,31
+2026-12-07,PG,Procter & Gamble,United States (NYSE & Nasdaq),Consumer Defensive,407.7,7.4376,7.3998,0.51,175.88,145.48,20.9,-20.39,20
+2026-12-07,GEHC,GE HealthCare,United States (NYSE & Nasdaq),Healthcare,38.0,5.5012,5.4102,1.68,84.09,68.82,22.19,-20.51,21
+2026-12-07,MAS,Masco,United States (NYSE & Nasdaq),Industrials,17.0,4.7041,4.6654,0.83,87.93,72.42,21.41,-20.58,23
+2026-12-07,REH.AX,Reece Group,Australia (ASX),Industrials,8.0,0.614,0.6154,-0.23,19.87,16.5,20.44,-20.67,13
+2026-12-07,MSI,Motorola Solutions,United States (NYSE & Nasdaq),Technology,93.7,19.5491,19.4307,0.61,566.97,466.84,21.45,-20.84,11
+2026-12-07,KR,Kroger,United States (NYSE & Nasdaq),Consumer Defensive,41.0,5.5067,5.5176,-0.2,70.3,58.27,20.65,-20.85,24
+2026-12-07,UU.L,United Utilities,United Kingdom (LSE),Utilities,15.6,1.0708,1.0918,-1.93,1620.0,1362.0,18.94,-20.87,14
+2026-12-07,PHIA.AS,Philips,Netherlands (Euronext Amsterdam),Healthcare,29.4,1.7383,1.6832,3.27,27.76,22.35,24.21,-20.94,15
+2026-12-07,DOW.AX,Downer Group,Australia (ASX),Industrials,3.3,0.5135,0.5146,-0.21,7.8,6.46,20.74,-20.95,8
+2026-12-07,BVI.PA,Bureau Veritas,France (Euronext Paris),Industrials,15.7,1.6191,1.6289,-0.6,32.76,27.2,20.44,-21.04,15
+2026-12-07,9992.HK,Pop Mart,Hong Kong (HKEX),Consumer Cyclical,22.5,8.0816,12.4865,-35.28,134.0,155.7,-13.94,-21.34,13
+2026-12-07,CPG.L,Compass Group,United Kingdom (LSE),Consumer Cyclical,62.9,1.7857,1.809,-1.29,36.93,30.76,20.06,-21.35,17
+2026-12-07,LTR.AX,Liontown Resources,Australia (ASX),Basic Materials,1.2,0.043,0.1635,-73.7,0.56,1.18,-52.32,-21.38,6
+2026-12-07,2319.HK,Mengniu Dairy,Hong Kong (HKEX),Consumer Defensive,11.2,1.4453,1.4288,1.15,22.7,18.5,22.7,-21.55,17
+2026-12-07,DGE.L,Diageo,United Kingdom (LSE),Consumer Defensive,58.4,1.7609,1.7586,0.13,2022.0,1656.78,22.04,-21.91,21
+2026-12-07,CRWD,CrowdStrike,United States (NYSE & Nasdaq),Technology,275.5,1.6585,1.6046,3.36,267.31,213.1,25.44,-22.08,51
+2026-12-07,ASX.AX,ASX,Australia (ASX),Financial Services,9.0,2.6886,2.6404,1.82,69.26,55.88,23.94,-22.12,11
+2026-12-07,A,Agilent Technologies,United States (NYSE & Nasdaq),Healthcare,52.0,7.5471,7.5293,0.24,184.37,150.64,22.39,-22.15,21
+2026-12-07,AZN.L,AstraZeneca,United Kingdom (LSE),Healthcare,293.3,11.3315,11.4245,-0.81,14568.0,12006.0,21.34,-22.15,26
+2026-12-07,CRDA.L,Croda International,United Kingdom (LSE),Basic Materials,,1.7765,1.7793,-0.16,4021.0,3296.0,22.0,-22.16,13
+2026-12-07,CBOE,Cboe Global Markets,United States (NYSE & Nasdaq),Financial Services,38.7,15.5437,15.2356,2.02,371.25,297.65,24.73,-22.71,16
+2026-12-07,YUM,Yum! Brands,United States (NYSE & Nasdaq),Consumer Cyclical,45.2,6.715,7.458,-9.96,168.6,149.28,12.94,-22.9,26
+2026-12-07,MAR,Marriott International,United States (NYSE & Nasdaq),Consumer Cyclical,108.9,13.5376,13.1494,2.95,423.03,335.93,25.93,-22.98,29
+2026-12-07,OMC,Omnicom Group,United States (NYSE & Nasdaq),Communication Services,25.5,10.9915,12.0446,-8.74,93.47,81.78,14.3,-23.04,12
+2026-12-07,AVIO.MI,Avio,Italy (Borsa Italiana),Industrials,2.1,0.3161,0.267,18.42,39.88,28.17,41.57,-23.15,6
+2026-12-07,PME.AX,Pro Medicus,Australia (ASX),Healthcare,14.7,2.365,2.2825,3.62,213.83,168.61,26.82,-23.2,13
+2026-12-07,COST,Costco,United States (NYSE & Nasdaq),Consumer Defensive,489.7,25.1587,24.9084,1.0,1105.04,889.4,24.25,-23.25,31
+2026-12-07,VLTO,Veralto,United States (NYSE & Nasdaq),Industrials,29.3,4.8638,4.7755,1.85,120.33,96.18,25.11,-23.26,10
+2026-12-07,INW.MI,INWIT,Italy (Borsa Italiana),Real Estate,7.4,0.3518,0.3565,-1.3,7.55,6.18,22.09,-23.39,15
+2026-12-07,REL.L,RELX,United Kingdom (LSE),Industrials,72.9,1.5723,1.5712,0.07,3241.0,2620.0,23.7,-23.63,16
+2026-12-07,ERF.PA,Eurofins Scientific,France (Euronext Paris),Healthcare,16.8,4.7661,4.6992,1.42,90.94,72.72,25.06,-23.64,12
+2026-12-07,CPR.MI,Campari,Italy (Borsa Italiana),Consumer Defensive,9.3,0.3536,0.3515,0.57,7.18,5.77,24.32,-23.75,21
+2026-12-07,CRL,Charles River Laboratories,United States (NYSE & Nasdaq),Healthcare,17.4,12.9688,12.686,2.23,363.49,288.5,25.99,-23.76,15
+2026-12-07,RCL,Royal Caribbean Group,United States (NYSE & Nasdaq),Consumer Cyclical,88.2,20.5513,20.2929,1.27,329.62,263.62,25.03,-23.76,28
+2026-12-07,MTD,Mettler Toledo,United States (NYSE & Nasdaq),Healthcare,34.0,53.2235,51.7016,2.94,1711.17,1345.26,27.2,-24.26,13
+2026-12-07,UMG.AS,Universal Music Group,Netherlands (Euronext Amsterdam),Communication Services,34.1,1.102,1.0939,0.74,17.52,14.01,25.1,-24.36,18
+2026-12-07,CLX,Clorox,United States (NYSE & Nasdaq),Consumer Defensive,13.7,6.1724,6.2884,-1.84,112.71,91.73,22.87,-24.71,17
+2026-12-07,REG.AX,Regis Healthcare,Australia (ASX),Healthcare,1.0,0.2235,0.278,-19.61,4.82,4.59,5.1,-24.71,5
+2026-12-07,FRE.DE,Fresenius,Germany (XETRA),Healthcare,,3.8482,3.9545,-2.69,53.25,43.63,22.05,-24.74,12
+2026-12-07,CPU.AX,Computershare,Australia (ASX),Financial Services,,1.6658,1.6374,1.74,50.26,39.53,27.13,-25.39,10
+2026-12-07,DOL.TO,Dollarama Inc.,Canada (TSX),Consumer Defensive,42.3,5.8591,5.8227,0.62,224.24,177.1,26.62,-26.0,11
+2026-12-07,DHI,D. R. Horton,United States (NYSE & Nasdaq),Consumer Cyclical,40.0,11.0062,13.9303,-20.99,149.62,142.27,5.17,-26.16,14
+2026-12-07,REN.AS,RELX,Netherlands (Euronext Amsterdam),Industrials,73.0,1.9134,1.896,0.92,38.92,30.6,27.19,-26.27,2
+2026-12-07,PSA,Public Storage,United States (NYSE & Nasdaq),Real Estate,63.2,8.8458,10.1898,-13.19,338.2,298.94,13.13,-26.32,5
+2026-12-07,CCL,Carnival Corporation,United States (NYSE & Nasdaq),Consumer Cyclical,39.0,2.5755,2.6378,-2.36,29.02,23.39,24.07,-26.43,29
+2026-12-07,SAN.PA,Sanofi,France (Euronext Paris),Healthcare,129.4,9.3717,9.0691,3.34,99.63,76.26,30.65,-27.31,18
+2026-12-07,GIVN.SW,Givaudan SA,Switzerland (SIX),Basic Materials,45.8,135.5898,131.9924,2.73,4233.0,3250.0,30.25,-27.52,17
+2026-12-07,AZN.ST,AstraZeneca,Sweden (Nasdaq Stockholm),Healthcare,293.7,11.2567,11.3955,-1.22,1967.0,1555.5,26.45,-27.67,3
+2026-12-07,WY,Weyerhaeuser,United States (NYSE & Nasdaq),Real Estate,14.6,0.4076,0.6725,-39.38,20.21,22.79,-11.31,-28.07,11
+2026-12-07,KOTAKBANK.NS,Kotak Mahindra Bank,India (NSE),Financial Services,56.7,24.5348,25.55,-3.97,529.95,424.5,24.84,-28.81,33
+2026-12-07,LUV,Southwest Airlines,United States (NYSE & Nasdaq),Industrials,23.1,4.3247,4.823,-10.33,47.23,39.62,19.21,-29.54,25
+2026-12-07,TCL.AX,Transurban,Australia (ASX),Industrials,31.4,0.1911,0.2379,-19.66,15.28,13.74,11.24,-30.9,8
+2026-12-07,NKE,"Nike, Inc.",United States (NYSE & Nasdaq),Consumer Cyclical,51.6,1.3405,2.2372,-40.08,34.74,37.97,-8.5,-31.58,40
+2026-12-07,ETERNAL.NS,Eternal,India (NSE),Consumer Cyclical,36.8,3.1211,3.7613,-17.02,371.45,322.75,15.09,-32.11,29
+2026-12-07,VTR,Ventas,United States (NYSE & Nasdaq),Real Estate,48.0,0.63,0.915,-31.15,90.74,89.73,1.13,-32.28,2
+2026-12-07,WKL.AS,Wolters Kluwer,Netherlands (Euronext Amsterdam),Industrials,22.1,6.2096,6.2033,0.1,91.94,68.86,33.52,-33.42,15
+2026-12-07,MLM,Martin Marietta Materials,United States (NYSE & Nasdaq),Basic Materials,39.5,17.8007,23.84,-25.33,555.99,513.98,8.17,-33.5,19
+2026-12-07,IDXX,Idexx Laboratories,United States (NYSE & Nasdaq),Healthcare,56.8,16.8929,16.7397,0.92,721.02,535.38,34.67,-33.75,13
+2026-12-07,PXA.AX,Pexa Group,Australia (ASX),Technology,0.7,0.1589,0.3079,-48.41,6.47,7.55,-14.37,-34.04,8
+2026-12-07,ILU.AX,Iluka Resources,Australia (ASX),Basic Materials,1.7,-0.445,-0.2959,-50.35,5.94,6.92,-14.16,-36.19,5
+2026-12-07,NCLH,Norwegian Cruise Line Holdings,United States (NYSE & Nasdaq),Consumer Cyclical,8.6,1.4148,1.6976,-16.66,18.64,15.57,19.72,-36.38,26
+2026-12-07,ACN,Accenture,United States (NYSE & Nasdaq),Technology,151.6,15.8866,15.7474,0.88,256.63,185.23,38.54,-37.66,27
+2026-12-07,2015.HK,Li Auto,Hong Kong (HKEX),Consumer Cyclical,11.1,0.96,1.8425,-47.9,44.38,49.32,-10.02,-37.88,5
+2026-12-07,PTC,PTC Inc.,United States (NYSE & Nasdaq),Technology,21.4,10.024,9.8902,1.35,196.5,141.02,39.34,-37.99,11
+2026-12-07,BIIB,Biogen,United States (NYSE & Nasdaq),Healthcare,44.6,16.2843,16.5506,-1.61,301.54,220.83,36.55,-38.16,35
+2026-12-07,GTK.NZ,Gentrack Group Limited,New Zealand (NZX),Technology,0.3,0.1611,0.2199,-26.73,5.12,4.54,12.78,-39.51,5
+2026-12-07,TSN,Tyson Foods,United States (NYSE & Nasdaq),Consumer Defensive,21.9,4.6017,5.4284,-15.23,63.52,50.99,24.56,-39.79,8
+2026-12-07,VSL.NZ,Vulcan Steel Limited,New Zealand (NZX),Basic Materials,0.6,0.4393,0.7464,-41.14,7.0,6.87,1.83,-42.97,1
+2026-12-07,PANW,Palo Alto Networks,United States (NYSE & Nasdaq),Technology,383.1,2.156,2.2794,-5.42,466.61,333.26,40.01,-45.43,20
+2026-12-07,KMD.NZ,KMD Brands Limited,New Zealand (NZX),Consumer Cyclical,0.1,0.2395,0.3126,-23.38,2.13,1.75,22.06,-45.44,3
+2026-12-07,IMB.L,Imperial Brands,United Kingdom (LSE),Consumer Defensive,34.8,3.9701,4.0174,-1.18,3596.0,2488.66,44.5,-45.68,9
+2026-12-07,ECHO,EchoStar,United States (NYSE & Nasdaq),Communication Services,26.4,9.4172,17.4293,-45.97,90.59,89.8,0.88,-46.85,8
+2026-12-07,BIP-UN.TO,Brookfield Infrastructure Partners L.P.,Canada (TSX),Utilities,34.3,1.2603,1.4519,-13.2,70.27,51.11,37.49,-50.69,3
+2026-12-07,CPT,Camden Property Trust,United States (NYSE & Nasdaq),Real Estate,10.0,0.46,1.09,-57.8,99.46,104.55,-4.87,-52.93,2
+2026-12-07,MRNA,Moderna,United States (NYSE & Nasdaq),Healthcare,102.5,-4.3304,-4.9253,12.08,253.34,145.55,74.06,-61.98,20
+2026-12-07,WTC.AX,Wisetech Global,Australia (ASX),Technology,13.6,1.3431,1.3099,2.53,61.27,36.13,69.59,-67.06,13
+2026-12-07,MSB.AX,Mesoblast,Australia (ASX),Healthcare,1.5,0.0207,0.3295,-93.72,1.78,2.23,-20.18,-73.54,3
