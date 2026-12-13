@@ -37,6 +37,7 @@ BANDS = {
     "behind": ("#82a8ca", "Price Behind"),   # estimates outran the price
     "inline": ("#6b7480", "In Line"),        # the two moved together
     "ahead":  ("#c98a6a", "Price Ahead"),    # price outran the estimates
+    "fell":   ("#a08bb8", "Both Fell"),      # apart by the threshold, both down
 }
 
 
@@ -56,19 +57,23 @@ MIN_ANALYSTS = 5
 STALE_DAYS = 10
 
 
-def band(gap):
+def band(gap, rev=None, price=None):
     """Classify on the DELTA between the two moves, not the sign of each.
 
     Sign-of-each-axis was the original model and it was wrong: it filed NVDA
     (estimates +14.8%, price +3.8%) alongside a name whose price had run 43% on a
     1.4% upgrade, because both were "up and up". Those are opposite situations.
+
+    The legend says Price Behind is "estimates rose" and Price Ahead is "price rose",
+    but on 07/12/2026 108 of 283 Price Behind rows had falling estimates. A gap past
+    the threshold with both moves down is its own reading.
     """
     if gap is None:
         return "inline"
     if gap >= GAP_THRESHOLD_PP:
-        return "behind"
+        return "fell" if rev is not None and rev <= 0 else "behind"
     if gap <= -GAP_THRESHOLD_PP:
-        return "ahead"
+        return "fell" if price is not None and price <= 0 else "ahead"
     return "inline"
 
 
@@ -150,7 +155,7 @@ def also_on(ticker, shortfall):
 def build_rows(rows, shortfall=frozenset()):
     out = []
     for r in rows:
-        colour, label = BANDS[band(r["gap_pp"])]
+        colour, label = BANDS[band(r["gap_pp"], r["revision_pct"], r["price_chg_pct"])]
         out.append(
             f'<tr><td class="tk">{html.escape(r["ticker"])}</td>'
             f'<td class="nm" title="{html.escape(r["name"])}">'
@@ -481,6 +486,7 @@ TEMPLATE = """<!DOCTYPE html>
   <div class="key">
     <span><b style="color:#82a8ca">Price Behind</b> &middot; Estimates rose more than the price</span>
     <span><b style="color:#c98a6a">Price Ahead</b> &middot; Price rose more than the estimates</span>
+    <span><b style="color:#a08bb8">Both Fell</b> &middot; Both fell, over __THRESH__ points apart</span>
     <span><b style="color:#6b7480">In Line</b> &middot; Within __THRESH__ points</span>
   </div>
 
@@ -1134,7 +1140,7 @@ def main():
         "sector": r["sector"], "band": mcap_band(r.get("mcap_bn")),
         "mcap": r.get("mcap_bn"),
         "rev": r["revision_pct"], "price": r["price_chg_pct"], "gap": r["gap_pp"],
-        "analysts": r.get("analysts"), "bandkey": band(r["gap_pp"]),
+        "analysts": r.get("analysts"), "bandkey": band(r["gap_pp"], r["revision_pct"], r["price_chg_pct"]),
         "thin": (r.get("analysts") or 0) < MIN_ANALYSTS,
     } for r in rows]
 
@@ -1142,10 +1148,10 @@ def main():
     sectors = sorted({r["sector"] for r in rows})
     present = {mcap_band(r.get("mcap_bn")) for r in rows}
     sizes = [b for b in MCAP_BANDS if b in present]
-    gap_opts = [BANDS[k][1] for k in ("behind", "ahead", "inline")]
+    gap_opts = [BANDS[k][1] for k in ("behind", "ahead", "fell", "inline")]
     gap_select = ('<option value="">Any reading</option>'
                   + "".join(f'<option value="{k}">{BANDS[k][1]}</option>'
-                            for k in ("behind", "ahead", "inline")))
+                            for k in ("behind", "ahead", "fell", "inline")))
     # thin coverage means the "consensus" is one or two desks, which is worth filtering out
     cover_select = ('<option value="">Any coverage</option>'
                     + "".join(f'<option value="{n}"{" selected" if n == MIN_ANALYSTS else ""}>'

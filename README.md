@@ -79,9 +79,10 @@ guessing 4-digit codes would invent tickers.
 - **Source is Yahoo Finance via `yfinance`.** No key, no Bloomberg - Bloomberg is
   work-licensed and cannot feed a public site.
 - `Ticker.eps_trend` publishes the FY2 (`+1y`) consensus EPS **as it stood
-  current / 7d / 30d / 60d / 90d ago**. That is the revision path, straight out of
-  the box, so this needs no stored history of its own. The 90-day column is what
-  gets plotted.
+  current / 7d / 30d / 60d / 90d ago**. The 90-day prior is this repo's own
+  `eps_now` from the run nearest 90 days back in `data/history.csv`, because Yahoo's
+  column goes stale; Yahoo's column is the fallback where history has no run near
+  that date or a fiscal-year roll sits in the window. `prior_source` records which.
 - Price change comes from the same 90-day window, taken from daily closes.
 - The chart is a **server-rendered inline SVG** - no JS, no charting library, no
   toolchain. Tooltips are native `<title>` elements, so it works with scripting off.

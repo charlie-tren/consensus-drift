@@ -48,6 +48,14 @@ of the page on a 0.13 base that the very next point contradicted at 0.42.
 tests hold both the artefacts that must drop and real downgrades of comparable size
 that must survive (360.AX -55.6%) - the second half is the one that matters.
 
+**Yahoo's 90daysAgo column goes stale.** 544 of 1,208 priors were identical across
+23/11, 30/11 and 07/12/2026 (NVDA +27.7% against a true +7.0%). The prior is now
+`eps_now` from our own history at the run nearest 90 days back. That value is the +1y
+estimate, which rolls a fiscal year after each full-year result (TNE.AX +20% on
+23/11 with a flat revision), so a window spanning a roll falls back to Yahoo, whose
+column re-bases. `history_prior()` holds both checks; `tests/test_prior.py` holds
+NVDA, TNE and MPC (a real 10%+ weekly move that must NOT read as a roll).
+
 **Market cap comes back in the LISTING currency.** Reliance as 18,066 (INR bn) and
 Tencent as 4,288 (HKD bn) both sort above Nvidia. `fetch.py` converts to USD once
 per run. London reports `currency` as "GBp" because prices quote in pence, but

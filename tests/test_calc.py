@@ -98,6 +98,31 @@ class TestBand:
     def test_missing_gap_is_in_line(self):
         assert band(None) == "inline"
 
+    # The legend says Price Behind means estimates ROSE and Price Ahead means the
+    # price ROSE. 108 of 283 Price Behind rows on 07/12/2026 had falling estimates.
+    def test_price_behind_needs_rising_estimates(self):
+        assert band(14.80 - 3.77, 14.80, 3.77) == "behind"
+        assert band(-5.0 - -30.0, -5.0, -30.0) == "fell"
+        assert band(0.0 - -12.0, 0.0, -12.0) == "fell"
+
+    def test_price_ahead_needs_a_rising_price(self):
+        assert band(1.38 - 43.37, 1.38, 43.37) == "ahead"
+        assert band(-30.0 - -5.0, -30.0, -5.0) == "fell"
+
+    def test_every_published_row_matches_the_legend(self):
+        # Read off the built page, so a caller that drops the two moves fails here.
+        import json
+        import re
+        page = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+                            "docs", "index.html")
+        m = re.search(r'<script id="rows" type="application/json">(.*?)</script>',
+                      open(page, encoding="utf-8").read(), re.S)
+        for r in json.loads(m.group(1)):
+            if r["bandkey"] == "behind":
+                assert r["rev"] > 0, r["ticker"]
+            if r["bandkey"] == "ahead":
+                assert r["price"] > 0, r["ticker"]
+
 
 class TestNiceBound:
     def test_pads_beyond_the_extreme(self):

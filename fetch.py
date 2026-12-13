@@ -1,23 +1,42 @@
 """Pull the estimate revision path and price change for the tracked universe.
 
-Writes data/latest.json. Reads universe.json and nothing else.
+Writes data/latest.json. Reads universe.json and data/history.csv.
 
 The whole point of this project is the REVISION PATH, not the estimate level, so
 what we want from Yahoo is `eps_trend`: the FY2 (+1y) consensus EPS as it stood
-current / 7d / 30d / 60d / 90d ago. Yahoo publishes that directly, which is why
-this needs no stored history of our own.
+current / 7d / 30d / 60d / 90d ago.
 """
 
+import csv
 import json
 import math
+import os
 import sys
 import time
-from datetime import datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 
 import yfinance as yf
 
 WINDOW_LABEL = "90daysAgo"   # the revision window we plot
 PRICE_DAYS = 90
+
+# Yahoo's 90daysAgo column goes stale: on 23/11, 30/11 and 07/12/2026 NVDA's prior was
+# 12.9992 all three weeks (a +27.7% "revision" against a true +7.0%), and 544 of 1,208
+# priors were identical across those runs. So the prior is this repo's own eps_now
+# from the run closest to 90 days back, and Yahoo's column is the fallback.
+#
+# eps_now is the +1y estimate, which rolls a fiscal year after each full-year result
+# (TNE.AX 0.6014 -> 0.7213 on 23/11 with that week's revision at -0.33%), so a prior
+# across a roll compares two different years. Yahoo re-bases its own 90daysAgo column
+# at a roll, so a roll shows as Yahoo's prior sitting outside every eps_now this repo
+# recorded around the base date; it also shows as a 10%+ weekly step in eps_now on a
+# near-flat revision. Either way the name falls back to Yahoo's column.
+HISTORY = "data/history.csv"
+BASE_TOLERANCE_DAYS = 10     # nearest run must be within this of 90 days back
+ROLL_LOOKBACK_DAYS = 135     # eps_now recorded from here to the base date
+ROLL_SLACK = 0.02            # Yahoo's prior may sit this far outside that range
+ROLL_STEP = 0.10             # a weekly eps_now step this big...
+ROLL_FLAT_REV = 2.0          # ...on a revision within this many points is a roll
 
 # Yahoo rate-limits a ~1,300-name serial sweep, and the failure is SILENT in the worst
 # way: each name drops individually, the run exits 0, and a chart built from a third of
@@ -145,6 +164,44 @@ def revision_pct(current, prior):
     return (current - prior) / abs(prior) * 100.0
 
 
+def load_history(path=HISTORY):
+    """Earlier runs by ticker, oldest first."""
+    out = {}
+    if not os.path.exists(path):
+        return out
+    with open(path, newline="", encoding="utf-8") as fh:
+        for r in csv.DictReader(fh):
+            out.setdefault(r["ticker"], []).append(r)
+    return out
+
+
+def history_prior(runs, asof, yahoo_prior):
+    """(prior, source): eps_now from the run nearest 90 days before `asof`, or
+    (None, reason) where history lacks one or a fiscal-year roll sits in the window.
+    """
+    past = [(date.fromisoformat(r["asof"]), _num(r["eps_now"]), _num(r["revision_pct"]))
+            for r in runs if r["asof"] < asof.isoformat() and _num(r["eps_now"])]
+    if not past:
+        return None, "yahoo: no history"
+    target = asof - timedelta(days=PRICE_DAYS)
+    base_d, base, _ = min(past, key=lambda x: abs((x[0] - target).days))
+    if abs((base_d - target).days) > BASE_TOLERANCE_DAYS:
+        return None, "yahoo: no run near 90 days back"
+
+    span = [v for d, v, _ in past
+            if asof - timedelta(days=ROLL_LOOKBACK_DAYS) <= d <= base_d]
+    lo, hi = min(span), max(span)
+    if yahoo_prior and not (lo - ROLL_SLACK * abs(lo) <= yahoo_prior
+                            <= hi + ROLL_SLACK * abs(hi)):
+        return None, "yahoo: fiscal-year roll in window"
+    since = [x for x in past if x[0] >= base_d]
+    for (_, a, _), (_, b, rev) in zip(since, since[1:]):
+        if (abs(b / a - 1) >= ROLL_STEP and rev is not None
+                and abs(rev) < ROLL_FLAT_REV):
+            return None, "yahoo: fiscal-year roll in window"
+    return base, f"history {base_d.isoformat()}"
+
+
 def path_break(values):
     """Describe the discontinuity in an estimate path, or None if it reads cleanly.
 
@@ -189,6 +246,18 @@ def gap_pp(price_chg, revision):
     return revision - price_chg
 
 
+ASOF = datetime.now(timezone.utc).date()
+_history = {}
+
+
+def last_recorded(ticker, field):
+    """The most recent value this repo recorded for a field, or None."""
+    for r in reversed(_history.get(ticker, [])):
+        if r.get(field) not in (None, "", "Unclassified"):
+            return r[field]
+    return None
+
+
 def fetch_one(entry):
     ticker = entry["ticker"]
     row = {"ticker": ticker, "name": entry["name"], "market": entry["market"]}
@@ -200,7 +269,10 @@ def fetch_one(entry):
         return row
 
     r = trend.loc["+1y"]
-    cur, prior = _num(r.get("current")), _num(r.get(WINDOW_LABEL))
+    cur, yahoo_prior = _num(r.get("current")), _num(r.get(WINDOW_LABEL))
+    prior, row["prior_source"] = history_prior(_history.get(ticker, []), ASOF, yahoo_prior)
+    if prior is None:
+        prior = yahoo_prior
     rev = revision_pct(cur, prior)
     if rev is None:
         row["dropped"] = "no usable prior estimate (Yahoo returns 0.0 for missing)"
@@ -209,7 +281,7 @@ def fetch_one(entry):
 
     # The two ends can both look sane while the path between them contains a change
     # of basis rather than a revision - see PATH_LABELS above.
-    path = [_num(r.get(lbl)) for lbl in PATH_LABELS]
+    path = [prior] + [_num(r.get(lbl)) for lbl in PATH_LABELS[1:]]
     broken = path_break(path)
     if broken is not None:
         row["dropped"] = f"estimate path is discontinuous - {broken}"
@@ -240,15 +312,32 @@ def fetch_one(entry):
     sector = industry = None
     mcap = target = n_opinions = None
     ccy = None
-    try:
-        info = t.info or {}
-        sector, industry = info.get("sector"), info.get("industry")
-        mcap = info.get("marketCap")
-        ccy = info.get("currency")
-        target = _num(info.get("targetMeanPrice"))
-        n_opinions = _num(info.get("numberOfAnalystOpinions"))
-    except Exception:
-        pass
+    # 24 names came back with no market cap on 07/12/2026 (STO.AX, ANZ.AX, MQG.AX...)
+    # and 4 with no sector. A throttled call is retried; a thin answer falls back to
+    # fast_info, then to the last value this repo recorded.
+    info = {}
+    for wait in (0,) + RETRY_WAITS:
+        time.sleep(wait)
+        try:
+            info = t.info or {}
+            break
+        except Exception as exc:                      # noqa: BLE001
+            if not is_rate_limit(exc):
+                break
+    sector, industry = info.get("sector"), info.get("industry")
+    mcap = info.get("marketCap")
+    ccy = info.get("currency")
+    target = _num(info.get("targetMeanPrice"))
+    n_opinions = _num(info.get("numberOfAnalystOpinions"))
+    if not mcap:
+        try:
+            fi = t.fast_info
+            ccy = ccy or fi.currency
+            # fast_info prices a pence-quoted line in pence; marketCap is in pounds
+            minor = fi.currency in MAJOR_UNIT and fi.currency != "GBP"
+            mcap = fi.market_cap and fi.market_cap / (100 if minor else 1)
+        except Exception:                             # noqa: BLE001
+            pass
 
     est = t.earnings_estimate
     analysts = None
@@ -266,7 +355,7 @@ def fetch_one(entry):
         "price_prior": round(then, 2),
         "price_chg_pct": round((last - then) / then * 100.0, 2),
         "analysts": int(analysts) if analysts else None,
-        "sector": sector or "Unclassified",
+        "sector": sector or last_recorded(ticker, "sector") or "Unclassified",
         "industry": industry or "Unclassified",
         # local-currency cap kept for audit; the USD one is what the page filters on
         "mcap_local_bn": round(mcap / 1e9, 1) if mcap else None,
@@ -280,6 +369,8 @@ def fetch_one(entry):
                               if target and last else None),
         "target_analysts": int(n_opinions) if n_opinions else None,
     })
+    if row["mcap_bn"] is None and last_recorded(ticker, "mcap_bn"):
+        row["mcap_bn"] = float(last_recorded(ticker, "mcap_bn"))
     row["gap_pp"] = round(gap_pp(row["price_chg_pct"], row["revision_pct"]), 2)
     return row
 
@@ -306,6 +397,7 @@ def attempt(entry):
 
 
 def main():
+    _history.update(load_history())
     universe = json.load(open("universe.json", encoding="utf-8"))["names"]
     total = len(universe)
     kept, dropped, throttled = [], [], []
