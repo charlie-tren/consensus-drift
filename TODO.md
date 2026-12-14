@@ -21,6 +21,18 @@ weekly refresh runs itself, so none of this is blocking.
       13/12, so check the first full fetch's throttle share before trusting it.
       BUILD: a few hours of agent time across three repos, mostly waiting on first fetches.
 
+- [ ] **Collapse dual listings (~38 pairs, e.g. NEM/NEM.AX, RMD/RMD.AX, NWS.AX/NWSA).**
+      Skipped by the 13/12/2026 fixer: it needs a show/hide control to keep the "every displayed
+      dimension is filterable" rule, plus decisions on page counts and `tickers.json`. Default:
+      keep the primary listing, hide secondaries by default behind one toggle. Crosscheck already
+      drops them (`SECONDARY_LISTING` in `crosscheck/build.py`), so reuse that list.
+
+- [ ] **Say which year the revision is, and check the 5y return basis.** Unicaja skeptic,
+      13/12/2026: the +3.95% revision shown for UNI.MC is Yahoo's next-year (+1y, FY27) figure,
+      not this year's (+2.2%), and the page doesn't say which. The same skeptic got 5y +357%
+      (dividend-adjusted, 1,260 sessions) against the page's +430%; find whether it's a
+      start-date or price-basis difference. Default: label the column "Next-year EPS revision".
+
 - [ ] **Bring back the second view as a target CHANGE, not a level. Earliest early
       November 2026** (~13 weekly runs from 07/08/2026, when `target_price` started being
       archived).
