@@ -3,6 +3,24 @@
 Open items. The site is live at https://charlietrenorden.com/consensus-drift/ and the
 weekly refresh runs itself, so none of this is blocking.
 
+- [ ] **Widen the universe to mid and small caps: S&P MidCap 400, S&P SmallCap 600 and
+      ASX Small Ordinaries (Charlie, 14/12/2026, after "why dont these sites have more names?").**
+      WHY: the universe is five large-cap indices (S&P 500, ASX 200, FTSE 100, EURO STOXX 50,
+      TSX 60; ~1,218 names). The S&P 500 entry bar is ~US$20bn, so his sub-US$10bn hunt
+      (pm-skeptic cap) only finds fallen stragglers. A 13/12 hunt across all three sites ran
+      34 names through skeptics and none passed; after the fixes, one new name cleared the price rules.
+      WHAT: add the three indices' Wikipedia constituent tables to `build_universe.py` (~1,000 US
+      names at US$1-20bn, plus ASX Small Ords). Then the same in Shortfall (`shortfall/build_universe.py`;
+      its US side is SEC EDGAR frames, one call per tag for every filer, so near-free) and
+      Crosscheck (`charlie-tren.github.io/crosscheck/build.py` joins the upstream sites; check
+      the counts guard and DCF Studio coverage, since names without a DCF reading stay incomplete).
+      LIMITS: Yahoo rate-limits a serial sweep (`REQUEST_GAP`, `RETRY_WAITS`, and the
+      `MAX_RATE_LIMIT_SHARE` refuse-to-publish guard). About 2x the names means ~50 min weekly, still
+      free on a public repo. Estimate coverage thins below ~US$2bn (ASX 200 is already 81%), so
+      expect many small names flagged thin. A throttled DCF Studio run truncated its file on
+      13/12, so check the first full fetch's throttle share before trusting it.
+      BUILD: a few hours of agent time across three repos, mostly waiting on first fetches.
+
 - [ ] **Bring back the second view as a target CHANGE, not a level. Earliest early
       November 2026** (~13 weekly runs from 07/08/2026, when `target_price` started being
       archived).
