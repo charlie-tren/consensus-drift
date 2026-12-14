@@ -1,7 +1,7 @@
 {
  "site": "Consensus Drift",
  "url": "https://charlietrenorden.com/consensus-drift/",
- "as_of": "2026-12-13",
+ "as_of": "2026-12-14",
  "tickers": [
   "0001.HK",
   "0002.HK",
@@ -14,7 +14,6 @@
   "0066.HK",
   "0101.HK",
   "0175.HK",
-  "0241.HK",
   "0267.HK",
   "0285.HK",
   "0288.HK",
@@ -1075,7 +1074,6 @@
   "TD.TO",
   "TDG",
   "TDY",
-  "TECH",
   "TECHM.NS",
   "TECK-B.TO",
   "TEF.MC",
