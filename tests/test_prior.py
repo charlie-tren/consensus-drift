@@ -64,16 +64,18 @@ def test_a_real_revision_is_not_read_as_a_roll():
     assert history_prior(mpc, date(2026, 12, 13), 37.6951)[1] == "history 2026-09-13"
 
 
-def _last_two_runs(hist):
+def _last_two_weekly_runs(hist):
+    # Runs a day apart (13 and 14/12/2026) share one base 90 days back, so nothing can move
     dates = sorted({r["asof"] for rows in hist.values() for r in rows})
-    return dates[-2], dates[-1]
+    week_before = (date.fromisoformat(dates[-1]) - timedelta(days=5)).isoformat()
+    return max(d for d in dates if d <= week_before), dates[-1]
 
 
 def test_priors_are_not_frozen_across_consecutive_runs():
     # Where the run 90 days back moved between the two weeks, the prior must move too.
     # 07/12/2026 (Yahoo column): 171 of 523 unchanged. 13/12 (history): 30 of 559.
     hist = load_history(os.path.join(ROOT, "data", "history.csv"))
-    d1, d2 = _last_two_runs(hist)
+    d1, d2 = _last_two_weekly_runs(hist)
     moved = frozen = 0
     for rows in hist.values():
         by = {r["asof"]: r for r in rows}
